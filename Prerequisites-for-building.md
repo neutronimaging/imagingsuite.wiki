@@ -8,10 +8,12 @@ Each operating system has its own set of tools and we will describe how to insta
 The main component needed to build the imagingsuite is the compiler Xcode (command line tools). It can be downloaded on [Xcode](https://developer.apple.com/download/) or on AppStore.
 
 There are also some gnu libraries needed. They are best obtained through [MacPorts](https://www.macports.org/) that needs to be installed.
+
    sudo port install libxml2
    sudo port install tiff 
    sudo port install cfitsio
    sudo port install fftw3-single
+
 The last library installs fftw3 as dependency 
 
 ## Linux
