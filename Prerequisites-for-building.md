@@ -19,4 +19,8 @@ The last library installs fftw3 as dependency
 ## Linux
 The Linux installation requires that you install the development tools with the package manager of the distribution. Qt may be downloaded from their web site to get the latest version.
 
-## Winodws
+* Install g++ compiler  
+* Download and install the Qt environment, the one is in the distribution may be too old.
+* Install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev and dependencies
+
+## Windows
