@@ -2,3 +2,4 @@
 [Prerequisites](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building)<br />
 [Build instructions](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions)<br />
 [Project organization](https://github.com/neutronimaging/imagingsuite/wiki/Project-structure)<br />
+[User manuals](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals)<br />
