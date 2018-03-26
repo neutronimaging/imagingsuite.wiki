@@ -6,7 +6,7 @@ Table of contents
 * [Projection data](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-ProjectionData)
 * [Tilt correction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-Tilt)
 * [Spatio-temporal tomography](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-SpatioTemporal)
-* [Projection data](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-ProjectionData)
+* [Reconstruction from command line](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-CLI)
 
 
  
