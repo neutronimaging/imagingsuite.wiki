@@ -32,7 +32,7 @@ doi:10.1016/j.nima.2011.01.129
 The parameter file is formatted with xml and is divided into subsections.
 Here the default parameter file is shown:
 
-`<reconstructor>
+    <reconstructor>
     <userinformation>
         <operator>Anders Kaestner</operator>
         <instrument>ICON</instrument>
@@ -143,7 +143,7 @@ Here the default parameter file is shown:
 
     </processchain>
 
-</reconstructor> '
+   </reconstructor> 
 Most of the parameters can be set with GUI. There are however some exceptions.
 
 * \verb+<memory>+ amount of memory available for reconstruction, unit mb.
