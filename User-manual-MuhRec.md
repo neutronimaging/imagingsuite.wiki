@@ -1,4 +1,4 @@
-Table of contents
+# Table of contents
 * [Introduction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-Introduction)
 * [A First Reconstruction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-FirstRecon)
 * [Detailed module descriptions](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-DetailedDecriptions)
