@@ -152,14 +152,14 @@ Most of the parameters can be set with GUI. There are however some exceptions.
 
 The buffer parameters have direct impact on the reconstruction time.
 
-# Intended new features
+
+# Development and bugs
+## Intended new features
 1. Flip, and 90$^{\circ}$ rotations.
 2. True rotation of the projections.
 3. Center estimation by reconstruction.
-4. Add a module for QNI for the projections. QNI is a method to reduce the impact of scattering on the data. It often makes it possible to quantify the water content in a sample.
-5. Your suggestions.
+4. Your suggestions.
 
-# Known bugs and limitations
 ## Limitations
 
 * Center of rotation can not be found for translated projection data.
