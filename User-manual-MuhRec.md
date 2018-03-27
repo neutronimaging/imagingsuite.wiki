@@ -11,12 +11,7 @@ Table of contents
 
 
  
-* If you use the results in a publication. The following publication should
-cited: Anders P. Kaestner, \emph{MuhRec -- A new tomography reconstructor},
-Nuclear Instruments and Methods in Physics Research Section A:
-Accelerators, Spectrometers, Detectors and Associated Equipment
-Volume 651, Issue 1, 21 September 2011, Pages 156-160,
-doi:10.1016/j.nima.2011.01.129
+
 
 # Parameter file format
 The parameter file is formatted with xml and is divided into subsections.
