@@ -1,4 +1,3 @@
-# Parameter file format
 The parameter file is formatted with xml and is divided into subsections.
 Here the default parameter file is shown:
 
