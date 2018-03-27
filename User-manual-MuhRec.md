@@ -40,12 +40,10 @@ Here the default parameter file is shown:
         <sample>Curse tablet</sample>
         <comment>No comment</comment>
     </userinformation>
-
     <system>
         <memory>6000</memory>
         <loglevel>message</loglevel>
     </system>
-
     <projections>
         <dims>2048 2048</dims>
         <resolution>0.0135 0.0135</resolution>
