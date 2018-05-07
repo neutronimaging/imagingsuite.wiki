@@ -46,23 +46,23 @@ The reference files are entered in the same manner as the projections. Both open
 
 When all file parameters are set you can click the preview button to see the projection in the display area to the right. There is also a slider that lets you browse through the projection data. Which can be handy when you search for the geometric extents of the projection data.
 
-### Setting the geometry
-The geometry is essential for the reconstruction. The most important is the center of rotation which has to be determined to sub-pixel accuracy. Other parameters defines the number of slices and the margins of the projections. The projection configuration dialog helps you to find the center of rotation. The estimated value should be seen as a starting point for the fine tuning. Depending on the sample shape, noise level, and artifacts the estimate may deviate by several pixels from the true center. 
-
-If your projection data was acquired with a tilted axis of rotation it will have an impact on the reconstructed data. For small tilts, this looks like a shift in center of rotation. Only the slice you tuned the center of rotation for will be correctly reconstructed, on other slices the degradation will increase with the distance from the tuned slice. 
-Small tilts (<1&deg;) can be corrected. The correction for larger tilt angles is still a pending feature.
-
 Finally, you can also set the pixel size of the projections (unit mm). This information is needed if you want the gray-levels of the pixels to have the unit cm<sup>-1</sup>. The pixel size is also written as resolution in the slice image files.
 
-The amount of memory required for the reconstruction is estimated to give you an idea if the task is feasible for your computer. You can control the memory usage by changing the geometry of the reconstructed image, i.e. change the margins or number of slices. In the interactive mode MuhRec3 is keeping all projection data and the reconstructed volume in memory. When the total size exceeds the available memory, MuhRec offers you the option to stream directly to disk. Then the slices will the stored on the location specified on the results view.
+### Setting the geometry
+Once you have selected the projection data, you need to the define the geometry of the reconstruction. This includes defining region of interest that inscribes the sample on all projections and to select which slices you want to reconstruct. A narrow choice reduces the amount of data that need to be processed. 
+[[figures/muhrecScreenShots/reconGeometryTab.png]]
+The most important is the center of rotation which has to be determined to sub-pixel accuracy. Other parameters defines the number of slices and the margins of the projections. The projection configuration dialog helps you to find the center of rotation. The estimated value should be seen as a starting point for the fine tuning. Depending on the sample shape, noise level, and artifacts the estimate may deviate by several pixels from the true center. 
+[[figures/muhrecScreenShots/configGeometryDlg.png]]
+If your projection data was acquired with a tilted axis of rotation it will have an impact on the reconstructed data. For small tilts, this looks like a shift in center of rotation. Only the slice you tuned the center of rotation for will be correctly reconstructed, on other slices the degradation will increase with the distance from the tuned slice. Small tilts (<1&deg;) can be corrected. The correction for larger tilt angles is still a pending feature.
 
+The amount of memory required for the reconstruction is estimated to give you an idea if the task is feasible for your computer. You can control the memory usage by changing the geometry of the reconstructed image, i.e. change the margins or number of slices. In the interactive mode MuhRec3 is keeping all projection data and the reconstructed volume in memory. When the total size exceeds the available memory, MuhRec offers you the option to stream directly to disk. Then the slices will the stored on the location specified on the results view.
 
 The region of interest is marked in the projection preview image. The region used for dose computation is also marked in this display.
 
 ### Saving the parameters
 Once you have set all parameters it is recommended to save the parameters. You save the parameters by selecting save or save as in the file menu. Alternatively, you can also press CTRL-S which performs the same action. In a way the parameter file is a documentation of your reconstruction. It also allows you to load the parameters at later moment if you would like to do adjustments or reconstruct a new part of the samples. You can also use the parameter file for command line reconstructions and batch processing. For more details about the command line mode please read [this section](User-manuals-MuhRec-CLI.md). The saved parameters can be loaded into the GUI by using the File-Open menu.
 
-When you start a reconstruction the used parameters are automatically save in the file CurrentRecon.xml which is save in the sub directory .imagingtools in your home directory. This file will automatically be loaded when you start Muhrec next time. When install a new version of MuhRec it can make sense rename the CurrentRecon.xml since there can be new parameters that need to be available in the new version.
+The current reconstruction configuration is stored in the file CurrentRecon.xml every time you start a reconstruction. This file is stored in the folder .imagingtools in your home directory. This file will automatically be loaded when you start Muhrec next time. When you install a new version of MuhRec, it can make sense rename the CurrentRecon.xml as the new version may new new parameters. You can remove CurrentRecon.xml if you have starting problems caused by a corrupt configuration. This can even be done in muhrec by selecting the menu Options=>Remove CurrentRecon.xml.
 
 ## Configure the processing chain
 ### Pre-processing chain
