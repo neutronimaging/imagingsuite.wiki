@@ -90,14 +90,11 @@ Often it is recommended to make a small test reconstruction to check the quality
 When you are satisfied with the result you can reconstruct the whole data set in a single run. This may take some time and in the beginning it is recommended to deactivate the cleaning modules to speed up things.
 
 ### Finalize the data
-When the reconstructor finished processing the data you are automatically directed to the 'Matrix'-tab, figure \ref{fig_matrixtab}.
-\begin{figure}
- \centering
-\includegraphics[width=0.8\textwidth]{figures3/Main_Results.png}
-\caption{The matrix display tab.}\label{fig_matrixtab}
-\end{figure}
+When the reconstructor finished processing the data you are automatically directed to the 'Results'-tab.
+[[figures/muhrecScreenShots/resultsTab2.png]]
 
-In this mode you see a histogram of the reconstructed data. The vertical lines in the histogram shows the interval used to display the reconstructed slice in the viewer. These levels will also be used to in the conversion to integer formats. You can change the gray level interval in the entry fields on the top.
+Here, you see a histogram of the reconstructed data. The vertical lines in the histogram show the gray-level interval used to display the reconstructed slice in the viewer. These levels will also be used to in the conversion to integer formats. You can change the gray level interval in the entry fields on the top.
+Two convenience buttons are provided to select intervals based on 95% and 99% of the pixels.
 
 A slider can be used to browse through the slices. By sliding through the slices you can inspect the slices to check that the gray interval is correctly set. You can also see if there are any artifacts in your data.
 
