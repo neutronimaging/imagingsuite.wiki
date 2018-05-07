@@ -6,9 +6,7 @@ The modules can be configured by clicking on a module in the module list. Then, 
 
 ### FullLogNorm
 In most cases a complete projection data set also contains open beam and dark current images. The location and names of the images are entered separately under the 'Projections'-tab. Here, you can also set the number of available reference images. The full normalization operation is computed using
-```math
-a^2+b^2=c^2
-```
+<img src="http://latex.codecogs.com/svg.latex?1+sin(x)" border="0"/>
 \begin{equation}
 p=-\log\left(\frac{D_0}{D}\cdot\frac{I-I_{DC}}{I_{OB}-I_{DC}}\right)
 \end{equation}
