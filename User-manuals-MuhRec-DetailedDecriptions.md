@@ -5,23 +5,17 @@ The processing module play a central roll in the reconstruction. They are used t
 The modules can be configured by clicking on a module in the module list. Then, a list of parameters for the module is shown. Click on the parameter value you want to change and enter the new value. Don't forget to press enter to confirm the new entry. A module can also be temporarily disabled by unchecking the active check-box. Then it remains in the configuration but does not contribute to the processing chain. This option is useful if you want to speed up the processing a little. It can also be used to demonstrate effect before and after adding the module.
 
 ### FullLogNorm
-In most cases a complete projection data set also contains open beam and dark current images. The location and names of the images are entered separately under the 'Projections'-tab. Here, you can also set the number of available reference images. The full normalization operation is computed using
+In most cases a complete projection data set also contains open beam and dark current images. The location and names of the images are entered separately under the 'Projections'-tab. Here, you can also set the number of available reference images. The full normalization operation is computed using<br/>
 
-\begin{equation}
-p=-\log\left(\frac{D_0}{D}\cdot\frac{I-I_{DC}}{I_{OB}-I_{DC}}\right)
-\end{equation}
+<img src="http://latex.codecogs.com/svg.latex?p=-\log\left(\frac{D_0}{D}\cdot\frac{I-I_{DC}}{I_{OB}-I_{DC}}\right)" border="0"/>
+
 This equation includes correction for variations in the neutron dose.
 
 This module computes the flat field correction of the projections. The correction is followed by the negative logarithm. The module uses the reference images entered in the projection information tab.
-\begin{description}
- \item[uselut] Selects if the computation should be supported by a LUT to gain some speed. \\Values:true/false.\\Default: false (it does not bring anything)
-\item[usenormregion] Selects if the norm region should be used for dose correction. \\Values:true/false.\\Default: true
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[scale=0.5]{figures3/Module_LogNorm.png}
-\caption{Configuration dialog for the log norm module.}
-\end{figure}
+* uselut - Selects if the computation should be supported by a LUT to gain some speed.<br/> Values:true/false.<br/>Default: false (it does not bring anything)
+* usenormregion - Selects if the norm region should be used for dose correction. <br/>Values:true/false. <br/>Default: true
+[[figures/muhrecScreenShots/fullLogNormDlg.png]]
+
 Object file: libStdPreprocModules.so
 
 ### SpotClean2

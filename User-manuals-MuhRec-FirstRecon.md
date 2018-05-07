@@ -102,35 +102,27 @@ A slider can be used to browse through the slices. By sliding through the slices
 
 Once you are satisfied with the image settings and reconstruction quality you can save the slices. To do this you have to select the destination folder and enter the file mask for the slices. The mask has the same format as the projection data i.e. _base####.ext_. The extension must be entered manually as it is not adapted to the selected file type. The last selection to make is the file format which can be tiff with different bit depths.
 
-When you do the final reconstruction it is likely that you have to stream direct to disk and lose the interaction feature. A dialog asking for the destination will appear if this is needed \ref{fig_bigdata}. The memory size limit can be set in the parameter file. 
-\begin{figure}
-\centering
-\includegraphics[width=0.6\textwidth]{figures3/Dialog_BigDataSet.png}
-\caption{This dialog appears when the specified data set is to big to handle in primary memory.}\label{fig_bigdata}
-\end{figure}
+When you do the final reconstruction it is likely that you have to stream direct to disk and lose the interaction feature. The same dialog as reconstruct to disk appears asking for the destination will appear if this is needed. The memory size limit can be set in the parameter file. 
 
 ## The geometry list
 It is possible to store the current configuration in the geometry list using the application menu item Geometry. This can be used to test the effect of different settings without losing the original settings. Each parameter set will be stored with the central slice to make comparison easier. If you have reconstructed several slices on different places you can use the entries of the list to calculate the axis tilt. 
-\begin{figure}[ht!]
-\centering
-\includegraphics[scale=0.4]{figures3/GeometryListDlg.png}
-\caption{The Geometry list dialog.}
-\end{figure}
-Please note that compute ROI is not implemented. It is just a place holder to remind me to implement it.
+[[figures/muhrecScreenShots/geometryListDlg.png]]
 
 # Reconstruction with cone beam
 Cone beam reconstruction requires a different back-projection module and an extended geometry compared to the parallel beam reconstruction previously described. The typical use case is for X-ray data, but it is also beneficial to use conebeam reconstruction for neutron imaging data. This corrects for the penumbra blurring that can be observed for low collimated beams when large samples are scanned.
 
-Starting from a clean configuration [File]$\rightarrow$[New] you have to make some changes that are described below.
+Starting from a clean configuration [File]=>[New] you have to make some changes that are described below.
 
-Cone beam reconstruction is a feature under development. This means you cannot expect the same reconstruction speed as you are used to with the parallel beam back projection. In fact, you have to wait long time for a few slices depending on system. 
+Cone beam reconstruction is a feature under development. This means you cannot expect the same reconstruction speed as you are used to with the parallel beam back projection. In fact, you may have to wait long time for a few slices depending on system. 
 
 ## Configure the geometry
-The geometry needs to be described with more detail for cone beam reconstruction. This is enabled by setting the check box Cone beam in the geometry field of configure projections. This activates the "Advanced geometry" tab. In this tab, you can set the distances from source to the rotation axis of the object/sample and to the detector. These distances define the magnification for the measurement and should be available from the experiment meta data.  The next parameters to set is the position where the beam hits the detector perpendicular to the detector plane (piercing point). This position is given in pixels relative to the global detector area. 
+The geometry needs to be described with more detail for cone beam reconstruction. This is enabled by setting the check box Cone beam in the geometry field of configure projections. This activates the "Advanced geometry" tab. 
+[[figures/muhrecScreenShots/geometryWithCBPars.png]]
+In this tab, you can set the distances from source to the rotation axis of the object/sample and to the detector. These distances define the magnification for the measurement and should be available from the experiment meta data.  The next parameters to set is the position where the beam hits the detector perpendicular to the detector plane (piercing point). This position is given in pixels relative to the global detector area. 
 ## Configure the processing chain
-The typical preprocessing chain for a cone beam reconstruction include
+The typical preprocessing chain for a cone beam reconstruction includes
 * Projection normalization and negative logarithm
 * Spot cleaning.
 * Ring cleaning.
 
-The projection filter used for parallel beam reconstruction is not needed as it is part of the CBCT back-projection module. Finally, you also have to change the back-projection module which is located in the file \verb+libFDKBackProjectors+. It is recommended to use the \verb+fdkbp_single+ module as this module process the data faster. 
+The projection filter used for parallel beam reconstruction is not needed as it is part of the CBCT back-projection module. Finally, you also have to change the back-projection module which is located in the library file libFDKBackProjectors. It is recommended to use the fdkbp_single module as this module process the data faster (with a negligible loss of quality). 
