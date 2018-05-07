@@ -21,7 +21,7 @@ The installation process of MuhRec are very limited. There is currently no insta
 * There could be new parameters added to the configuration of each release, therefore it is recommended to start with a new project (file => new) when you update.
 * If start-up problems persist you have to take the long trip:
 
-    * Delete the file CurrentRecon.xml from the folder \verb+<home path>/.imagingtools+
+    * Delete the file CurrentRecon.xml from the folder \<home path\>/.imagingtools+
     * Start muhrec
     * Delete all processing modules and add them again. Browse for the dynamic library with preprocessing modules (mostly stdpreprocmodules etc., don't take the file with GUI in the filename)
     * Press configure on the back projector and browse for the file stdbackproj.
@@ -30,22 +30,14 @@ The installation process of MuhRec are very limited. There is currently no insta
 
 ## Set projection information and geometry
 The first view you see when MuhRec starts is the place where you can enter information about the projection data (Figure \ref{fig_ProjectionGeometry}). The upper part of the view is used to specify paths and filenames. The lower part describes the projection geometry.  
-\begin{figure}[ht!]
-\centering
- \includegraphics[width=0.8\textwidth]{figures3/Main_DataAndGeometry.png}
-\caption{The projection and geometry tab}\label{fig_ProjectionGeometry}
-\end{figure}
+[[figures/muhrecScreenShots/projectionTab.png]]
 
-The projection data (radiographs) is the input to the reconstruction and in contrast to most other reconstruction tools you never have to explicitly build sinogram files. You can also provide open beam and dark current reference images in this view. The projection files are chosen using the browse button. Locate and select any projection file in the data set. When you return from the file dialog the filename mask appears in the path field. When you enter the file mask of the projection files manually the general format is \verb+basename####.ext+, where the base name can be any string. The file extension is used to determine image file type and must be correctly specified (currently supported are fits extensions fits,fit,fts and TIFF extensions tif and tiff). Finally the \verb+#+ are place holders for the file index. The number of place holders defines how the zero padding should be used. Some examples using two place holders: \verb+proj_##.tif+ will give the filenames \verb+proj_00.tif+ to \verb+proj_99.tif+, and thereafter \verb+proj_100.tif+ etc. If you omit the \verb+#+ at all the indices will be inserted after the base name and before the extension without zero padding.
+The projection data (radiographs) is the input to the reconstruction and in contrast to most other reconstruction tools you never have to explicitly build sinogram files. You can also provide open beam and dark current reference images in this view. The projection files are chosen using the browse button. Locate and select any projection file in the data set. When you return from the file dialog the filename mask appears in the path field. When you enter the file mask of the projection files manually the general format is _basename####.ext_, where the base name can be any string. The file extension is used to determine image file type and must be correctly specified (currently supported are fits extensions fits,fit,fts and TIFF extensions tif and tiff). Finally the _#_ are place holders for the file index. The number of place holders defines how the zero padding should be used. Some examples using two place holders: _proj\_##.tif_ will give the filenames _proj\_00.tif_ to _proj\_99.tif_, and thereafter _proj\_100.tif_ etc. If you omit the _#_ at all the indices will be inserted after the base name and before the extension without zero padding.
 
 Once you have defined projection path you have to set the first and last projection indices as well as the file stride. The stride can be used to reduce the number of projections for test purposes when you want a quick reconstruction. The first index can be any positive number smaller than the last projection index.
 
 During the experiments it may happen that projections are retaken. Depending on the acquisition system these files may remain in the sequence. MuhRec provides a skip list to exclude retakes from the reconstruction. A dialog is povided to make the search for the retakes easier. The dialog use the intensity variations in the dose ROI and you only have to give the expected number of projections and the dialog finds the indices with the lowest dose. 
-\begin{figure}[ht!]
-\centering
- \includegraphics[width=0.8\textwidth]{figures3/Dialog_SkipList.png}
-\caption{The skip list dialog.}\label{fig_SkipList}
-\end{figure}
+[[figures/muhrecScreenShots/skipListDlg.png]]
 The skip list created when you reduce the number of expected projections. A word of caution; the plot is instantaneously updated so when you retype the number it redraws the plot for each digit with the effect that the first digit tries to add all projections to the skip list. The better way is to decrease step wise using the decrease button of the field. 
 
 Below the projection information you find some fields for rotation, flip. The projection flip works well, but there are some problems with the rotation.
@@ -58,7 +50,7 @@ When all file parameters are set you can click the preview button to see the pro
 The geometry is essential for the reconstruction. The most important is the center of rotation which has to be determined to sub-pixel accuracy. Other parameters defines the number of slices and the margins of the projections. The projection configuration dialog helps you to find the center of rotation. The estimated value should be seen as a starting point for the fine tuning. Depending on the sample shape, noise level, and artifacts the estimate may deviate by several pixels from the true center. 
 
 If your projection data was acquired with a tilted axis of rotation it will have an impact on the reconstructed data. For small tilts, this looks like a shift in center of rotation. Only the slice you tuned the center of rotation for will be correctly reconstructed, on other slices the degradation will increase with the distance from the tuned slice. 
-Small tilts ($<$1$^{\circ}$) can be corrected. The correction for larger tilt angles is still a pending feature.
+Small tilts (<1&deg;) can be corrected. The correction for larger tilt angles is still a pending feature.
 
 Finally, you can also set the pixel size of the projections (unit mm). This information is needed if you want the gray-levels of the pixels to have the unit cm\textsuperscript{-1}. The pixel size is also written as resolution in the slice image files.
 
