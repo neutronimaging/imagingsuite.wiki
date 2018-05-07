@@ -67,32 +67,19 @@ When you start a reconstruction the used parameters are automatically save in th
 ## Configure the processing chain
 ### Pre-processing chain
 When the geometry is configured you can switch to the processing tab,
-figure(\ref{fig_processtab})
-\begin{figure}
- \centering
-\includegraphics[width=0.8\textwidth]{figures3/Main_Modules.png}
-\caption{The process chain configuration tab.}\label{fig_processtab}
-\end{figure}
+[[figures/muhrecScreenShots/moduleConfigTab.png]]
 On this tab, you can configure the chain of preprocessing modules. This means you can add new modules if your data requires some special treatment and you can edit the module parameters in the field to the left of the module list. Many modules have wizards to help with the configuration. It may take some time to open the wizard for the modules that require projection data since the data is read and processed by the preceeding modules.
 
 ### The back-projector
 It is also possible to change back-projector and configure its parameters. The most important parameter is the buffer size. This parameter has a direct effect on the memory consumption during the reconstruction. Mostly it is sufficient to select a back projector and use the default parameters.
 
-### Project information
-Until now we have omitted the information tab, figure
-(\ref{fig_projectinfotab}).
-\begin{figure}[ht!]
-\centering
-\includegraphics[width=0.9\textwidth]{figures3/Main_Information.png}
-\caption{The project information tab.}\label{fig_projectinfotab}
-\end{figure}
-This tab allows you to enter information about the experiment. The name you enter in the fields will be written to the image file headers of the reconstructed slices.
-
 ## Reconstruction
 
 ### Start the processing
-Once the parameters for the reconstruction have been set you can start the reconstruction by pressing the 'Start~Reconstruction' button. There are however
-two modes to consider; for small data sets you can do the reconstruction in interactive mode. This means that you after the finished reconstruction can adjust the gray levels and select destination folder, file name, and file format. When the selected matrix is to large for the available memory a dialog that gives you the options to reconstruct directly to disk with the setting on the matrix tab or to cancel the started reconstruction. If you select the direct streaming option for the reconstruction there will be no output in the slice display.
+Once the parameters for the reconstruction have been set, you can start the reconstruction by selecting the reconstruction menu. There are two modes to consider; for small data sets you can do the reconstruction in interactive mode. This means that you after the finished reconstruction can adjust the gray levels and select destination folder, file name, and file format. When the selected matrix is to large for the available memory a dialog that gives you the options to reconstruct directly to disk with the setting on the matrix tab or to cancel the started reconstruction. 
+[[figures/muhrecScreenShots/reconDlg.png]]
+
+If you select the direct streaming option for the reconstruction there will be no output in the slice display.
 
 Often it is recommended to make a small test reconstruction to check the quality of the selected parameters. Select between 16 and 64 slices in a relevant region of the sample and reconstruct them. It may take some iterations until you have tuned all everything as you want it. 
 
