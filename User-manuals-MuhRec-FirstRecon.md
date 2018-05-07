@@ -8,16 +8,17 @@ The installation process of MuhRec are very limited. There is currently no insta
 * Copy (and rename) it to the location of your preference.
 * Locate the executable
 
-    * <b>Windows</b> <Muhrec folder>/muhrec3.exe+ <br />There may be some problems starting under windows:
+    * <b>Windows</b> \<Muhrec folder\>/muhrec3.exe <br />There may be some problems starting under windows:
 
-	*  If you get the error message that MSVCR110.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2012. Please download the 64-bit version of  [https://www.microsoft.com/en-us/download/details.aspx?id=30679](Microsoft Visual C++ 2012 Redistributable) from Microsoft and install.
-	*  If you get the error message that MSVCR120.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2013. Please download the 64-bit version of [https://www.microsoft.com/en-US/download/details.aspx?id=40784](Microsoft Visual C++ 2013 Redistributable) from Microsoft and install (unfortunately there is no direct link).
-	* If you get the error message that VCOMP140.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2015. Please download the 64-bit version of  [https://www.microsoft.com/en-us/download/details.aspx?id=53587](Microsoft Visual C++ 2015 Redistributable) from Microsoft and install.
+	*  If you get the error message that MSVCR110.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2012. Please download the 64-bit version of [Microsoft Visual C++ 2012 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=30679) from Microsoft and install.
+	*  If you get the error message that MSVCR120.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2013. Please download the 64-bit version of 
+[Microsoft Visual C++ 2013 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=40784) from Microsoft and install (unfortunately there is no direct link).
+	* If you get the error message that VCOMP140.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2015. Please download the 64-bit version of [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=53587) from Microsoft and install.
 
     * <b>MacOS</b> The muhrec3.app is the executable
-    * <b>Linux</b> <Muhrec folder>/muhrec3 is a script setting environment variables and call the application. 
+    * <b>Linux</b> \<Muhrec folder\>/muhrec3 is a script setting environment variables and call the application. 
 
-* There could be new parameters added to the configuration of each release, therefore it is recommended to start with a new project (file$\rightarrow$new) when you update.
+* There could be new parameters added to the configuration of each release, therefore it is recommended to start with a new project (file => new) when you update.
 * If start-up problems persist you have to take the long trip:
 
     * Delete the file CurrentRecon.xml from the folder \verb+<home path>/.imagingtools+
