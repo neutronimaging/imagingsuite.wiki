@@ -68,26 +68,28 @@ The current reconstruction configuration is stored in the file CurrentRecon.xml 
 ### Pre-processing chain
 When the geometry is configured you can switch to the processing tab,
 [[figures/muhrecScreenShots/moduleConfigTab.png]]
-On this tab, you can configure the chain of preprocessing modules. This means you can add new modules if your data requires some special treatment and you can edit the module parameters in the field to the left of the module list. Many modules have wizards to help with the configuration. It may take some time to open the wizard for the modules that require projection data since the data is read and processed by the preceeding modules.
+On this tab, you can configure a chain of preprocessing operations (modules) to apply on the projection data prior to reconstructing. Some modules are a natural part of the reconstruction (e.g. Normalisation and Projection filter), while others are added to suppress unwanted information. This means you can add new modules if your data requires some special treatment and you can edit the module parameters manually in the field to the left of the module list or by wizards. Most modules have a wizard to help with the configuration through visual feedback showing the effect of each operation. It may take some time to open the wizard for the modules. This delay is because the data is read and processed by the modules that precede the selected module.
+
+New modules are added by pressing the add button. The dialog that opens lets you select a library containing modules (StdPreproc is chosen by default). The combo box lets you select a module. Confirm you choice by pressing OK. The new module can be dragged to the intended position in the processing chain.
 
 ### The back-projector
-It is also possible to change back-projector and configure its parameters. The most important parameter is the buffer size. This parameter has a direct effect on the memory consumption during the reconstruction. Mostly it is sufficient to select a back projector and use the default parameters.
+It is also possible to change back-projector and configure its parameters. Mostly it is sufficient to select a back projector and use the default parameters. Changing back-projector parameters is an advanced topic that requires understanding of the implementation of the algorithm. The most important parameter is the buffer size. This parameter has a direct effect on the memory consumption during the reconstruction. 
 
 ## Reconstruction
 
 ### Start the processing
-Once the parameters for the reconstruction have been set, you can start the reconstruction by selecting the reconstruction menu. There are two modes to consider; for small data sets you can do the reconstruction in interactive mode. This means that you after the finished reconstruction can adjust the gray levels and select destination folder, file name, and file format. When the selected matrix is to large for the available memory a dialog that gives you the options to reconstruct directly to disk with the setting on the matrix tab or to cancel the started reconstruction. 
+Once the parameters for the reconstruction have been set, you can start the reconstruction by selecting the reconstruction menu. There are two modes to consider; for small data sets you can do the reconstruction in interactive mode. This means that you can adjust the gray levels and select destination folder, file name, and file format after the finished reconstruction. When the selected matrix is too large for the available memory a dialog that gives you the options to reconstruct directly to disk using the configuration on the matrix tab or to cancel the started reconstruction. 
 [[figures/muhrecScreenShots/reconDlg.png]]
 
 If you select the direct streaming option for the reconstruction there will be no output in the slice display.
 
-Often it is recommended to make a small test reconstruction to check the quality of the selected parameters. Select between 16 and 64 slices in a relevant region of the sample and reconstruct them. It may take some iterations until you have tuned all everything as you want it. 
+It is often recommended to make a small test reconstruction to check the quality of the selected parameters. Select between 16 and 64 slices in a relevant region of the sample and start reconstruction. It may take some iterations until you have tuned everything as you want it. 
 
 * Center of rotation
 * Axis tilt
 * Artefact cleaning
 
-When you are satisfied with the result you can reconstruct the whole data set in a single run. This may take some time and in the beginning it is recommended to deactivate the cleaning modules to speed up things.
+This may take some time and in the beginning it is recommended to deactivate the cleaning modules to speed up things. When you are satisfied with the result you can reconstruct the whole data set in a single run.
 
 ### Finalize the data
 When the reconstructor finished processing the data you are automatically directed to the 'Results'-tab.
@@ -96,9 +98,9 @@ When the reconstructor finished processing the data you are automatically direct
 Here, you see a histogram of the reconstructed data. The vertical lines in the histogram show the gray-level interval used to display the reconstructed slice in the viewer. These levels will also be used to in the conversion to integer formats. You can change the gray level interval in the entry fields on the top.
 Two convenience buttons are provided to select intervals based on 95% and 99% of the pixels.
 
-A slider can be used to browse through the slices. By sliding through the slices you can inspect the slices to check that the gray interval is correctly set. You can also see if there are any artifacts in your data.
+A slider can be used to browse through the slices. By sliding through the slices you can inspect the slices to check that the gray interval is correctly set. You can also check if there are any artefacts that needs attention in your data.
 
-Once you are satisfied with the image settings and reconstruction quality you can save the slices. To do this you have to select the destination folder and enter the file mask for the slices. The mask has the same format as the projection data i.e. \verb+base####.ext+. The extension must be entered manually as it is not adapted to the selected file type. The last selection to make is the file format which can be either tiff with different bit depths or matlab binary.
+Once you are satisfied with the image settings and reconstruction quality you can save the slices. To do this you have to select the destination folder and enter the file mask for the slices. The mask has the same format as the projection data i.e. _base####.ext_. The extension must be entered manually as it is not adapted to the selected file type. The last selection to make is the file format which can be tiff with different bit depths.
 
 When you do the final reconstruction it is likely that you have to stream direct to disk and lose the interaction feature. A dialog asking for the destination will appear if this is needed \ref{fig_bigdata}. The memory size limit can be set in the parameter file. 
 \begin{figure}
