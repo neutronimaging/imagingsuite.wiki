@@ -131,67 +131,58 @@ Object file: libStdPreprocModules.so
 
 ## GeneralFilter
 This module provides a convolution filter. 
+
+* size - 3
+* type - box (the only supported)
+
 Object file: libStdPreprocModules.so
-\begin{description}
- \item[size]3
- \item[type]box (the only supported)
-\end{description}
 
 ### PolynomialCorrection
 This module applies a polynomial to each pixel value. This is used to correct for beam hardening effects in the reconstructed image.
+
 Object file: libStdPreprocModules.so
-\begin{description}
- \item[Coefficents] The coefficients of the terms of the polynomial starting with $a_0$ i.e. there must be PolynomialDegree+1 values.\\ Default value: 0.0 1.0
- \item[PolynomialDegree] Sets the polynomial degree, the module can handle up to the 8th degree. \\Default value: 1
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[scale=0.5]{figures3/ConfPolyCorr.png}
-\caption{The projection filter configuration dialog.}
-\end{figure}
+
+* Coefficents - The coefficients of the terms of the polynomial starting with a<sub>0</sub> i.e. there must be PolynomialDegree+1 values.<br/> Default value: 0.0 1.0
+* PolynomialDegree - Sets the polynomial degree, the module can handle up to the 8th degree. <br/>Default value: 1
+[[figures/muhrecScreenShots/polynomialCorrection.png]]
 
 ### BasicRingClean
-The basic ring clean subtracts a high-pass filtered average sinogram from all sinogram. This a rather crude way of ring correction but it will cancel some of the rings.\\
+The basic ring clean subtracts a high-pass filtered average sinogram from all sinogram. This a rather crude way of ring correction but it will cancel some of the rings.
+
 Object file: libStdPreprocModules.so
 
 ### MedianMixRingClean
 Ring artifacts are with line artifacts the most common artifact in a CT slice. This is a basic method for correcting ring artifacts. It identifies outliers in the average sinogram and corrects them by the local median.
-\begin{description}
- \item[threshold] Sets a threshold on the local variance that identifies an outlier that would cause a ring. \\ Default value: 0.01
-\item[width] Sets a smooth weighting interval for the replacement. Typically this value is about 10\% of the threshold. \\ Default value: 0.001
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[scale=0.5]{figures/ConfMedMixRing.png}
-\caption{The median mix ring clean configuration dialog.}
-\end{figure}
+
+* threshold - Sets a threshold on the local variance that identifies an outlier that would cause a ring. <br/>
+Default value: 0.01
+* width - Sets a smooth weighting interval for the replacement. Typically this value is about 10% of the threshold. <br/> Default value: 0.001
+[[figures/muhrecScreenShots/ConfMedMixRing.png]]
+The median mix ring clean configuration dialog.
+
 
 Object file: libStdPreprocModules.so
 
 ### WaveletRingClean
 This ring cleaning module works in the sinogram domain. It does the cleaning using a combination of wavelet and fourier transforms\cite{muench2009_stripefilter}. My experience is that shorter wavelets produce better results and mostly three or less levels. Typical effects of over filtering are wide ripples (rings). If you have very wide rings it cn be beneficial to increase the number of levels. 
 
-\noindent Object file: libStdPreprocModules.so
-\begin{description}
- \item[decnum] Number of decomposition levels. \\Default value: 5
- \item[sigma] Width of the Gaussian that forms the stop band. \\ Default value 0.1
- \item[wname]The name of the wavelet base. \\Default value: daub25
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[width=0.75\textwidth]{figures3/WaveletRingCleanDlg.png}
-\caption{Dialog to tune the ring correction using wavelet ringclean. Left panel is original, mid shows the processed sinogram, and the panel to the right shows the difference.}
-\end{figure}
+Object file: libStdPreprocModules.so
+
+* decnum] Number of decomposition levels. \\Default value: 5
+* sigma] Width of the Gaussian that forms the stop band. \\ Default value 0.1
+* wname]The name of the wavelet base. \\Default value: daub25
+[[figures/muhrecScreenShots/waveletRingClean.png]]
+Dialog to tune the ring correction using wavelet ringclean. Left panel is original, mid shows the processed sinogram, and the panel to the right shows the difference.
 
 ### SpotRingClean
-[There are better choices...] Ring cleaning by spot cleaning is an experimental module that is not finished. It cleans some of the rings but the performance is still not satisfying.
+There are better choices... Ring cleaning by spot cleaning is an experimental module that is not finished. It cleans some of the rings but the performance is still not satisfying.
+
+
+* gamma - Threshold level in the detection image. <br/>Default value: 0.01
+* iterations - Number of times the filter should be repeated. <br/>Default value: 1
+* sigma - Width of the mixing interval. <br/>Default value: 0.001
 
 Object file: libStdPreprocModules.so
-\begin{description}
- \item[gamma] Threshold level in the detection image. \\Default value: 0.01
- \item[iterations] Number of times the filter should be repeated. \\Default value: 1
- \item[sigma] Width of the mixing interval. \\ Default value: 0.001
-\end{description}
 
 ### TranslatedProjectionWeighting
 This module weights the projections near the center of rotation to provide a smooth stitching of the projection data when you reconstruct data that is acquired with the center near the edge. This is a method to increase the FOV at maintained resolution. We usually don't use this method since it requires twice as many projection for a good result. 
