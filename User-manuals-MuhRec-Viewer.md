@@ -7,7 +7,8 @@ The contrast and brightness can be adjusted by dragging while the right mouse bu
 
 A level dialog appear if you press the key 'l' when the viewer is active (you may have to left click in the viewer area). You can also mark regions in the viewer and press the Get ROI button in ROI selector connected to the viewer.  
 
-You can also obtain region statistics and histogram from a ROI if you press the key 'I'. The statistics are updated when you move or change the shape of the ROI.
-[[figures/muhrecScreenShots/Viewer_InfoDialog.png]]
+You can also obtain region statistics and histogram from a ROI if you press the key 'I'. The statistics are updated when you move or change the shape of the ROI.<br/>
+[[figures/muhrecScreenShots/viewerInfoDialog.png]]<br/>
 The local information dialog of the viewer.
-I have started to implement zoom (+ and -) and pan (press p). To return from the pan mode press r. This is still under development and the ROIs do not appear as expected.
+
+I have started to implement zoom (+ and -) and pan (press 'p'). To return from the pan mode press 'r'. This is still under development and the ROIs do not appear as expected.
