@@ -187,34 +187,29 @@ Object file: libStdPreprocModules.so
 ### TranslatedProjectionWeighting
 This module weights the projections near the center of rotation to provide a smooth stitching of the projection data when you reconstruct data that is acquired with the center near the edge. This is a method to increase the FOV at maintained resolution. We usually don't use this method since it requires twice as many projection for a good result. 
 
-Object file: libStdPreprocModules.so
-\begin{description}
- \item[weightfunction] sigmoid
- \item[width] 5
-\end{description}
+* weightfunction - sigmoid
+* width - 5
 
-### CountNANs
+Object file: libStdPreprocModules.so
+
+## CountNANs
 This module is mainly for debugging use. It counts the number of pixels set to NaN. This can be helpful to identify which module causes the numeric errors in your processing chain.
 
 Object file: libInspectorModules.so
 
-### ProjectionInspector
+## ProjectionInspector
 This module is not fully implemented but is intended to open a display window that shows the projections in their current condition. It generally not recommended to use this module since it is very time consuming to show the data.
 
 Object file: libInspectorModules.so
 
-### SaveProjections
+## SaveProjections
 This module save the projection data in the current state of processing as a set of 32-bit tif images.
 
 Object file: libInspectorModules.so
-\begin{description}
-\item[path] Path to the destination folder 
-\item[filemask] File mask of the written files. It shall always contain a block of \verb+#+'s as placeholder for the file index. Default value:\verb+./projections_####.tif+
-\item[imagetype] Selects the file type of the projection data. It can be either projections or sinograms. \\Default value: projections.
-\item[filetype] Selects the precision of the data in the written files. It can be 8- or 16- bit unsigned or 32 bit floating point.\\Default value: 32bit floating point.
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[width=0.5\textwidth]{figures/SaveProjectionsDlg.png}
-\caption{Dialog to set the values of the SaveProjections module.}
-\end{figure}
+* path - Path to the destination folder 
+* filemask - File mask of the written files. It shall always contain a block of _#_'s as placeholder for the file index. Default value: _projections\_####.tif_
+* imagetype - Selects the file type of the projection data. It can be either projections or sinograms. <br/>Default value: projections.
+* filetype - Selects the precision of the data in the written files. It can be 8- or 16- bit unsigned or 32 bit floating point.<br/> Default value: 32bit floating point.
+
+[[figures/muhrecScreenShots/SaveProjectionsDlg.png]]
+Dialog to set the values of the SaveProjections module.
