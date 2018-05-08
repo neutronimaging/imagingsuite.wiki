@@ -91,51 +91,44 @@ The projection filter configuration dialog.
 Object file: libStdPreprocModules.so
 
 ### ISSfilter
-This is an experimental module used to smooth the projection data. The module uses an inverse scale space filter \cite{burger2006} to filter the individual projections. It seems to improve the SNR with maintained edge sharpness. The filter has some problems with the numerical stability, at least it is difficult to tune. There will be a tuning wizard in the future.
-\begin{description}
- \item[N] Number of solution iterations. \\ Default value 10
- \item[alpha]0.25
- \item[lambda]1
- \item[tau]0.02
-\end{description}
-\begin{figure}[ht!]
-\centering
+This is an experimental module used to smooth the projection data. The module uses an inverse scale space filter Burger et al. (2006) to filter the individual projections. It seems to improve the SNR with maintained edge sharpness. The filter has some problems with the numerical stability, at least it is difficult to tune. There will be a tuning wizard in the future.
+
+* N - Number of solution iterations. <br/> Default value 10
+* alpha - 0.25
+* lambda - 1
+* tau - 0.02
+
 \includegraphics[scale=0.5]{figures/ConfISS.png}
-\caption{The projection filter configuration dialog.}
-\end{figure}
+
+The projection filter configuration dialog.
+
 Object file: libStdPreprocModules.so
 
 ### AdaptiveFilter
-[This filter is still under development] Samples with high aspect ratio between width and thickness have an orientation dependent signal to noise ratio\cite{kachelriess2001_filter}. This filter adaptively applies more smoothing to regions with low transmission.
-\begin{figure}[ht!]
-\centering
-\begin{tabular}{ccc}
-\includegraphics[angle=90, width=0.3\textwidth]{figures/adaptive_raw.png} &
-\includegraphics[angle=90, width=0.3\textwidth]{figures/adaptive_filtered.png} &
-\includegraphics[angle=90, width=0.3\textwidth]{figures/adaptive_diff.png} \\
-(a) & (b) & (c)
-\end{tabular}
-\caption{The effect of the module for adaptive filtering. The unfiltered image (a), reconstruction with the adaptive filter activated (b), and (c) is difference image between the images (a) and (b).}
-\end{figure}
-\begin{description}
- \item[lambda] Threshold at with the smoothing takes place. The value of lambda makes sense in the interval [0.0, 1.0]. \\Default value: 0.1
-  \item[sigma] Defines the width of the mixing interval. This value should mostly be less than 0.1. \\Default value: 0.05
- \item[size] Width of the smoothing filter kernel. \\Default value: 5
-\end{description}
+Samples with high aspect ratio between width and thickness have an orientation dependent signal to noise ratio Kachelriess et al. (2001). This filter adaptively applies more smoothing to regions with low transmission.
+[[figures/adaptive_raw.png]]
+[[figures/adaptive_filtered.png]]
+[[figures/adaptive_diff.png]]
+The effect of the module for adaptive filtering. The unfiltered image (left), reconstruction with the adaptive filter activated (middle), and (right) is difference image between the original and processed images.
+
+* lambda - Threshold at with the smoothing takes place. The value of lambda makes sense in the interval [0.0, 1.0]. <br/>Default value: 0.1
+* sigma - Defines the width of the mixing interval. This value should mostly be less than 0.1. <br/>Default value: 0.05
+* size - Width of the smoothing filter kernel. <br/>Default value: 5
+
 Object file: libStdPreprocModules.so
 
-
-
-### DataScaler
+## DataScaler
 The data scaler makes a linear scaling of the data $k\,x+m$. This can be useful if have preprocessed images that are save in a 16-bit data format.
 
-Object file: libStdPreprocModules.so
-\begin{description}
- \item[offset] The offset ($m$) of the straight line. \\Default value: 0.0
- \item[slope] The slope ($k$) of the straight line. \\Default value: 1.0
-\end{description}
+[[figures/muhrecScreenShots/dataScalerDlg.png]]
+* offset - The offset ($m$) of the straight line. <br/>
+Default value: 0.0
+* slope - The slope ($k$) of the straight line. <br/>
+Default value: 1.0
 
-### GeneralFilter
+Object file: libStdPreprocModules.so
+
+## GeneralFilter
 This module provides a convolution filter. 
 Object file: libStdPreprocModules.so
 \begin{description}
