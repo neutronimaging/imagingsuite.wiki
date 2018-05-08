@@ -18,80 +18,76 @@ This module computes the flat field correction of the projections. The correctio
 
 Object file: libStdPreprocModules.so
 
-### SpotClean2
-Spots are the most frequent outlier artifacts encountered in neutron imaging. These appear as line artifacts in the reconstructed data. There is a large benefit in using the spot-cleaning algorithm since this increases the signal to noise ratio in the matrix significantly.
+## Spot cleaning
+Spots are the most frequent outlier artifacts encountered in neutron imaging. These appear as line artifacts in the reconstructed data. There is a large benefit in using the spot-cleaning algorithm since this increases the signal to noise ratio in the matrix significantly.<br/>
 
-Line artifact cleaning is parameterized by two parameters; the threshold level and a fuzziness parameter around the threshold. Mostly, the fuzzy width parameter is set to about 10\% of the threshold.
-\begin{figure}[ht!]
-\centering
-\begin{tabular}{cc}
-\includegraphics[width=0.4\textwidth]{figures/lineartifact_raw.png}&
-\includegraphics[width=0.4\textwidth]{figures/lineartifact_clean.png}\\
+[[figures/modules/lineartifact_raw.png]]
+[[figures/modules/lineartifact_clean.png]]<br/>
 Original & Cleaned
-\end{tabular}
-\caption{The effect of spot cleaning.}\label{fig_spotcleaning}
-\end{figure}
+
+### SpotClean2
+Line artifact cleaning is parameterized by two parameters; the threshold level and a fuzziness parameter around the threshold. Mostly, the fuzzy width parameter is set to about 10\% of the threshold.
 
 The spot cleaning is parameterized by two parameters; the threshold and the mixing fuzziness. The threshold defines the intensity of the pixels to correct.
 All pixels with values exceeding the threshold will be corrected. The second parameter is used for interpolation between the estimated correction values and the original image.
-\[
-p_{corrected}=(1-w)\,p_{original}+w\,p_{estimate}
-\]
+
+<img src="http://latex.codecogs.com/svg.latex?p_{corrected}=(1-w)\,p_{original}+w\,p_{estimate}" border="0"/>
+
 the weight function is a sigmoid centered about the threshold level. This means that some pixels below the threshold will also be involved in the correction.
 
 The spot cleaning configuration wizard helps you to find the correct levels of the two parameters. A threshold function plot in the cumulative histogram shows in which interval the correction will work. When you execute the correction the
 detection map and the the corrected image will be shown. The amount of corrected pixels will also be displayed. This wizard will only show you the region of interest you marked in the projection geometry setting. Therefore, you may want
 to increase the number of slices a while for a better overview during the tuning process of the spot cleaning.
-\begin{description}
- \item[gamma] This is a threshold value setting an allowed variance maximum that discriminates local image variations from actual outliers. \\
+
+* gamma - This is a threshold value setting an allowed variance maximum that discriminates local image variations from actual outliers. <br/>
 Typical value: 0.03
- \item[iterations] This is currently an unused parameter that would iterate the cleaning procedure N times.\\
+* iterations - This is currently an unused parameter that would iterate the cleaning procedure N times.<br/>
 Typical value: 1
- \item[maxlevel] Data clamping parameter, values greater than this level are set to the defined level.\\ Default value: 12
- \item[minlevel]Data clamping parameter, values less than this level are set to the defined level.\\ Typical value: 0
- \item[sigma] A width parameter to allow smooth mixing of the values around the threshold. \\ Default value: 0.005
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[scale=0.5]{figures/ConfSpotClean2.png}
-\caption{The spot clean 2 configuration dialog.}
-\end{figure}
+* maxlevel - Data clamping parameter, values greater than this level are set to the defined level.<br/> 
+Default value: 12
+* minlevel - Data clamping parameter, values less than this level are set to the defined level. <br/> 
+Typical value: 0
+* sigma - A width parameter to allow smooth mixing of the values around the threshold. <br/> 
+Default value: 0.005
+
+[[figures/muhrecScreenShots/spotClean2Dlg.png]]
+The spot clean 2 configuration dialog.
 
 Object file: libStdPreprocModules.so
 
 ### MorphSpotClean
 Morph spot clean uses a gray scale morphological algorithm to find spots. It has the characteristic that also low intensity and wide spots can be corrected. I mostly run this module after normalization but it can also be used on the raw data.
 This is a snap shot of an algorithm under development that already performs well. It is rather slow, so it not recommended to use it during geometry tuning. 
-\begin{description}
-\item[cleanmethod] There are different ways to replace the outliers. The default morphcleanreplace replaces with the value from a smoothed projection. 
-\item[connectivity] The morphological processing operates on pixel neighborhoods. The default value is conn4.
-\item[threshold] The threshold is used to discriminate the outliers from real image data. In the dialog a cumulative histogram helps you to find a suitable threshold 0.006
-\item[detectionmethod] You can select to clean positive, negative, or both types of outliers. Negative (holes) are mostly caused by outliers in the projections while positive (peaks) origniate in the reference data.
-\item[edgesmooth] An initialization parameter for the edge processing. It can be left at the default value 5
-\item[maxarea] Regions with more pixels than this value will be rejected from the spot list. Default value 30.
-\item[maxlevel] Data clamping for gray levels greater than this value. Default value is 12
-\item[minlevel]-0.1
-\item[sigma]0.01
-\item[threading] This is a experimental switch to activate multithreaded processing. Currently , this a slower processing than single threaded. Default value: false
-\end{description}
-\begin{figure}
-\includegraphics[width=\textwidth]{figures3/Dialog_MorphSpotClean.png}
-\caption{The configuration dialog for MorphSpotClean}
+
+* cleanmethod - There are different ways to replace the outliers. The default morphcleanreplace replaces with the value from a smoothed projection. 
+* connectivity - The morphological processing operates on pixel neighborhoods. The default value is conn4.
+* threshold - The threshold is used to discriminate the outliers from real image data. In the dialog a cumulative histogram helps you to find a suitable threshold 0.006
+* detectionmethod - You can select to clean positive, negative, or both types of outliers. Negative (holes) are mostly caused by outliers in the projections while positive (peaks) origniate in the reference data.
+* edgesmooth - An initialization parameter for the edge processing. It can be left at the default value 5
+* maxarea - Regions with more pixels than this value will be rejected from the spot list. Default value 30.
+* maxlevel - Data clamping for gray levels greater than this value. Default value is 12
+* minlevel - -0.1
+* sigma - Width of the mixing function, the value is mostly about 10% of the threshold. Default 0.01
+* threading This is a experimental switch to activate multithreaded processing. Currently , this a slower processing than single threaded. Default value: false
+
+[[figures/muhrecScreenShots/morphSpotClean.png]]
+The configuration dialog for MorphSpotClean
 \end{figure}
 
-### ProjectionFilterSingle
+## ProjectionFilterSingle
 This is a central module for the filtered back-projection algorithm. It applies a ramp filter combined with a apodization window line-wise on the projection data.
-\begin{description}
- \item[cutoff] The cut-off frequency can be used to improve the signal to noise ratio of the reconstruction. As it has a low-pass effect it will smooth the edges in the image. It can take values between 0 and 0.5. \\Default value: 0.5
- \item[filtertype] This parameter controls the shape of the apodization filter. There are several window shapes implemented: ramlak, shepplogan, hanning, hamming, and butterworth. \\Default value: hamming
- \item[order] This parameter is only relevant for the Butterworth filter where it defines the exponent of the filter and thus controls the filter shape. \\ Default value: 0
- \item[usebias] The ramp filter cancels the DC term of the spectrum. The effect is a bias in the reconstruction. By activating this parameter a small value is added to the DC component.\\Default value: true
-\end{description}
-\begin{figure}[ht!]
-\centering
-\includegraphics[scale=0.5]{figures3/Module_ProjectionFilter.png}
-\caption{The projection filter configuration dialog.}
-\end{figure}
+
+* cutoff - The cut-off frequency can be used to improve the signal to noise ratio of the reconstruction. As it has a low-pass effect it will smooth the edges in the image. It can take values between 0 and 0.5. <br/>
+Default value: 0.5
+* filtertype - This parameter controls the shape of the apodization filter. There are several window shapes implemented: ramlak, shepplogan, hanning, hamming, and butterworth. <br/>
+Default value: hamming
+* order - This parameter is only relevant for the Butterworth filter where it defines the exponent of the filter and thus controls the filter shape.<br/> 
+Default value: 0
+* usebias - The ramp filter cancels the DC term of the spectrum. The effect is a bias in the reconstruction. By activating this parameter a small value is added to the DC component.<br/>
+Default value: true
+[[figures/muhrecScreenShots/projectionFilter.png]]
+The projection filter configuration dialog.
+
 Object file: libStdPreprocModules.so
 
 ### ISSfilter
