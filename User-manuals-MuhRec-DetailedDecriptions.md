@@ -14,6 +14,7 @@ This equation includes correction for variations in the neutron dose.
 This module computes the flat field correction of the projections. The correction is followed by the negative logarithm. The module uses the reference images entered in the projection information tab.
 * uselut - Selects if the computation should be supported by a LUT to gain some speed.<br/> Values:true/false.<br/>Default: false (it does not bring anything)
 * usenormregion - Selects if the norm region should be used for dose correction. <br/>Values:true/false. <br/>Default: true
+
 [[figures/muhrecScreenShots/fullLogNormDlg.png]]
 
 Object file: libStdPreprocModules.so
