@@ -2,8 +2,8 @@
 MuhRec supports input projection data in the formats: TIFF, FITS, and Matlab
 binary. Normally the filenames of the projections are sequentially ordered and
 each file has a base name and an index number. To enter the file name in the
-projection entry field you should use the format \verb+base_####.ext+. The
-number of \# tells MuhRec how many zeros to use in the formatting. The \#'s can
+projection entry field you should use the format _base\_####.ext_. The
+number of _#_ tells MuhRec how many zeros to use in the formatting. The _#_'s can
 be placed anywhere in the name string. The extension indicates which file format
 to use.
 
@@ -18,14 +18,14 @@ An alternative way to enter the projection data with a text file. The advantage
 of this approach is that you can use any filename and for each projection and
 you can specify the acquisition angle for each projection.
 The format of the file is
-\begin{verbatim}
-angle0 <tab> fileA.ext
-angle1 <tab> fileB.ext
-.
-.
-.
-angleN <tab> fileXYZ.ext
-\end{verbatim}
+
+* angle0 \<tab\> fileA.ext
+* angle1 \<tab\> fileB.ext
+*
+*
+*
+* angleN \<tab\> fileXYZ.ext
+
 The you use a text file to specify the projection data. You can use the file
 index numbers to select intervals in the file list. The first line in the file
 has index 1. Stepping does not work.
