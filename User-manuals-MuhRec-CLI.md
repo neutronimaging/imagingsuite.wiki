@@ -1,27 +1,27 @@
-\section{Reconstructing from the command line}\label{sec_cmdline}
+#Reconstructing from the command line
 In addition to the GUI you can also start MuhRec from the command line. This can done by typing
-\begin{verbatim}
+```
 muhrec3 -f parameters.xml
-\end{verbatim}
+```
 The file parameters.xml contains all settings needed for the reconstruction.
 This is also the same type of files written by GUI. In appendix
-\ref{sec_fileformat} an example of the parameter file is given.
+ an example of the parameter file is given.
 
 The command line option is useful for batch reconstructions. The parameter files
 for all reconstruction jobs can be prepared with the GUI. In some cases there
 are only a few parameters that change between the data sets. In this case you can add these parameters on the command line using the format:
-\begin{verbatim}
+```
 muhrec3 -f parameters.xml block1:parameter1=value1 block2:parameter2=value2 
-\end{verbatim}
-The \verb+block+ is the xml block in the parameter file (userinformation, system, projections, matrix) and \verb+parameter+ is the parameter you want to modify with \verb+value+.  Please note that each parameter argument must be a single string each space will be interpreted as delimiter for a new argument. Therefore if you want to change an array parameter you have to use "\ldots" to enclose the argument.  Eg.
-\begin{verbatim}
+```
+The _block_ is the xml block in the parameter file (userinformation, system, projections, matrix) and _parameter_ is the parameter you want to modify with _value_.  Please note that each parameter argument must be a single string each space will be interpreted as delimiter for a new argument. Therefore if you want to change an array parameter you have to use "\ldots" to enclose the argument.  Eg.
+```
 muhrec3 -f parameters.xml "projections:roi=10 10 100 100" 
-\end{verbatim}
+```
 Muhrec use less memory when it is operated in CLI mode. 
 
-\subsubsection{Invoking Muhrec from a script}
+##Invoking Muhrec from a script
 Sometimes it is convenient to use a script to run muhrec. Here is an example using python. The example uses the CLI interface, which may not be the best way but at least it solves the problem.
-\begin{verbatim}
+```python
 #!/usr/bin/env python
 
 print("Processing some frames.")
@@ -47,6 +47,6 @@ for i in range(firstframe,lastframe) :
 	scanarc="projections:scanarc="+str(angle)+" "+str(angle+180)
 	# call the reconstruction
 	call([muhrec, "-f", cfgpath, firstindex, lastindex, matrixname, scanarc])
-\end{verbatim}
+```
 
 This script assumes that you have a well configured Recon.xml file and that the data is acquired as a long sequence, e.g. a time series of CTs.
