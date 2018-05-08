@@ -10,11 +10,9 @@ The pivot is used for long samples where the turn table is located far away from
 the detector. For a single data set this parameter is less important than when
 you have several scans that you want to merge after the completed
 reconstruction. It is not possible to correct for both detector and pivot tilt
-simultaneously in the current version. Figure \ref{fig_axistilt} shows the two
+simultaneously in the current version. The figure below shows the two
 different detector rotations.
 
-\begin{figure}[ht!]
-\centering
-\includegraphics{figures/axis_tilt.pdf}
-\caption{Possible acquisition axis tilts.}\label{fig_axistilt}
-\end{figure}
+[[figures/axis_tilt.png]]
+
+Possible acquisition axis tilts.
