@@ -21,19 +21,16 @@ Object file: libStdPreprocModules.so
 ### SpotClean2
 Spots are the most frequent outlier artifacts encountered in neutron imaging. These appear as line artifacts in the reconstructed data. There is a large benefit in using the spot-cleaning algorithm since this increases the signal to noise ratio in the matrix significantly.
 
-Line artifact cleaning is parameterized by two parameters; the threshold level and a fuzziness parameter around the threshold. Mostly, the fuzzy width parameter is set to about 10\% of the threshold.
-\begin{figure}[ht!]
-\centering
-\begin{tabular}{cc}
-\includegraphics[width=0.4\textwidth]{figures/lineartifact_raw.png}&
-\includegraphics[width=0.4\textwidth]{figures/lineartifact_clean.png}\\
+Line artifact cleaning is parameterized by two parameters; the threshold level and a fuzziness parameter around the threshold. Mostly, the fuzzy width parameter is set to about 10\% of the threshold.<br/>
+
+[[figures/modules/lineartifact_raw.png]]
+[[figures/mpodules/lineartifact_clean.png]]<br/>
 Original & Cleaned
-\end{tabular}
-\caption{The effect of spot cleaning.}\label{fig_spotcleaning}
-\end{figure}
+
 
 The spot cleaning is parameterized by two parameters; the threshold and the mixing fuzziness. The threshold defines the intensity of the pixels to correct.
 All pixels with values exceeding the threshold will be corrected. The second parameter is used for interpolation between the estimated correction values and the original image.
+<img src="http://latex.codecogs.com/svg.latex?p_{corrected}=(1-w)\,p_{original}+w\,p_{estimate}" border="0"/>
 \[
 p_{corrected}=(1-w)\,p_{original}+w\,p_{estimate}
 \]
