@@ -105,10 +105,10 @@ The projection filter configuration dialog.
 Object file: libStdPreprocModules.so
 
 ### AdaptiveFilter
-Samples with high aspect ratio between width and thickness have an orientation dependent signal to noise ratio Kachelriess et al. (2001). This filter adaptively applies more smoothing to regions with low transmission.
+Samples with high aspect ratio between width and thickness have an orientation dependent signal to noise ratio Kachelriess et al. (2001). This filter adaptively applies more smoothing to regions with low transmission.<br/>
 [[figures/modules/adaptive_raw.png]]
 [[figures/modules/adaptive_filtered.png]]
-[[figures/modules/adaptive_diff.png]]
+[[figures/modules/adaptive_diff.png]]<br/>
 The effect of the module for adaptive filtering. The unfiltered image (left), reconstruction with the adaptive filter activated (middle), and (right) is difference image between the original and processed images.
 
 * lambda - Threshold at with the smoothing takes place. The value of lambda makes sense in the interval [0.0, 1.0]. <br/>Default value: 0.1
