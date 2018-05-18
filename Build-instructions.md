@@ -1,6 +1,16 @@
 # Prerequisites 
 Install the build environment and libraries described on 
+## MacOS and Linux
 Set the environment variable QT_PATH on MacOS and Linux. This variable will be used by build and deployment scripts to find build tools for the used Qt distribution. By using this variable there is no need to locally modify the build scripts.
+
+## Windows
+Set the user environment variables 
+- WORKSPACE to the location of your git root folder e.g. \%USERPROFILE\%\\git 
+- QTBINPATH to the bin folder of your Qt installation e.g. C:\Qt\5.9\msvc2015_64\bin. It is important to select the compiler version you intend to use when you compile the suite.
+- MSVCVARPATH to the folder containing the vcvarsall.bat for the compiler you want to use. This can vary a lot depending on the compiler version you are using.
+
+Note: The environment variables are configured in the system setting. The easiest way to find the dialog is to use system search and ask for "environment variables". 
+
 
 # Build in Qt Creator
 Building in Qt Creator is best done by creating a session including the required projects. Typically, the following projects are needed:
