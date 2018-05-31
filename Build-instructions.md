@@ -21,7 +21,7 @@ Building in Qt Creator is best done by creating a session including the required
 * The application(s)
 
 # Build with scripts
-The build scripts in the folder imagingsuite/builds are set up to build all projects from scratch. You can use it directly after cloning the repository. You can either call each build script individually or the build_all.sh which builds all projects at once. Build all takes about 5 minutes to complete.
+The build scripts in the folder imagingsuite/builds are set up to build all projects from scratch. You can use it directly after cloning the repository. You can either call each build script individually or the build_all.sh which builds all projects at once. Build all has the advantage that the component are built in the correct order. The build takes about 5 minutes to complete, this may vary depending on your computer.
 
 # Deployment 
 Locate the deployment scripts for each application in the applications folder. The script will bundle prepare the binaries for distribution. 
