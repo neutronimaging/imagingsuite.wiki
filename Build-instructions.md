@@ -14,7 +14,7 @@ Note: The environment variables are configured in the system setting. The easies
 
 # Build in Qt Creator
 Building in Qt Creator is best done by creating a session including the required projects. Typically, the following projects are needed:
-* Core libraries: kipl and moduleconfig
+* Core libraries: kipl, moduleconfig, and readerconfig
 * ImagingAlgorithms
 * Framework libraries
 * GUI: At least QtAddons but most likely also QModuleConfigurator
