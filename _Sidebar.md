@@ -4,3 +4,4 @@
 * [Project organization](https://github.com/neutronimaging/imagingsuite/wiki/Project-structure)<br />
 * [User manuals](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals)<br />
     * [MuhRec](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
+* [Tutorial videos](https://github.com/neutronimaging/imagingsuite/wiki/Tutorial-videos)<br />
