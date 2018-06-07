@@ -1,7 +1,10 @@
 # Prerequisites 
 Install the build environment and libraries described on 
 ## MacOS and Linux
-Set the environment variable QT_PATH on MacOS and Linux. This variable will be used by build and deployment scripts to find build tools for the used Qt distribution. By using this variable there is no need to locally modify the build scripts.
+Set the environment variables on MacOS and Linux
+- WORKSPACE
+- QT_PATH 
+This variable will be used by build and deployment scripts to find build tools for the used Qt distribution. By using this variable there is no need to locally modify the build scripts.
 
 ## Windows
 Set the user environment variables 
