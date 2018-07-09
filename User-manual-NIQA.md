@@ -1,4 +1,5 @@
 # Table of contents
+* [Introduction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-introduction)
 * [Sample descriptions](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-samples)
 * [Experiment guide](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-experiments)
 * Analysing the data
