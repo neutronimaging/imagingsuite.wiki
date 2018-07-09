@@ -7,6 +7,7 @@
     * [Edge sample analyses 2D](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-2dEdge)
     * [Edge sample analysis 3D](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-3dEdge)
     * [Ball bundle analysis](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-balls)
+* [Test data](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-testdata)
 
 # Related publications
 If you use the results in a publication. The following publication should be cited: <br/>
