@@ -10,4 +10,6 @@
 
 # Related publications
 If you use the results in a publication. The following publication should be cited: <br/>
-* Anders P. Kaestner, _MuhRec A new tomography reconstructor_, Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated EquipmentVolume 651, Issue 1, 21 September 2011, Pages 156-160, [doi:10.1016/j.nima.2011.01.129](https://doi.org/10.1016/j.nima.2011.01.129)
+* A.P. Kaestner et al., _Samples to Determine the Resolution of Neutron Radiography and Tomography_,Physics Procedia,Volume 88, 2017, Pages 258-265, [10.1016/j.phpro.2017.06.036](https://doi.org/10.1016/j.phpro.2017.06.036)
+* A.P. Kaestner et al., _Verifying Neutron Tomography Performance using Test Objects_,
+Physics Procedia, Volume 43, 2013, Pages 128-137, [10.1016/j.phpro.2013.03.016](https://doi.org/10.1016/j.phpro.2013.03.016)
