@@ -11,8 +11,21 @@ Release still pending
 ### Milestones
 
 ## Development cycle 3 \[Dec 2018 - May 2019\]
-### Started tasks
+
 ### Milestones
+M2.1 Reconstruction using iterative reconstruction techniques demonstrated 
+M4.2 A concept for publishing tutorials has been developed.
+M5.1 Handling common data file formats. 
+M5.2 Scripting enabled through python integration. 
+
+### Started tasks
+T3.1 Develop and evaluate tools for Bragg edge analysis. 
+Currently: Reading on Rietveld literature, working with experiment data.
+T2.1 CT reconstruction 
+T2.3 Handling of regions and binning.
+T2.x Redesign of analysis pipeline and UI [new task]
+T4.2 Provide tutorial material
+
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
 ### Started tasks
