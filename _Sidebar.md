@@ -1,5 +1,5 @@
 * [Welcome](https://github.com/neutronimaging/imagingsuite/wiki)<br />
-* Project 
+# Project 
     * [Project organisation](https://github.com/neutronimaging/imagingsuite/wiki/Project-organisation)<br />
     * [Road map](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap)<br />
 * Building and releasing
