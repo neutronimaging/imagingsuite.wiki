@@ -1,5 +1,5 @@
 # Introduction
-The release of a new official version of an application includes the following steps. 
+The release of a new official version of an application includes the following steps. The release process will only be executed by the development team after completed debugging and testing phase.
 
 # Packaging
 Use the build, deploy, and packaging scripts scripts for the application you want to deploy. Build scripts are located in the folder imagingsuite/build that contains build scripts for MacOS, Windows, and Ubuntu Linux.
