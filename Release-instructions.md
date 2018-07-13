@@ -23,7 +23,7 @@ Write release note for the application. The document is located in the applicati
 The note shall describe latest updates and fixed issues. In addition is should also mention known critical issues and provide a link to the GitHub issues. The release note will be added to the release upload.
 
 # Uploading
-
+Go to the [release page](https://github.com/neutronimaging/imagingsuite/releases) and select draft new release. 
 
 # Prepare DOI
 
