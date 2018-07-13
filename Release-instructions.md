@@ -20,7 +20,7 @@ The testing shall be done on a vanilla system, i.e. the test system shall not ha
 
 # Release note
 Write release note for the application. The document is located in the application folder.
-The note shall describe latest updates and fixed issues. In addition is should also mention known critical issues and provide a link to the GitHub issues.
+The note shall describe latest updates and fixed issues. In addition is should also mention known critical issues and provide a link to the GitHub issues. The release note will be added to the release upload.
 
 # Uploading
 
