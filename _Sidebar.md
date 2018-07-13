@@ -1,7 +1,8 @@
 * [Welcome](https://github.com/neutronimaging/imagingsuite/wiki)<br />
 # Project 
-    * [Project organisation](https://github.com/neutronimaging/imagingsuite/wiki/Project-organisation)<br />
-    * [Road map](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap)<br />
+* [Project organisation](https://github.com/neutronimaging/imagingsuite/wiki/Project-organisation)<br />
+* [Road map](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap)<br />
+
 * Building and releasing
     * [Prerequisites](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building)<br />
     * [Build instructions](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions)<br />
