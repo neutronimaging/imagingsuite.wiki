@@ -24,12 +24,19 @@ The note shall describe latest updates and fixed issues. In addition is should a
 
 # Uploading
 Go to the [release page](https://github.com/neutronimaging/imagingsuite/releases) and select draft new release. 
+* Add the release note text
+* Upload the binary assets to be included in the release
+* Press submit release.
 
 # Prepare DOI
+Go to zenodo.org (Only @anderskaestner) and locate the DOI for the latest release. GitHub is linked to Zenodo and updates DOIs automatically. You do however need revise some text slightly and update the author list.
+
+Copy the DOI badge link and insert it into the release note on GitHub.
+
 
 # Notify the user community
 Send notification mails to: 
-* DMSC 
+* DMSC + Steering committee + ODIN team
 * SINE2020 
 * EXTREMA mailing list (COST action MP1207)
 * ISNR mailing list 
