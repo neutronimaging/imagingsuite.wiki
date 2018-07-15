@@ -1,0 +1,1 @@
+![](figures/niqaScreenShots/reportScreen.png)
