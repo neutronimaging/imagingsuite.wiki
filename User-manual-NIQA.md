@@ -9,6 +9,7 @@
     * [Ball bundle analysis](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-balls)
     * [Reporting](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-reporting)
 * [Test data](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-testdata)
+* [Bugs and feature requests](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-NIQA-bugsFeatures)
 
 # Related publications
 If you use the results in a publication. The following publication should be cited: <br/>
