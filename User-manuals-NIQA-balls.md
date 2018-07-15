@@ -1,0 +1,1 @@
+![](figures/niqaScreenShots/ballPackingScreen.png)
