@@ -4,29 +4,27 @@ The BBLogNorm module implements the normalization of projection data to referenc
 
 
 where background images (BG) are computed from BB images (background image computed from open beam images with BBs: ${I_{BG}^{OB}}$, background image computed from sample image with BBs: $ I_{BG}^{sample} $) and compensate for light that is scattered back from the mirror to the scintillator.
-BB images are expected to be acquired without the sample (open beam images with BB) and with the sample (sample images with BB). \\
+BB images are expected to be acquired without the sample (open beam images with BB) and with the sample (sample images with BB). 
 Several options for this module are available and can be configured through the module dialog.
 In the first tab of the dialog (Figure \ref{fig:tab1_refmodule}), the following parameters can be set:
+
 \begin{figure}[th!]
 	\centering
 	\includegraphics[scale=0.3]{./figures3/tab1_refmodule}
 	\caption{First tab of the configuration dialog for the RobustLogNorm module.}
 	\label{fig:tab1_refmodule}
 \end{figure}
-\begin{itemize}
-	\item \textit{Averaging method} allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.  \\ Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum \\ Default value: ImageWeightedAverage
-	\item \textit{Referencing method} triggers the execution of the -log. \\ Methods available: LogNorm, Norm\\ Default value: LogNorm
-	\item \textit{BB option} allows to choose different referencing options depending on the type of BB images. 
-	\\ Options available: 
-	\begin{itemize}
-		\item \textit{noBB}: to be used when no BB images are available or needed. In this case no other parameters need to be configured and the referencing method is the same as the one available in the FullLogNorm module. 
-		\item \textit{Interpolate}: to be used when the BB images with the sample are acquired at regular angular step. In this case further configuration is done in the second tab "BB images" of the dialog.
-		\item \textit{Average}: to be used when a stack of BB images with the sample is taken at the same angular position. In this case the averaging method chosen will be applied and further configuration is done in the second tab "BB images" of the dialog. 
-		\item \textit{OneToOne}: to be used when the BB images are acquired at the sample angular position of the projection data. It is required that the number of BB images is the same of the projections. Further configuration is done in the second tab of the dialog. 
-		\item \textit{ExternalBB}: to be used when the background images are created elsewhere. In this case the second part of the tab is activated and it is possible to load such images. Images are expected to be already dose corrected, in the case of the open beam image with BB a single file is expected to be loaded. In the case of the sample image with BBs, the number of images is expected to be equal to the number of projection data, meaning that a one by one correspondence is expected.
-	\end{itemize}
+
+* _Averaging method_ allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
+* _Referencing method_ triggers the execution of the -log. <br/> Methods available: LogNorm, Norm <br/> Default value: LogNorm
+* _BB option_ allows to choose different referencing options depending on the type of BB images. Options available: 
+    * _noBB_: to be used when no BB images are available or needed. In this case no other parameters need to be configured and the referencing method is the same as the one available in the FullLogNorm module. 
+    * _Interpolate_: to be used when the BB images with the sample are acquired at regular angular step. In this case further configuration is done in the second tab "BB images" of the dialog.
+    * _Average_: to be used when a stack of BB images with the sample is taken at the same angular position. In this case the averaging method chosen will be applied and further configuration is done in the second tab "BB images" of the dialog. 
+    * _OneToOne_: to be used when the BB images are acquired at the sample angular position of the projection data. It is required that the number of BB images is the same of the projections. Further configuration is done in the second tab of the dialog. 
+    * _ExternalBB_: to be used when the background images are created elsewhere. In this case the second part of the tab is activated and it is possible to load such images. Images are expected to be already dose corrected, in the case of the open beam image with BB a single file is expected to be loaded. In the case of the sample image with BBs, the number of images is expected to be equal to the number of projection data, meaning that a one by one correspondence is expected. <br/>
 	Default value: Interpolate
-\end{itemize}
+
 In the second tab of the dialog, BB images can be loaded and parameters set (Figure \ref{fig:tab2_refmodule}). \\
 For the open beam with BB images:
 \begin{figure}[th!]
