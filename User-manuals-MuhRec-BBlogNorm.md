@@ -8,12 +8,8 @@ BB images are expected to be acquired without the sample (open beam images with 
 Several options for this module are available and can be configured through the module dialog.
 In the first tab of the dialog (Figure \ref{fig:tab1_refmodule}), the following parameters can be set:
 
-\begin{figure}[th!]
-	\centering
-	\includegraphics[scale=0.3]{./figures3/tab1_refmodule}
-	\caption{First tab of the configuration dialog for the RobustLogNorm module.}
-	\label{fig:tab1_refmodule}
-\end{figure}
+[[figures/muhrecScreenShots/tab1_refmodule.png]]
+caption{First tab of the configuration dialog for the RobustLogNorm module.}
 
 * _Averaging method_ allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
 * _Referencing method_ triggers the execution of the -log. <br/> Methods available: LogNorm, Norm <br/> Default value: LogNorm
@@ -27,12 +23,9 @@ In the first tab of the dialog (Figure \ref{fig:tab1_refmodule}), the following 
 
 In the second tab of the dialog, BB images can be loaded and parameters set (Figure \ref{fig:tab2_refmodule}). \\
 For the open beam with BB images:
-\begin{figure}[th!]
-	\centering
-	\includegraphics[scale=0.3]{./figures3/tab2_refmodule}
-	\caption{Second tab of the configuration dialog for the RobustLogNorm module.}
-	\label{fig:tab2_refmodule}
-\end{figure}
+
+[[figures/muhrecScreenShots/tab2_refmodule.png]]
+caption{First tab of the configuration dialog for the RobustLogNorm module.}
 
 1. Get the file name throw the browse button.
 2. Select the first index of the image to be loaded (First) and the number of images belonging to the stack (Count).
