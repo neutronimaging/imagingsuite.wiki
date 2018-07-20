@@ -3,6 +3,7 @@
 * [A First Reconstruction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-FirstRecon)
 * Detailed descriptions 
     * [Module descriptions](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-DetailedDecriptions)
+        * [Scattering correction with black bodies](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-BBlogNorm)
     * [The Viewer](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-Viewer)
     * [Projection data](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-ProjectionData)
     * [Tilt correction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-Tilt)
