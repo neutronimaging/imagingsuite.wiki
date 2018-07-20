@@ -3,7 +3,7 @@ The BBLogNorm module implements the normalization of projection data to referenc
 <img src="http://latex.codecogs.com/svg.latex?p=-\log\left(\frac{D_0}{D}\cdot\frac{I-I_{DC}-I_{BG}^{sample}}{I_{OB}-I_{DC}-I_{BG}^{OB}}\right)" border="0"/>
 
 
-where background images (BG) are computed from BB images (background image computed from open beam images with BBs: ${I_{BG}^{OB}}$, background image computed from sample image with BBs: $ I_{BG}^{sample} $) and compensate for light that is scattered back from the mirror to the scintillator.
+where background images (BG) are computed from BB images (background image computed from open beam images with BBs: <img src="http://latex.codecogs.com/svg.latex?{I_{BG}^{OB}}" border="0"/>, background image computed from sample image with BBs: $ I_{BG}^{sample} $) and compensate for light that is scattered back from the mirror to the scintillator.
 BB images are expected to be acquired without the sample (open beam images with BB) and with the sample (sample images with BB). 
 Several options for this module are available and can be configured through the module dialog.
 In the first tab of the dialog (Figure \ref{fig:tab1_refmodule}), the following parameters can be set:
