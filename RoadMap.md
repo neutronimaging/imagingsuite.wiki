@@ -1,8 +1,10 @@
-# Road map
+# Road map [Draft]
 The development is organised in six-months development cycles. Each cycle should be closed with a new release
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
-
-Release still pending
+Add black body correction to the reconstruction workflow. <br/>
+User interface redesign<br/>
+Stability and bug fixes<br/>
+Improving reconstruction performance.<br/>
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
 ### Milestones
@@ -16,16 +18,20 @@ T2.1 CT reconstruction <br/>
 T2.3 Handling of regions and binning.<br/>
 T2.x Redesign of analysis pipeline and UI<br/>
 T3.1 Develop and evaluate tools for Bragg edge analysis. Currently: Reading on Rietveld literature, working with experiment data.<br/>
-T4.2 Provide tutorial material<br/>
+T4.2 Provide tutorial material.<br/>
+Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 3 \[Dec 2018 - May 2019\]
-
-
+Revise and add features to existing tools for modulation technique. Merge nGITool (Kaestner) and TaPy (Harti and Valsecchi)<br/>
+Continued work on fitting algorithms for Bragg edge analysis.<br/>
+Work on parallel processing and general improvement of processing speed<br/>
+Evaluation of fitting performance on experiment data<br/>
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
 ### Started tasks
 ### Milestones
 
-## Development cycle 5 \[Jun 2019 - Nov 2019\]
+## Development cycle 5 \[Dec 2019 - May 2020\]
+Preparations for handover to ESS/DMSC
 ### Started tasks
 ### Milestones
