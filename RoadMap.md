@@ -18,7 +18,9 @@ M5.2 Scripting enabled through python integration. <br/>
 T2.1 CT reconstruction.<br/>
 T2.3 Handling of regions and binning.<br/>
 T2.x Redesign of analysis pipeline and UI<br/>
-T3.1 Develop and evaluate tools for Bragg edge analysis. Currently: Reading on Rietveld literature, working with experiment data.<br/>
+T3.1 Develop and evaluate tools for Bragg edge analysis. 
+    * Currently: Reading on Rietveld literature, working with experiment data.<br/>
+    * Evaluating existing fitting tools. Install and test on data.
 T4.2 Provide tutorial material.<br/>
 Provide concept for large scale parallel processing.<br/>
 
