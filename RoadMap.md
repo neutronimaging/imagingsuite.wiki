@@ -5,16 +5,17 @@ Add black body correction to the reconstruction workflow. <br/>
 User interface redesign<br/>
 Stability and bug fixes<br/>
 Improving reconstruction performance.<br/>
+Transfer documentation to wiki, add first tutorial video<br/>
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
 ### Milestones
 M2.1 Reconstruction using iterative reconstruction techniques demonstrated<br/>
 M4.2 A concept for publishing tutorials has been developed.<br/>
-M5.1 Handling common data file formats. <br/>
+M5.1 Handling common data file formats. Including handling data with different organisation to handle higher dimensional data.<br/>
 M5.2 Scripting enabled through python integration. <br/> 
 
 ### Started tasks
-T2.1 CT reconstruction <br/>
+T2.1 CT reconstruction.<br/>
 T2.3 Handling of regions and binning.<br/>
 T2.x Redesign of analysis pipeline and UI<br/>
 T3.1 Develop and evaluate tools for Bragg edge analysis. Currently: Reading on Rietveld literature, working with experiment data.<br/>
@@ -35,3 +36,4 @@ Evaluation of fitting performance on experiment data<br/>
 Preparations for handover to ESS/DMSC
 ### Started tasks
 ### Milestones
+Handover to DMSC.
