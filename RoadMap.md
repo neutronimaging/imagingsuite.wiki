@@ -8,6 +8,20 @@ Improving reconstruction performance.<br/>
 Transfer documentation to wiki, add first tutorial video<br/>
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
+### Planned work
+* Start working on fitting algorithms
+    * Single edge analysis (position, amplitude, fitting, analyse parameters in terms of material characterisation)
+    * Continue evaluation of existing tools (iBeatle and RITS)
+        * Look for synergies
+    * 
+* Design a flexible file handling and revise current code. Revise reader classes.
+* Python integration
+* Revise image and plot viewer
+    * Region of interests
+    * revise zooming
+    * Add more plotting types
+* Improve installations (installer, add CentOS)
+
 ### Milestones
 M2.1 Reconstruction using iterative reconstruction techniques demonstrated<br/>
 M4.2 A concept for publishing tutorials has been developed.<br/>
@@ -15,7 +29,6 @@ M5.1 Handling common data file formats. Including handling data with different o
 M5.2 Scripting enabled through python integration. <br/> 
 
 ### Started tasks
-T2.1 CT reconstruction.<br/>
 T2.3 Handling of regions and binning.<br/>
 T2.x Redesign of analysis pipeline and UI<br/>
 T3.1 Develop and evaluate tools for Bragg edge analysis. 
