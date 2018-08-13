@@ -13,13 +13,14 @@ Transfer documentation to wiki, add first tutorial video<br/>
     * Single edge analysis (position, amplitude, fitting, analyse parameters in terms of material characterisation)
     * Continue evaluation of existing tools (iBeatle and RITS)
         * Look for synergies
-    * 
-* Design a flexible file handling and revise current code. Revise reader classes.
+* Design a flexible file handling 
+    * Revise current reader classes to handle different data organisation in files and folder (including hierarchies) 
 * Python integration
 * Revise image and plot viewer
-    * Region of interests
-    * revise zooming
+    * Region of interest manager
+    * Revise zooming
     * Add more plotting types
+    * Optionally add basic 3D rendering.
 * Improve installations (installer, add CentOS)
 
 ### Milestones
