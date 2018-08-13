@@ -44,10 +44,17 @@ T4.2 Provide tutorial material.<br/>
 Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 3 \[Dec 2018 - May 2019\]
-Revise and add features to existing tools for modulation technique. Merge nGITool (Kaestner) and TaPy (Harti and Valsecchi)<br/>
-Continued work on fitting algorithms for Bragg edge analysis.<br/>
-Work on parallel processing and general improvement of processing speed<br/>
-Evaluation of fitting performance on experiment data<br/>
+### Planned work
+* Modulation techniques \[AK\]
+    * Revise and add features to existing tools for modulation technique. Merge nGITool (Kaestner) and TaPy (Harti and Valsecchi)
+* Bragg edge analysis ≤br/≥
+    * Continued work on fitting algorithms for Bragg edge analysis.<br/>
+    * Evaluation of fitting performance using develon experiment data<br/>
+* Start working on parallel processing and general improvement of processing speed
+    * Design processing schemes for clusters
+    * 
+
+### Milestones
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
 ### Started tasks
