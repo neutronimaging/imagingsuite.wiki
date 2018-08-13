@@ -58,6 +58,7 @@ Provide concept for large scale parallel processing.<br/>
     * Performance optimisation.
 * Evaluation of python performance.
     * User tests
+* Implementation of user interface for analysis
 
 ### Milestones
 
