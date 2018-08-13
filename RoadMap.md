@@ -16,12 +16,13 @@ Transfer documentation to wiki, add first tutorial video<br/>
 * Design a flexible file handling \[AK\]
     * Revise current reader classes to handle different data organisation in files and folder (including hierarchies) 
 * Python integration \[AK\]
-* Revise image and plot viewer \[AK\]
+* Revise image and plot viewer (lower priority) \[AK\]
     * Region of interest manager
     * Revise zooming
-    * Add more plotting types
+    * Add more plotting types (first priority)
     * Optionally add basic 3D rendering.
 * Improve installations (installer, add CentOS) \[AK\]
+* Fixing open bugs/issues \[AK,CC\]
 
 ### Milestones
 M2.1 Reconstruction using iterative reconstruction techniques demonstrated<br/>
