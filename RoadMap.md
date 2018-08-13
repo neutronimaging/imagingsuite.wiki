@@ -47,12 +47,13 @@ Provide concept for large scale parallel processing.<br/>
 ### Planned work
 * Modulation techniques \[AK\]
     * Revise and add features to existing tools for modulation technique. Merge nGITool (Kaestner) and TaPy (Harti and Valsecchi)
-* Bragg edge analysis ≤br/≥
-    * Continued work on fitting algorithms for Bragg edge analysis.<br/>
-    * Evaluation of fitting performance using develon experiment data<br/>
-* Start working on parallel processing and general improvement of processing speed
-    * Design processing schemes for clusters
-    * 
+* Bragg edge analysis \[CC\]
+    * Continued work on fitting algorithms for Bragg edge analysis.
+    * Evaluation of fitting performance using develon experiment data
+* Start working on parallel processing and general improvement of processing speed 
+    * Design processing schemes for clusters.
+    * Identify performance hotspots. 
+    * Performance optimisation.
 
 ### Milestones
 
