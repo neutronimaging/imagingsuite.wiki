@@ -9,19 +9,19 @@ Transfer documentation to wiki, add first tutorial video<br/>
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
 ### Planned work
-* Start working on fitting algorithms
+* Start working on fitting algorithms \[CC\]
     * Single edge analysis (position, amplitude, fitting, analyse parameters in terms of material characterisation)
     * Continue evaluation of existing tools (iBeatle and RITS)
         * Look for synergies
-* Design a flexible file handling 
+* Design a flexible file handling \[AK\]
     * Revise current reader classes to handle different data organisation in files and folder (including hierarchies) 
-* Python integration
-* Revise image and plot viewer
+* Python integration \[AK\]
+* Revise image and plot viewer \[AK\]
     * Region of interest manager
     * Revise zooming
     * Add more plotting types
     * Optionally add basic 3D rendering.
-* Improve installations (installer, add CentOS)
+* Improve installations (installer, add CentOS) \[AK\]
 
 ### Milestones
 M2.1 Reconstruction using iterative reconstruction techniques demonstrated<br/>
