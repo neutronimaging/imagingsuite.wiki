@@ -50,7 +50,7 @@ Provide concept for large scale parallel processing.<br/>
 * Bragg edge analysis \[CC\]
     * Continued work on fitting algorithms for Bragg edge analysis.
     * Evaluation of fitting performance using develon experiment data
-* Start working on parallel processing and general improvement of processing speed 
+* Start working on parallel processing and general improvement of processing speed \[AK,CC\]
     * Design processing schemes for clusters.
     * Identify performance hotspots. 
     * Performance optimisation.
