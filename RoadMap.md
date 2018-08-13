@@ -47,6 +47,8 @@ Provide concept for large scale parallel processing.<br/>
 ### Planned work
 * Modulation techniques \[AK\]
     * Revise and add features to existing tools for modulation technique. Merge nGITool (Kaestner) and TaPy (Harti and Valsecchi)
+    * Performance optimisation
+    * Fix issues
 * Bragg edge analysis \[CC\]
     * Continued work on fitting algorithms for Bragg edge analysis.
     * Evaluation of fitting performance using develon experiment data
@@ -69,15 +71,16 @@ Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 5 \[Dec 2019 - May 2020\]
 ### Planned work
-* Handover to ESS/DMSC
-    * Preparation
+* Handover to ESS/DMSC \[AK\]
     * Documentation
     * Instruction
-* Fixing open issues
-* User tests
+* Fixing open issues \[AK, CC\]
+* User tests \[CC\]
 
 ### Milestones
-Handover to DMSC.
+* Code is feature complete. All planned features are implemented, but may not show the optimal performance.
+* Handover to DMSC.
 
 ## Development cycle 6 \[June 2020 - Nov 2020\]
 ### Planned work
+* End report
