@@ -54,15 +54,30 @@ Provide concept for large scale parallel processing.<br/>
     * Design processing schemes for clusters.
     * Identify performance hotspots. 
     * Performance optimisation.
+* Evaluation of python performance.
+    * User tests
 
 ### Milestones
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
-### Started tasks
+### Planned work
+* Mass CT reconstruction on cluster
+    * Implementation
+    * Evaluation, identify bottle necks.
+
 ### Milestones
 
 ## Development cycle 5 \[Dec 2019 - May 2020\]
-Preparations for handover to ESS/DMSC
-### Started tasks
+### Planned work
+* Handover to ESS/DMSC
+    * Preparation
+    * Documentation
+    * Instruction
+* Fixing open issues
+* User tests
+
 ### Milestones
 Handover to DMSC.
+
+## Development cycle 6 \[June 2020 - Nov 2020\]
+### Planned work
