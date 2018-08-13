@@ -17,7 +17,7 @@ Transfer documentation to wiki, add first tutorial video<br/>
     * Revise current reader classes to handle different data organisation in files and folder (including hierarchies) 
 * Python integration \[AK\]
 * Prototype design new KipTool
-    * Decide application scope \[Board?\]
+    * Decide application scope and name \[AK\] with support from involved parts.
     * Mockup design of user interface \[AK\]
     * BB module \[CC\]
 * Revise image and plot viewer (lower priority) \[AK\]
