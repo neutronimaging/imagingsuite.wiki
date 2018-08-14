@@ -1,11 +1,13 @@
 # Road map [Draft]
 The development is organised in six-months development cycles. Each cycle should be closed with a new release
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
-Add black body correction to the reconstruction workflow. <br/>
-User interface redesign<br/>
-Stability and bug fixes<br/>
-Improving reconstruction performance.<br/>
-Transfer documentation to wiki, add first tutorial video<br/>
+### Work done
+* Add black body correction to the reconstruction workflow.
+* User interface redesign for MuhRec.
+* Stability and bug fixes
+* Improving reconstruction performance.
+* Transfer documentation to wiki, create first tutorial video.
+### Milestones
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
 ### Planned work
