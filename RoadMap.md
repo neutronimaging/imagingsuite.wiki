@@ -71,6 +71,7 @@ Provide concept for large scale parallel processing.<br/>
     * Evaluation, identify bottle necks.
 * Bragg edge analysis
     * Analysis of fitted parameters
+* Advanced ROI selection
 * Testing and fixing issues 
     * User testing with new tools
 
