@@ -90,4 +90,5 @@ Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 6 \[June 2020 - Nov 2020\]
 ### Planned work
+* Continue handover work
 * End report
