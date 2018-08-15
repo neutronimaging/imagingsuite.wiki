@@ -69,6 +69,11 @@ Provide concept for large scale parallel processing.<br/>
 * Mass CT reconstruction on cluster
     * Implementation
     * Evaluation, identify bottle necks.
+* Bragg edge analysis
+    * Analysis of fitted parameters
+* Advanced ROI selection
+* Testing and fixing issues 
+    * User testing with new tools
 
 ### Milestones
 
@@ -86,4 +91,5 @@ Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 6 \[June 2020 - Nov 2020\]
 ### Planned work
+* Continue handover work
 * End report
