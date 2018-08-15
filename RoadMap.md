@@ -69,6 +69,10 @@ Provide concept for large scale parallel processing.<br/>
 * Mass CT reconstruction on cluster
     * Implementation
     * Evaluation, identify bottle necks.
+* Bragg edge analysis
+    * Analysis of fitted parameters
+* Testing and fixing issues 
+    * User testing with new tools
 
 ### Milestones
 
