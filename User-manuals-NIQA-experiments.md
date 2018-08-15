@@ -1,6 +1,8 @@
 # Experiment descriptions
 
-[How to perform a CT experiment](CTExperimentDescription)
+## The sample box
+<img width="200" alt="Sample box" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0043.jpg">
+
 ## The Contrast sample
 The contrast sample from the previous iteration of the project (Kaestner, et al., 2013) has been updated by replacing the PE inset with an inset of Ti. This was done to reduce the effect of starvation streaks that appears in particular for combinations of the high attenuation insets. The contrast sample is intended verify the ability to quantitatively determine the attenuation coefficients for five materials using computed tomography.
 The experiment requires the acquisition of a CT projection data set and the following reconstruction to provide the data required for the analysis. <br/>
@@ -34,3 +36,22 @@ The impact of geometric unsharpness is explored by moving the edge device away f
 1.	Place the edge object at the positions 0, 10, 20, 40, 80, 160, 240, 320 mm away from the detector. Acquire well exposed radiographs on each position. This procedure should deliver images similar to the ones in figure 2.
 2.	Name each image file with the device distance. 
 3.	Make reference images for flat field and dark current using the same exposure time as for the edge images.
+
+##	Large ball for MTF in CT
+The resolution of a CT image is more complicated to determine than for the radiographs. First, a complete CT scan must be performed. Second, the material of the test object must allow some neutrons to penetrate the object, otherwise it will not be possible to reconstruct the projections into a valid volume. Also, CT provides volume information, therefore we also need to measure the resolution outside the plane of the central slice. The best shape for this is the sphere. We chose to use a 20 mm copper ball as test object as the curvature is sufficiently low to locally approximate the surface as flat for the edge extraction. 
+
+### Experiment Workflow
+1.	Place the copper ball on the sample table. Best results are obtained if the ball is placed eccentric to the acquisition axis. The reason is that ring cleaning algorithms are sensitive to round shapes and would try to correct the sample edges.
+2.	Perform the CT scan as described in [How to perform a CT experiment](CTExperimentDescription)
+3.	Reconstruct the projection data to a volume data set. Make a note of which attenuation coefficient interval was used for the mapping to 16-bit unsigned data format.
+
+## Packings of small ball for CT resolution measurements
+A three-dimensional analogue to line pair test devices for radiography is to use a set of vials filled with small balls. Each vial is filled with single diameter balls. The resulting packing contains voids and highly attenuating material (we have chosen to use copper). The four vials in the sample box are filled with ball diameters 0.5, 0.8, 1.0, and 2.0 mm. By dividing the ball diameter by the pixel size, you will be able to tell how well the spheres will be represented at the current resolution. In general, you should aim for spheres with diameters greater than ten pixels, figure 3. With smaller spheres the system blurring will smooth the pore space making it hard to uniquely identify the edges.
+
+The sphere material copper has an attenuation coefficient of 1.07 1/cm for thermal neutrons. This allows to arrange the samples as in figure 4, or piled on top of each other. This resolution sample is relatively small. Therefore, you can even include it in your experiments to provide a resolution reference in your experiment data. The arrangement of the vials has an impact on the number of projections as a single vial is less wide than all four at once.
+
+### Experiment workflow
+1.	Arrange the samples a shown in figure 4.
+2.	Perform a CT scan as described in [How to perform a CT experiment](CTExperimentDescription)
+3.	Reconstruct the data using the reconstruction tool of your choice. Pay special attention to finding the correct center of rotation and axis tilt as even small deviations will affect the resolution.
+4.	Save the reconstructed slices for analysis.
