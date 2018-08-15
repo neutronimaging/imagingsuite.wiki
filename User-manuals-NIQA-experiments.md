@@ -1,3 +1,4 @@
+[Return to table of contents](User-manual-NIQA)<br/>
 # Experiment descriptions
 
 ## The sample box
