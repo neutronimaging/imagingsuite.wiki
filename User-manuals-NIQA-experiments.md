@@ -25,10 +25,10 @@ Edge device to determine the edge unsharpness of the imaging system.
 ## Using the edge object to estimate L/D
 The impact of geometric unsharpness is explored by moving the edge device away from the detector. There are two main components in the unsharpness; 1) detector unsharpness and 2) geometric unsharpness. The detector unsharpness is dominant for images acquired with the sample close to the detector, while the geometric unsharpness dominates for samples remotely from the detector. It is possible to measure the impact of geometric unsharpness by moving the edge device away from the detector and making radiographs on each position. 
 
-<img width="200" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0035.jpg">
-<img width="200" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0036.jpg">
-<img width="200" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0038.jpg">
-<img width="200" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0037.jpg"><br/>
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0035.jpg">
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0036.jpg">
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0038.jpg">
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0037.jpg"><br/>
 
 ### Experiment workflow
 1.	Place the edge object at the positions 0, 10, 20, 40, 80, 160, 240, 320 mm away from the detector. Acquire well exposed radiographs on each position. This procedure should deliver images similar to the ones in figure 2.
