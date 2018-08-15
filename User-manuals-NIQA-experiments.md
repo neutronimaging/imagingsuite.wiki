@@ -78,3 +78,6 @@ The sphere material copper has an attenuation coefficient of 1.07 1/cm for therm
 
 ### Expected experiment duration
 This is CT experiment that requires many projections and the exposure time per projection depends on the pixel size. Some examples based on a 2k x 2k detector would be 625 projections with between 1s and 60s exposure time each. This would result in an experiment time of between 1.5h and 12h including setup. Most of this time doesn't require staff presence.
+
+## Total experiment duration
+All experiments should be possible to complete within two days of beam. For weaker neutron sources this may be longer.
