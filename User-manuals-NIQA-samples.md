@@ -1,0 +1,1 @@
+![Sample box](figures/niqaSamples/IMG_0043.jpg)
