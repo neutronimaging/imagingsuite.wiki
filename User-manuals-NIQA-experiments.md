@@ -39,6 +39,7 @@ The impact of geometric unsharpness is explored by moving the edge device away f
 
 ##	Large ball for MTF in CT
 The resolution of a CT image is more complicated to determine than for the radiographs. First, a complete CT scan must be performed. Second, the material of the test object must allow some neutrons to penetrate the object, otherwise it will not be possible to reconstruct the projections into a valid volume. Also, CT provides volume information, therefore we also need to measure the resolution outside the plane of the central slice. The best shape for this is the sphere. We chose to use a 20 mm copper ball as test object as the curvature is sufficiently low to locally approximate the surface as flat for the edge extraction. 
+<img width="200" alt="Large Cu ball" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0052.jpg">
 
 ### Experiment Workflow
 1.	Place the copper ball on the sample table. Best results are obtained if the ball is placed eccentric to the acquisition axis. The reason is that ring cleaning algorithms are sensitive to round shapes and would try to correct the sample edges.
