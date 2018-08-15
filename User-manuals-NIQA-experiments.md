@@ -48,6 +48,11 @@ The resolution of a CT image is more complicated to determine than for the radio
 ## Packings of small ball for CT resolution measurements
 A three-dimensional analogue to line pair test devices for radiography is to use a set of vials filled with small balls. Each vial is filled with single diameter balls. The resulting packing contains voids and highly attenuating material (we have chosen to use copper). The four vials in the sample box are filled with ball diameters 0.5, 0.8, 1.0, and 2.0 mm. By dividing the ball diameter by the pixel size, you will be able to tell how well the spheres will be represented at the current resolution. In general, you should aim for spheres with diameters greater than ten pixels, figure 3. With smaller spheres the system blurring will smooth the pore space making it hard to uniquely identify the edges.
 
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0044.jpg">
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0045.jpg">
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0046.jpg">
+<img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0047.jpg"><br/>
+
 The sphere material copper has an attenuation coefficient of 1.07 1/cm for thermal neutrons. This allows to arrange the samples as in figure 4, or piled on top of each other. This resolution sample is relatively small. Therefore, you can even include it in your experiments to provide a resolution reference in your experiment data. The arrangement of the vials has an impact on the number of projections as a single vial is less wide than all four at once.
 
 ### Experiment workflow
