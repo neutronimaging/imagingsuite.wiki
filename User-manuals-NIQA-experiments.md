@@ -14,7 +14,7 @@ The experiment requires the acquisition of a CT projection data set and the foll
 ## Determine the resolution from a radiograph 
 The concept of determining the resolution from an edge is in general described in standard documents like ISO 12233 and textbooks (Burke, 1996). For neutron imaging the highest contrast is obtained using gadolinium. The edge device shown in figure 1 has two edges to measure the resolution horizontally and vertically. The frame makes it easy to place the test object on the sample table.
 
-<img width="200" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0034.jpg">
+<img width="200" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0034.jpg"><br/>
 Edge device to determine the edge unsharpness of the imaging system.
 
 ### Experiment workflow
