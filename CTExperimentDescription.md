@@ -7,6 +7,7 @@ The experiment procedure to acquire CT projections is as follows:
 	(c) set needed field of view (FOV), 
 	(d) focus the system using a test pattern,
 	(e) Use a water level to adjust the rotation plane to the turn table.
+        (f) Measure the pixel size. It is needed to obtain the correct dimensions and attenuation coefficients.
 2.	Place the sample as close to the detector as possible.
 3.	Make sure that the entire sample fits in the width of the detector for all rotational directions. <br/><b>Typical test procedure:</b> turn the sample in the intended arc 0 to 180 or 360 in steps of 45 or 90 degrees. Here, you can use short exposure times as we are only interested in visually observe the position.
 4.	Provide an open beam area outside the sample. This area shall never be shadowed by the sample for all projections. This area can be used for normalization of beam intensity if the beam is fluctuating.
