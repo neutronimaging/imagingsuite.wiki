@@ -27,11 +27,10 @@ For the open beam with BB images:
 [[figures/muhrecScreenShots/tab2_refmodule.png]]
 caption{First tab of the configuration dialog for the RobustLogNorm module.}
 
-1. Get the file name throw the browse button.
-2. Select the first index of the image to be loaded (First) and the number of images belonging to the stack (Count).
-3. Click on the Preview button to visualize the first image in the left bottom panel
-4. On the Open beam with BBs panel, select a ROI including all BBs, then click on GetBBroi. On this roi, Otsu thresholding segmentation is applied to detect BB position. In case of the presence of the rotary table it is probably better to exclude it from the roi. From the segmented image a submask is created, defined as circles of a certain radius centered in the weighted center of mass of each BB (this is not always in the center of BB, also due to beam characteristics). The values of the BB images under these points are used to create an interpolated image of the background. 
-5. Select the radius for the mask computation. Default value is 2 pixels. Maximum size is defined by the size of the BBs, any radius that defines circle bigger than the maximum size will produce masks of the size of BBs. 
+1. Get the file name through the browse button.
+2. On the Open beam with BBs panel, select a ROI including all BBs, or relavant BBs, then click on GetBBroi. On this roi, Otsu thresholding segmentation is applied to detect BB position. In case of the presence of the rotary table it is probably better to exclude it from the roi. From the segmented image a submask is created, defined as circles of a certain radius centered in the weighted center of mass of each BB (this is not always in the center of BB, also due to beam characteristics). The values of the BB images under these points are used to create an interpolated image of the background. 
+3. In case the Otsu thresholding fails, there is the option to set manually a threshold value (fraction value between 0.0 and 1.0)
+4. Select the radius for the mask computation. Default value is 2 pixels. Maximum size is defined by the size of the BBs, any radius that defines circle bigger than the maximum size will produce masks of the size of BBs. 
 6. Choose the interpolation order along x and y. Options are: ZeroOrder, FirstOrder and SecondOrder. Default value is SecondOrder for both direction. For PSI experiments, higher order for x than the order of y is possibly needed. 
 7. Click on the "Compute error" button. This will display the BB mask, obtained by segmenting the BB roi with the defined radius, and the root mean square error for the given interpolation scheme. At this point it can be useful to tune the radius and the interpolation orders to minimize the interpolation error. 
 
