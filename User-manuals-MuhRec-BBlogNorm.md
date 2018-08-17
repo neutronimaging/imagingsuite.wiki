@@ -33,19 +33,18 @@ caption{First tab of the configuration dialog for the RobustLogNorm module.}
 4. Select the radius for the mask computation. Default value is 2 pixels. Maximum size is defined by the size of the BBs, any radius that defines circle bigger than the maximum size will produce masks of the size of BBs. 
 6. Choose the interpolation order along x and y. Options are: ZeroOrder, FirstOrder and SecondOrder. Default value is SecondOrder for both direction. For PSI experiments, higher order for x than the order of y is possibly needed. 
 7. Click on the "Compute error" button. This will display the BB mask, obtained by segmenting the BB roi with the defined radius, and the root mean square error for the given interpolation scheme. At this point it can be useful to tune the radius and the interpolation orders to minimize the interpolation error. 
+8. If the interpolation error is high, one can consider to switch from Polynomial to ThinPlateSplines interpolation error (requires longer computational time). 
 
 For the sample images with BBs:
 1. Get the file name throw the Browse button.
-2. Select the first index of the image to be loaded (First) and the number of images belonging to the stack (Count). In the OneToOne BBOption, Count must be equal to the number of projection data. 
-3. Click the Preview button to display in the center bottom panel the first sample image with BBs. 
-4. Select the angles corresponding to the first and the last sample images with BB. These are used only in the Interpolate BBOption. 
-5. Into the Sample image with BBs panel, select an open beam ROI, then click on GetBBdose.
+2. Type first and last angle in the Interpolate BBOption. In the OneToOne BBOption, Count must be equal to the number of projection data. 
+3. Into the Sample image with BBs panel, select an open beam ROI, then click on GetBBdose.
 
 Click finally on OK, to save all parameters. <br/>
 Two hidden boolean and one numerical parameters can be finally tuned from the processing tab of the main window:
 
-* _PBvariante_ triggers the use of the proposed formula (true) or a previous simplified one (false), to be use for testing purpose. Default value: true.
 * _SameMask_: if true, the mask is computed only once on the open beam image with BB. The same mask is then used to compute background images from sample images with BBs. This requires that the BBs are in the same position in open beam and sample images with BBs. If false, the mask is computed once again on the first image with sample and BBs and this second mask is used for all sample images with BBs. This option might be used when the BBs in the open beam and sample image are not in the same position, however it requires that the same angular position is available for the first projection image and the first sample image with BBs and that the sample position between the two is the same. Default value: true.  
-* _tau_: mean transmission pattern. It is a parameter which contributes in the computation of background images and can be changed in order to obtain more flat profiles and empty regions closed to zero by lowering its value. Default value = 0.99;
+* _tau_: mean transmission pattern. It is a parameter which contributes in the computation of background images and can be changed in order to obtain more flat profiles and empty regions closed to zero by lowering its value. This value estimate the decrease in transmission due the presence of the BBs and the holding frame. Default value = 0.97, estimated for the PSI midi setup.
+* _PBvariante_ triggers the use of the proposed formula (true) or a previous simplified one (false), to be use for testing purpose. Default value: true.
 
 Object file: libStdPreprocModules.so
