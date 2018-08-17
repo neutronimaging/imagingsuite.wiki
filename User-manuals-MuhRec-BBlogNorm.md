@@ -8,7 +8,7 @@ BB images are expected to be acquired without the sample (open beam images with 
 Several options for this module are available and can be configured through the module dialog.
 In the first tab of the dialog (Figure \ref{fig:tab1_refmodule}), the following parameters can be set:
 
-[[figures/muhrecScreenShots/tab1_refmodule.png]]
+[[figures/muhrecScreenShots/BBplugin_firstTAB.png]]
 caption{First tab of the configuration dialog for the RobustLogNorm module.}
 
 * _Averaging method_ allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
@@ -24,7 +24,7 @@ caption{First tab of the configuration dialog for the RobustLogNorm module.}
 In the second tab of the dialog, BB images can be loaded and parameters set (Figure \ref{fig:tab2_refmodule}). \\
 For the open beam with BB images:
 
-[[figures/muhrecScreenShots/tab2_refmodule.png]]
+[[figures/muhrecScreenShots/BBplugin_secondTAB.png]]
 caption{First tab of the configuration dialog for the RobustLogNorm module.}
 
 1. Get the file name through the browse button.
