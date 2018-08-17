@@ -22,11 +22,11 @@ _Figure 1: First tab of the configuration dialog for the BBLogNorm module._
 	Default value: Interpolate
 
 In the second tab of the dialog, BB images can be loaded and parameters set (Figure2). \\
-For the open beam with BB images:
 
 [[figures/muhrecScreenShots/BBplugin_secondTAB.png]]
 _Figure 2: Second tab of the configuration dialog for the BBLogNorm module._
 
+For the open beam with BB images:
 1. Get the file name through the browse button.
 2. On the Open beam with BBs panel, select a ROI including all BBs, or relavant BBs, then click on GetBBroi. On this roi, Otsu thresholding segmentation is applied to detect BB position. In case of the presence of the rotary table it is probably better to exclude it from the roi. From the segmented image a submask is created, defined as circles of a certain radius centered in the weighted center of mass of each BB (this is not always in the center of BB, also due to beam characteristics). The values of the BB images under these points are used to create an interpolated image of the background. 
 3. In case the Otsu thresholding fails, there is the option to set manually a threshold value (fraction value between 0.0 and 1.0)
