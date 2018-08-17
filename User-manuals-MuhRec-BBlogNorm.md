@@ -9,7 +9,7 @@ Several options for this module are available and can be configured through the 
 In the first tab of the dialog (Figure 1), the following parameters can be set:
 
 [[figures/muhrecScreenShots/BBplugin_firstTAB.png]]
-Figure 1: First tab of the configuration dialog for the BBLogNorm module.
+_Figure 1: First tab of the configuration dialog for the BBLogNorm module._
 
 * _Averaging method_ allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
 * _Referencing method_ triggers the execution of the -log. <br/> Methods available: LogNorm, Norm <br/> Default value: LogNorm
@@ -25,7 +25,7 @@ In the second tab of the dialog, BB images can be loaded and parameters set (Fig
 For the open beam with BB images:
 
 [[figures/muhrecScreenShots/BBplugin_secondTAB.png]]
-Figure 2: Second tab of the configuration dialog for the BBLogNorm module.
+_Figure 2: Second tab of the configuration dialog for the BBLogNorm module._
 
 1. Get the file name through the browse button.
 2. On the Open beam with BBs panel, select a ROI including all BBs, or relavant BBs, then click on GetBBroi. On this roi, Otsu thresholding segmentation is applied to detect BB position. In case of the presence of the rotary table it is probably better to exclude it from the roi. From the segmented image a submask is created, defined as circles of a certain radius centered in the weighted center of mass of each BB (this is not always in the center of BB, also due to beam characteristics). The values of the BB images under these points are used to create an interpolated image of the background. 
