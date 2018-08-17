@@ -6,10 +6,10 @@ The BBLogNorm module implements the normalization of projection data to referenc
 where background images (BG) are computed from BB images (background image computed from open beam images with BBs: <img src="http://latex.codecogs.com/svg.latex?{I_{BG}^{OB}}" border="0"/>, background image computed from sample image with BBs: <img src="http://latex.codecogs.com/svg.latex?I_{BG}^{sample}" border="0"/>) and compensate for scattered neutrons from the sample and the experimental setup.
 BB images are expected to be acquired without the sample (open beam images with BB) and with the sample (sample images with BB). 
 Several options for this module are available and can be configured through the module dialog.
-In the first tab of the dialog (Figure \ref{fig:tab1_refmodule}), the following parameters can be set:
+In the first tab of the dialog (Figure 1), the following parameters can be set:
 
 [[figures/muhrecScreenShots/BBplugin_firstTAB.png]]
-caption{First tab of the configuration dialog for the RobustLogNorm module.}
+Figure 1: First tab of the configuration dialog for the BBLogNorm module.
 
 * _Averaging method_ allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
 * _Referencing method_ triggers the execution of the -log. <br/> Methods available: LogNorm, Norm <br/> Default value: LogNorm
@@ -21,11 +21,11 @@ caption{First tab of the configuration dialog for the RobustLogNorm module.}
     * _ExternalBB_: to be used when the background images are created elsewhere. In this case the second part of the tab is activated and it is possible to load such images. Images are expected to be already dose corrected, in the case of the open beam image with BB a single file is expected to be loaded. In the case of the sample image with BBs, the number of images is expected to be equal to the number of projection data, meaning that a one by one correspondence is expected. <br/>
 	Default value: Interpolate
 
-In the second tab of the dialog, BB images can be loaded and parameters set (Figure \ref{fig:tab2_refmodule}). \\
+In the second tab of the dialog, BB images can be loaded and parameters set (Figure2). \\
 For the open beam with BB images:
 
 [[figures/muhrecScreenShots/BBplugin_secondTAB.png]]
-caption{First tab of the configuration dialog for the RobustLogNorm module.}
+Figure 2: Second tab of the configuration dialog for the BBLogNorm module.
 
 1. Get the file name through the browse button.
 2. On the Open beam with BBs panel, select a ROI including all BBs, or relavant BBs, then click on GetBBroi. On this roi, Otsu thresholding segmentation is applied to detect BB position. In case of the presence of the rotary table it is probably better to exclude it from the roi. From the segmented image a submask is created, defined as circles of a certain radius centered in the weighted center of mass of each BB (this is not always in the center of BB, also due to beam characteristics). The values of the BB images under these points are used to create an interpolated image of the background. 
