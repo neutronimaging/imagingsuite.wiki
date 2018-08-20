@@ -3,6 +3,8 @@ The development is organised in six-months development cycles. Each cycle should
 The lead developer for each task item is marked in brackets as \[AK\] @anderskaestner and \[CC\] @chiaracarminati.
 
 ## Milestones according to the Technical annex
+The technical annex states the following major milestones of the project. 
+
 Milestone | Date
 ------------ | -------------
 1st roadmap approved | December 1, 2017
@@ -15,6 +17,7 @@ Dev. cycle 6 completed | November 30, 2020
 Acceptance review completed | March 15, 2021
 Final report | April 28, 2023
 
+These milestones are complemented by milestones related to the requirements of the projects which are provided in the document 
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
 ### Work done
 * Add black body correction to the reconstruction workflow.
