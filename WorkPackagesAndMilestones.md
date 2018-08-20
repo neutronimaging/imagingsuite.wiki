@@ -15,7 +15,7 @@ This work package aims at planning the project and to define the requirements ba
 * T1.3: Write requirement document
 
 ### Deliverables:
-* [] D1.1: Roadmap outlining the work to be done and when it should be completed.
+* [ ] D1.1: Roadmap outlining the work to be done and when it should be completed.
 * D1.2: A quality plan describing a quality framework for the development.
 * D1.3: A requirement document based on the list provided by the instrument team.
 
