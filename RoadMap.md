@@ -37,9 +37,9 @@ These milestones are complemented by milestones related to the requirements of t
 * Design a flexible file handling \[AK\]
     * Revise current reader classes to handle different data organisation in files and folder (including hierarchies) 
 * Python integration \[AK\]
-* Prototype design new KipTool
-    * Decide application scope and name \[AK\] with support from involved parts.
-    * Mockup design of user interface \[AK\]
+* Prototype design new KipTool \[AK\]
+    * Decide application scope and name with support from stakeholders.
+    * Mockup design of user interface. 
     * BB module \[CC\]
 * Revise image and plot viewer (lower priority) \[AK\]
     * Region of interest manager
