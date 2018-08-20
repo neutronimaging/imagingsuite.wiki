@@ -5,9 +5,10 @@ This document describes the road map for software development related to analysi
 Lead: A. Kaestner
 Objectives: This work package aims at planning the project and to define the requirements based on the list of features required by the instrument team. 
 Tasks:
-T1.1: Write road map
-T1.2: Write quality plan
-T1.3: Write requirement document
+1.1. gif 
+* T1.1: Write road map
+* T1.2: Write quality plan
+* T1.3: Write requirement document
 Milestones:
 M1: All documents ready
 Deliverables:
