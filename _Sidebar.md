@@ -1,7 +1,7 @@
 * [Welcome](https://github.com/neutronimaging/imagingsuite/wiki)
 # Project 
 * [Project organisation](https://github.com/neutronimaging/imagingsuite/wiki/Project-organisation)
-* [Milestones and Tasks](https://github.com/neutronimaging/imagingsuite/wiki/MileStonesAndTasks)
+* [Work packages and Milestones](https://github.com/neutronimaging/imagingsuite/wiki/WorkPackagesAndMilestones)
 * [Road map](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap)
 
 # Building and releasing
