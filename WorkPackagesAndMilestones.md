@@ -30,7 +30,9 @@ To develop and maintain image processing and analysis that are typically used to
 
 ### Tasks
 * T2.1: CT reconstruction. [CC]<br/>
-To expand and maintain the CT reconstruction pipeline in the framework of MuhRec. This expansion will take two particular directions: (1) Adding reconstruction algorithms and projection manipulation algorithms (e.g. artefact reduction filters) and (2) improving the user-friendliness.
+To expand and maintain the CT reconstruction pipeline in the framework of MuhRec. This expansion will take two particular directions: 
+    1. Adding reconstruction algorithms and projection manipulation algorithms (e.g. artefact reduction filters) and (
+    2. improving the user-friendliness.
 * T2.2: Image processing techniques. [AK]<br/>
 Image processing is a wide field and here the focus will be on filter techniques in particular to improve signal to noise ratio and artefact reduction and segmentation techniques and pruning to provide analysis regions for the following analysis in WP3. Image management to crop and rearrange the images into efficient structures for the analysis. The algorithms form the core but may not be easily accessible to the users, therefore image processing shall be implemented in user tools, either interactive or script based.
 * T2.3: Handling of regions and binning. [AK] <br/>
