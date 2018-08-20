@@ -3,7 +3,7 @@ The development is organised in six-months development cycles. Each cycle should
 The lead developer for each task item is marked in brackets as \[AK\] @anderskaestner and \[CC\] @chiaracarminati.
 
 ## Milestones according to the Technical annex
-The technical annex states the following major milestones of the project. 
+The technical annex of the inkind contribution states the following major milestones of the project. 
 
 Milestone | Date
 ------------ | -------------
