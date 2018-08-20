@@ -3,7 +3,8 @@ This document describes the road map for software development related to analysi
 
 ## WP1: Define requirements 
 <b>Lead:</b> A. Kaestner
-Objectives: This work package aims at planning the project and to define the requirements based on the list of features required by the instrument team. 
+### Objectives
+This work package aims at planning the project and to define the requirements based on the list of features required by the instrument team. 
 
 ### Milestones
 * M1: All documents ready
@@ -44,6 +45,10 @@ Lead: C. Carminati<br/>
 ### Objectives
 This is the central work package and aims at providing tools for the analysis of wavelength resolved image data mainly originating from time of flight experiments. Quantifying information 
 
+### Milestones
+* M3.1: Different use-cases for Bragg edge analysis have been demonstrated.
+* M3.2: Analysis of nGI data using SAS-view has been demonstrated.
+
 ### Tasks
 * T3.1 Develop and evaluate tools for Bragg edge analysis. [CC] <br/>
 Bragg edges can be analyzed in different ways depending on the objectives of the experiment. This ranges from finding the wavelength of a single edge to a full Rietveld refinement to specify the crystallographic parameters from the provided spectrum. This analysis shall be possible per pixel or on regions defined using manual or automated methods.
@@ -53,10 +58,6 @@ It shall be possible to visualize parameters from fits in different combinations
 Techniques using gratings require a reduction step to provide the information. Modulation sequences using different wavelengths and grating distances provides information that can be analyzed using SANS fitting tools. The existing reduction tool nGITool shall be revised to handle series of data and to provide interoperability with SANS fitting tools like SASView or SASfit. 
 * T3.4: Develop support for reduction of stroboscopic data. [CC] <br/>
 Stroboscopic imaging with ToF requires specific rebinning schemes that use a combination of time stamps, source pulses, and process trigger signals to provide spectra of images for each process position. Support for such rebinning schemes shall be implemented in the image management tool kit.
-
-### Milestones
-* M3.1: Different use-cases for Bragg edge analysis have been demonstrated.
-* M3.2: Analysis of nGI data using SAS-view has been demonstrated.
 
 ### Deliverables
 * D3.1: Bragg edge analysis globally and for single edges. 
