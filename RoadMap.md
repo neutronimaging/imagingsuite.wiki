@@ -80,16 +80,19 @@ Provide concept for large scale parallel processing.<br/>
 * Evaluation of python performance.
     * User tests
 * Implementation of user interface for analysis [AK]
+* Fixing open bugs/issues \[AK,CC\]
 
 ### Milestones
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
 ### Planned work
-* Mass CT reconstruction on cluster
+* Mass CT reconstruction on cluster \[AK\]
     * Implementation
     * Evaluation, identify bottle necks.
 * Bragg edge analysis
-    * Analysis of fitted parameters
+    * Analysis of fitted parameters \[CC\]
+    * Performance tuning (processing speed)
+    * Preparation for cluster processing
 * Advanced ROI selection
 * Testing and fixing issues 
     * User testing with new tools
@@ -110,7 +113,7 @@ Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 6 \[June 2020 - Nov 2020\]
 ### Planned work
-* Continue handover work
+* Continue handover work \[AK\]
 
 ## Acceptance review \[March 2021\]
 
