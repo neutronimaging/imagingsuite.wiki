@@ -2,6 +2,14 @@
 The development is organised in six-months development cycles. Each cycle should be closed with a new release.
 The lead developer for each task item is marked in brackets as \[AK\] @anderskaestner and \[CC\] @chiaracarminati.
 
+## Milestones according to the Technical annex
+Milestone | Date
+------------ | -------------
+1st roadmap approved | December 1, 2017
+Dev. cycle 1 completed | May 31,2018
+Dev. cycle 1 completed | May 31,2018
+Dev. cycle 1 completed | May 31,2018
+
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
 ### Work done
 * Add black body correction to the reconstruction workflow.
