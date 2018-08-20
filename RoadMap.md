@@ -8,7 +8,7 @@ The technical annex states the following major milestones of the project.
 Milestone | Date
 ------------ | -------------
 1st roadmap approved | December 1, 2017
-Dev. cycle 1 completed | May 31, 2018
+[Dev. cycle 1 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-1-closed-nov-2017---may-2018) | May 31, 2018
 Dev. cycle 2 completed | November 30, 2018
 Dev. cycle 3 completed | May 31, 2019
 Dev. cycle 4 completed | November 30, 2019
