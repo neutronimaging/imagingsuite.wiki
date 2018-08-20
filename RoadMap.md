@@ -6,9 +6,14 @@ The lead developer for each task item is marked in brackets as \[AK\] @anderskae
 Milestone | Date
 ------------ | -------------
 1st roadmap approved | December 1, 2017
-Dev. cycle 1 completed | May 31,2018
-Dev. cycle 1 completed | May 31,2018
-Dev. cycle 1 completed | May 31,2018
+Dev. cycle 1 completed | May 31, 2018
+Dev. cycle 2 completed | November 30, 2018
+Dev. cycle 3 completed | May 31, 2019
+Dev. cycle 4 completed | November 30, 2019
+Dev. cycle 5 completed | May 31, 2020
+Dev. cycle 6 completed | November 30, 2020
+Acceptance review completed | March 15, 2021
+Final report | April 28, 2023
 
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
 ### Work done
