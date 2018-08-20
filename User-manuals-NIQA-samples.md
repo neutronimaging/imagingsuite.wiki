@@ -5,7 +5,7 @@
 ## Contents
 
 Items | Description | Materials
-===============================
+------ | ------------------------- | -----------------------
 1 | Distance frame | Aluminum
 1 | Slanted edge sample | Aluminium and gadolinium
 1 | Copper sphere 20mm | Copper
