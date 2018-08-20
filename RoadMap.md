@@ -1,6 +1,6 @@
 # Road map [Draft]
 The development is organised in six-months development cycles. Each cycle should be closed with a new release.
-The lead developer for each task item is marked in brackets \[...\].
+The lead developer for each task item is marked in brackets as \[AK\] @anderskaestner and \[CC\] @chiaracarminati.
 
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
 ### Work done
