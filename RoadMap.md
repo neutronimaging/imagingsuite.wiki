@@ -17,7 +17,8 @@ Dev. cycle 6 completed | November 30, 2020
 Acceptance review completed | March 15, 2021
 Final report | April 28, 2023
 
-These milestones are complemented by milestones related to the requirements of the projects which are provided in the document 
+These milestones are complemented by milestones related to the requirements of the projects which are provided in the document (Work packages and Milestones)[https://github.com/neutronimaging/imagingsuite/wiki/WorkPackagesAndMilestones].
+
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
 ### Work done
 * Add black body correction to the reconstruction workflow.
