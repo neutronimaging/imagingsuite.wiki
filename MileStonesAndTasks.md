@@ -23,6 +23,10 @@ Objectives: This work package aims at planning the project and to define the req
 ### Objectives
 To develop and maintain image processing and analysis that are typically used to work with data from neutron imaging experiments as outlined in the requirements document by the instrument team. This includes image arithmetic’s, statistics, filter techniques and requirements with respect to CT reconstruction. Basic analysis includes segmentation and classification techniques to define and handle regions of interest. This work will build on the existing code base developed at PSI but will also be supported by other open source libraries. This is in particular relevant for reconstruction algorithms. The development will mainly be based on open source libraries.
  
+### Milestones
+* M2.1: Reconstruction using iterative reconstruction techniques demonstrated.
+* M2.2: Image processing demonstrated.
+
 ### Tasks
 * T2.1: CT reconstruction. [CC]<br/>
 To expand and maintain the CT reconstruction pipeline in the framework of MuhRec. This expansion will take two particular directions: (1) Adding reconstruction algorithms and projection manipulation algorithms (e.g. artefact reduction filters) and (2) improving the user-friendliness.
@@ -30,10 +34,6 @@ To expand and maintain the CT reconstruction pipeline in the framework of MuhRec
 Image processing is a wide field and here the focus will be on filter techniques in particular to improve signal to noise ratio and artefact reduction and segmentation techniques and pruning to provide analysis regions for the following analysis in WP3. Image management to crop and rearrange the images into efficient structures for the analysis. The algorithms form the core but may not be easily accessible to the users, therefore image processing shall be implemented in user tools, either interactive or script based.
 * T2.3: Handling of regions and binning. [AK] <br/>
 Manual and automated segmentation identifies regions that can be used for the analysis. A generalized framework for handling analysis using different regions will be developed. The large data sets over several dimensions (spatial, wavelength, time, etc.) makes it important to provide resampling or binning methods to reduce the data flow to the analysis. This resampling shall be implemented and be able to operate with selected regions of interest.
-
-### Milestones
-* M2.1: Reconstruction using iterative reconstruction techniques demonstrated.
-* M2.2: Image processing demonstrated.
 
 ### Deliverables
 * D2.1: Iterative reconstruction techniques (e.g. SIRT, DART) are integrated in the reconstruction pipeline.
