@@ -1,11 +1,13 @@
 # Road map [Draft]
-The development is organised in six-months development cycles. Each cycle should be closed with a new release
+The development is organised in six-months development cycles. Each cycle should be closed with a new release.
+The lead developer for each task item is marked in brackets \[...\].
+
 ## Development cycle 1 \[closed, Nov 2017 - May 2018\]
 ### Work done
 * Add black body correction to the reconstruction workflow.
 * User interface redesign for MuhRec.
 * Stability and bug fixes
-* Improving reconstruction performance.
+* Improving reconstruction performance MuhRec.
 * Transfer documentation to wiki, create first tutorial video.
 ### Milestones
 
@@ -27,7 +29,7 @@ The development is organised in six-months development cycles. Each cycle should
     * Revise zooming
     * Add more plotting types (first priority)
     * Optionally add basic 3D rendering.
-* Improve installations (installer, add CentOS) \[AK\]
+* Improve installation procedure (installer, add CentOS) \[AK\]
 * Fixing open bugs/issues \[AK,CC\]
 
 ### Milestones
@@ -60,7 +62,7 @@ Provide concept for large scale parallel processing.<br/>
     * Performance optimisation.
 * Evaluation of python performance.
     * User tests
-* Implementation of user interface for analysis
+* Implementation of user interface for analysis [AK]
 
 ### Milestones
 
@@ -92,4 +94,7 @@ Provide concept for large scale parallel processing.<br/>
 ## Development cycle 6 \[June 2020 - Nov 2020\]
 ### Planned work
 * Continue handover work
-* End report
+
+## Acceptance review
+
+## Final report
