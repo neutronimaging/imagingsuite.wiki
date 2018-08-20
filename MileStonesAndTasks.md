@@ -2,7 +2,7 @@
 This document describes the road map for software development related to analysis of imaging data from the instruments at ESS. It is in particular aimed at the needs of the ODIN beamline as this is the main imaging instrument and the first instrument at ESS providing imaging capabilities. The milestones defined in the technical annex are mainly of administrative nature. Therefore, we have defined seven work packages to describe the tasks to solve and the milestones to define when they should be completed. The work packages are ordered according to the time line on the last page.
 
 ## WP1: Define requirements 
-Lead: A. Kaestner
+<b>Lead:</b> A. Kaestner
 Objectives: This work package aims at planning the project and to define the requirements based on the list of features required by the instrument team. 
 
 ### Milestones
@@ -19,9 +19,10 @@ Objectives: This work package aims at planning the project and to define the req
 * D1.3: A requirement document based on the list provided by the instrument team.
 
 ## WP2: Fundamental analysis methods
-Lead: A. Kaestner <br/>
+<b>Lead:</b> A. Kaestner <br/>
 ### Objectives
-To develop and maintain image processing and analysis that are typically used to work with data from neutron imaging experiments as outlined in the requirements document by the instrument team. This includes image arithmetic’s, statistics, filter techniques and requirements with respect to CT reconstruction. Basic analysis includes segmentation and classification techniques to define and handle regions of interest. This work will build on the existing code base developed at PSI but will also be supported by other open source libraries. This is in particular relevant for reconstruction algorithms. The development will mainly be based on open source libraries. 
+To develop and maintain image processing and analysis that are typically used to work with data from neutron imaging experiments as outlined in the requirements document by the instrument team. This includes image arithmetic’s, statistics, filter techniques and requirements with respect to CT reconstruction. Basic analysis includes segmentation and classification techniques to define and handle regions of interest. This work will build on the existing code base developed at PSI but will also be supported by other open source libraries. This is in particular relevant for reconstruction algorithms. The development will mainly be based on open source libraries.
+ 
 ### Tasks
 * T2.1: CT reconstruction. [CC]<br/>
 To expand and maintain the CT reconstruction pipeline in the framework of MuhRec. This expansion will take two particular directions: (1) Adding reconstruction algorithms and projection manipulation algorithms (e.g. artefact reduction filters) and (2) improving the user-friendliness.
@@ -29,9 +30,11 @@ To expand and maintain the CT reconstruction pipeline in the framework of MuhRec
 Image processing is a wide field and here the focus will be on filter techniques in particular to improve signal to noise ratio and artefact reduction and segmentation techniques and pruning to provide analysis regions for the following analysis in WP3. Image management to crop and rearrange the images into efficient structures for the analysis. The algorithms form the core but may not be easily accessible to the users, therefore image processing shall be implemented in user tools, either interactive or script based.
 * T2.3: Handling of regions and binning. [AK] <br/>
 Manual and automated segmentation identifies regions that can be used for the analysis. A generalized framework for handling analysis using different regions will be developed. The large data sets over several dimensions (spatial, wavelength, time, etc.) makes it important to provide resampling or binning methods to reduce the data flow to the analysis. This resampling shall be implemented and be able to operate with selected regions of interest.
+
 ### Milestones
 * M2.1: Reconstruction using iterative reconstruction techniques demonstrated.
 * M2.2: Image processing demonstrated.
+
 ### Deliverables
 * D2.1: Iterative reconstruction techniques (e.g. SIRT, DART) are integrated in the reconstruction pipeline.
 * D2.2: Image processing tool kit including ROI handling is available for scripting and GUI.
@@ -40,6 +43,7 @@ Manual and automated segmentation identifies regions that can be used for the an
 Lead: C. Carminati<br/>
 ### Objectives
 This is the central work package and aims at providing tools for the analysis of wavelength resolved image data mainly originating from time of flight experiments. Quantifying information 
+
 ### Tasks
 * T3.1 Develop and evaluate tools for Bragg edge analysis. [CC] <br/>
 Bragg edges can be analyzed in different ways depending on the objectives of the experiment. This ranges from finding the wavelength of a single edge to a full Rietveld refinement to specify the crystallographic parameters from the provided spectrum. This analysis shall be possible per pixel or on regions defined using manual or automated methods.
@@ -49,16 +53,18 @@ It shall be possible to visualize parameters from fits in different combinations
 Techniques using gratings require a reduction step to provide the information. Modulation sequences using different wavelengths and grating distances provides information that can be analyzed using SANS fitting tools. The existing reduction tool nGITool shall be revised to handle series of data and to provide interoperability with SANS fitting tools like SASView or SASfit. 
 * T3.4: Develop support for reduction of stroboscopic data. [CC] <br/>
 Stroboscopic imaging with ToF requires specific rebinning schemes that use a combination of time stamps, source pulses, and process trigger signals to provide spectra of images for each process position. Support for such rebinning schemes shall be implemented in the image management tool kit.
+
 ### Milestones
 * M3.1: Different use-cases for Bragg edge analysis have been demonstrated.
 * M3.2: Analysis of nGI data using SAS-view has been demonstrated.
+
 ### Deliverables
-D3.1: Bragg edge analysis globally and for single edges. 
-D3.2: nGItool with port to SAS-view.
-D3.3: Provide advanced binning techniques for resampling and reshuffling of data from stroboscopic experiments.
+* D3.1: Bragg edge analysis globally and for single edges. 
+* D3.2: nGItool with port to SAS-view.
+* D3.3: Provide advanced binning techniques for resampling and reshuffling of data from stroboscopic experiments.
 
 ## WP4: Documentation and training
-Lead: A. Kaestner<br/>
+<b>Lead:</b> A. Kaestner<br/>
 
 ### Objectives 
 Users shall be provided different ways to learn to use the developed analysis tools. The user documentation is central, but also other teaching forms are planned.
