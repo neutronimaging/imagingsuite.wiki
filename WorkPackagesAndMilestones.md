@@ -16,8 +16,8 @@ This work package aims at planning the project and to define the requirements ba
 
 ### Deliverables:
 * [ ] D1.1: Roadmap outlining the work to be done and when it should be completed.
-* D1.2: A quality plan describing a quality framework for the development.
-* D1.3: A requirement document based on the list provided by the instrument team.
+* [ ] D1.2: A quality plan describing a quality framework for the development.
+* [ ] D1.3: A requirement document based on the list provided by the instrument team.
 
 ## WP2: Fundamental analysis methods
 <b>Lead:</b> A. Kaestner <br/>
@@ -37,8 +37,8 @@ Image processing is a wide field and here the focus will be on filter techniques
 Manual and automated segmentation identifies regions that can be used for the analysis. A generalized framework for handling analysis using different regions will be developed. The large data sets over several dimensions (spatial, wavelength, time, etc.) makes it important to provide resampling or binning methods to reduce the data flow to the analysis. This resampling shall be implemented and be able to operate with selected regions of interest.
 
 ### Deliverables
-* D2.1: Iterative reconstruction techniques (e.g. SIRT, DART) are integrated in the reconstruction pipeline.
-* D2.2: Image processing tool kit including ROI handling is available for scripting and GUI.
+* [ ] D2.1: Iterative reconstruction techniques (e.g. SIRT, DART) are integrated in the reconstruction pipeline.
+* [ ] D2.2: Image processing tool kit including ROI handling is available for scripting and GUI.
 
 ## WP3: Method specific analysis
 Lead: C. Carminati<br/>
@@ -60,9 +60,9 @@ Techniques using gratings require a reduction step to provide the information. M
 Stroboscopic imaging with ToF requires specific rebinning schemes that use a combination of time stamps, source pulses, and process trigger signals to provide spectra of images for each process position. Support for such rebinning schemes shall be implemented in the image management tool kit.
 
 ### Deliverables
-* D3.1: Bragg edge analysis globally and for single edges. 
-* D3.2: nGItool with port to SAS-view.
-* D3.3: Provide advanced binning techniques for resampling and reshuffling of data from stroboscopic experiments.
+* [ ] D3.1: Bragg edge analysis globally and for single edges. 
+* [ ] D3.2: nGItool with port to SAS-view.
+* [ ] D3.3: Provide advanced binning techniques for resampling and reshuffling of data from stroboscopic experiments.
 
 ## WP4: Documentation and training
 <b>Lead:</b> A. Kaestner<br/>
@@ -81,8 +81,8 @@ Users shall be provided different ways to learn to use the developed analysis to
 * T4.3: Organize hands-on trainings on the use of the developed tool suites.
 
 ### Deliverables
-* D4.1: A wiki for the documentation. Updates are made to reflect new features.
-* D4.2: Tutorials to explain different features.
+* [ ] D4.1: A wiki for the documentation. Updates are made to reflect new features.
+* [ ] D4.2: Tutorials to explain different features.
 
 
 ## WP5: Interoperability and integration
@@ -103,9 +103,9 @@ It is not possible to cover and foresee all variations of analysis in a single a
 Imaging instruments and in particular ToF instruments produce massive amounts of data that needs to be analyzed in short time to provide the user with information to make decisions
 
 ### Deliverables
-* D5.1: File formats like NeXus, fits, and TIFF can be read and written by all tools.
-* D5.2: Libraries can be accessed by python scripts and python can be used to enhance the functionality of compiled applications.
-* D5.3: Analysis tools implemented to run on clusters.
+* [ ] D5.1: File formats like NeXus, fits, and TIFF can be read and written by all tools.
+* [ ] D5.2: Libraries can be accessed by python scripts and python can be used to enhance the functionality of compiled applications.
+* [ ] D5.3: Analysis tools implemented to run on clusters.
 
 ## WP6: Deployment and testing
 <b>Lead:</b> A. Kaestner<br/>
@@ -124,16 +124,19 @@ This task is to great extent already implemented but new components will be adde
 At the later stages of the IKC the responsibility of the code shall be transferred to ESS/DMSC. 
 
 ### Deliverables
-D6.1: Deployment routines for supported OS.
-D6.2: Running build system.
+* [ ] D6.1: Deployment routines for supported OS.
+* [ ] D6.2: Running build system.
 
 ## WP7: Visualization
 <b>Lead:</b> C. Carminati <br/>
 Objectives: Images provide visual information and a natural first step is 
+
+### Milestones
+* M7: Software can be purchased. 
+
 ### Tasks
 * T7.1: Evaluate options to visualize multidimensional data. 
 * T7.2: Prepare purchase of scientific visualization software. 
-### Milestones
-* M7: Software can be purchased. 
+
 ### Deliverables
-* D7.1: A report presenting different visualization options, providing a recommendation for purchase. 
+* [ ] D7.1: A report presenting different visualization options, providing a recommendation for purchase. 
