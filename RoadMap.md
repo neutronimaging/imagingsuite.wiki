@@ -9,13 +9,13 @@ Milestone | Date
 ------------ | -------------
 1st roadmap approved | December 1, 2017
 [Dev. cycle 1 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-1-closed-nov-2017---may-2018) | May 31, 2018
-Dev. cycle 2 completed | November 30, 2018
-Dev. cycle 3 completed | May 31, 2019
-Dev. cycle 4 completed | November 30, 2019
-Dev. cycle 5 completed | May 31, 2020
-Dev. cycle 6 completed | November 30, 2020
-Acceptance review completed | March 15, 2021
-Final report | April 28, 2023
+[Dev. cycle 2 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-2-current-jun-2018---nov-2018) | November 30, 2018
+[Dev. cycle 3 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-3-dec-2018---may-2019) | May 31, 2019
+[Dev. cycle 4 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-4-jun-2019---nov-2019) | November 30, 2019
+[Dev. cycle 5 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-5-dec-2019---may-2020) | May 31, 2020
+[Dev. cycle 6 completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#development-cycle-6-june-2020---nov-2020) | November 30, 2020
+[Acceptance review completed](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#acceptance-review-march-2021) | March 15, 2021
+[Final report](https://github.com/neutronimaging/imagingsuite/wiki/RoadMap#final-report-april-2023) | April 28, 2023
 
 These milestones are complemented by milestones related to the requirements of the projects which are provided in the document [Work packages and Milestones](https://github.com/neutronimaging/imagingsuite/wiki/WorkPackagesAndMilestones).
 
