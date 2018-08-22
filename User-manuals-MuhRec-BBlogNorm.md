@@ -50,4 +50,5 @@ Two hidden boolean and one numerical parameters can be finally tuned from the pr
 Object file: libStdPreprocModules.so
 
 _Reference_
+
 P. Boillat, C. Carminati, F. Schmid, C. Grünzweig, J. Hovind, A. Kaestner, D. Mannes, M. Morgano, M. Siegwart, P. Trtik, P. Vontobel, and E.H. Lehmann, "Chasing quantitative biases in neutron imaging with scintillator-camera detectors: a practical method with black body grids," Opt. Express 26, 15769-15784 (2018) [https://doi.org/10.1364/OE.26.015769](https://doi.org/10.1364/OE.26.015769)
