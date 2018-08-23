@@ -33,11 +33,11 @@ For the open beam with BB images:
 4. Select the radius for the mask computation. Default value is 2 pixels. Maximum size is defined by the size of the BBs, any radius that defines circle bigger than the maximum size will produce masks of the size of BBs. 
 6. Choose the interpolation order along x and y. Options are: ZeroOrder, FirstOrder and SecondOrder. Default value is SecondOrder for both direction. For PSI experiments, higher order for x than the order of y is possibly needed. 
 7. Click on the "Compute error" button. This will display the BB mask, obtained by segmenting the BB roi with the defined radius, and the root mean square error for the given interpolation scheme. At this point it can be useful to tune the radius and the interpolation orders to minimize the interpolation error. 
-8. If the interpolation error is high, one can consider to switch from Polynomial to ThinPlateSplines interpolation error (requires longer computational time). 
+8. If the interpolation error is high, it can be considered to switch from Polynomial to ThinPlateSplines interpolation error (requires longer computational time). 
 
 For the sample images with BBs:
 1. Get the file name throw the Browse button.
-2. Type first and last angle in the Interpolate BBOption. In the OneToOne BBOption, Count must be equal to the number of projection data. 
+2. For the Interpolate BBOption: type the first and last angles. In the OneToOne BBOption, Count must be equal to the number of projection data. 
 3. Into the Sample image with BBs panel, select an open beam ROI, then click on GetBBdose.
 
 Click finally on OK, to save all parameters. <br/>
