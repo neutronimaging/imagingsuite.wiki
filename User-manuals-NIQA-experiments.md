@@ -40,7 +40,7 @@ The impact of geometric unsharpness is explored by moving the edge device away f
 <img width="150" alt="Edge sample" src="https://github.com/neutronimaging/imagingsuite/wiki/figures/niqaSamples/IMG_0037.jpg"><br/>
 
 ### Experiment workflow
-1.	Place the edge object at the positions 0, 10, 20, 40, 80, 160, 240, 320 mm away from the detector. Acquire well exposed radiographs on each position. This procedure should deliver images similar to the ones in figure 2.
+1.	Place the edge object at the positions 2, 10, 20, 40, 80, 160, 240, 320 mm away from the detector. Acquire well exposed radiographs on each position. This procedure should deliver images similar to the ones in figure 2.
 2.	Name each image file with the device distance. 
 3.	Make reference images for flat field and dark current using the same exposure time as for the edge images.
 
