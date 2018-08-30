@@ -1,7 +1,7 @@
 #Reconstructing from the command line
 In addition to the GUI you can also start MuhRec from the command line. This can done by typing
 ```
-muhrec3 -f parameters.xml
+muhrec -f parameters.xml
 ```
 The file parameters.xml contains all settings needed for the reconstruction.
 This is also the same type of files written by GUI. In appendix
