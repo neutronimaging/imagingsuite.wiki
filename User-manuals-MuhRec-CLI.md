@@ -1,4 +1,6 @@
-#Reconstructing from the command line
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
+
+# Reconstructing from the command line
 In addition to the GUI you can also start MuhRec from the command line. This can done by typing
 ```
 muhrec -f parameters.xml
@@ -51,3 +53,4 @@ for i in range(firstframe,lastframe) :
 
 This script assumes that you have a well configured Recon.xml file and that the data is acquired as a long sequence, e.g. a time series of CTs.
 
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
