@@ -24,15 +24,14 @@ Sometimes it is convenient to use a script to run muhrec. Here is an example usi
 ```python
 #!/usr/bin/env python
 
-print("Processing some frames.")
+from subprocess import call
+from math import fmod
 
 projpath="/Volumes/DataDisk/P20140142"
 destpath=projpath+"/04_evaluation/20141126"
-muhrec="/Users/kaestner/Applications/muhrec3.app/Contents/MacOS/muhrec3"
+muhrec="/Users/kaestner/Applications/muhrec.app/Contents/MacOS/muhrec"
 cfgpath=projpath+"/04_evaluation/20141126/recon_roots.xml"
 
-from subprocess import call
-from math import fmod
 firstproj=1;
 firstframe=0
 lastframe=3
