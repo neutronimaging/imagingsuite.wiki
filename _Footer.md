@@ -1,1 +1,1 @@
-![MuhIcon](figures/muh_icon.png)
+![MuhIcon](https://github.com/neutronimaging/imagingsuite/wiki/figures/muh_icon.png)
