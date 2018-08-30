@@ -1,1 +1,1 @@
-![MuhIcon](https://github.com/neutronimaging/imagingsuite/wiki/figures/muh_icon.png)
+<img src="https://github.com/neutronimaging/imagingsuite/wiki/figures/muh_icon.png" height=50/>
