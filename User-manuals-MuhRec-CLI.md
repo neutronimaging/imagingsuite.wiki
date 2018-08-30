@@ -11,11 +11,11 @@ The command line option is useful for batch reconstructions. The parameter files
 for all reconstruction jobs can be prepared with the GUI. In some cases there
 are only a few parameters that change between the data sets. In this case you can add these parameters on the command line using the format:
 ```
-muhrec3 -f parameters.xml block1:parameter1=value1 block2:parameter2=value2 
+muhrec -f parameters.xml block1:parameter1=value1 block2:parameter2=value2 
 ```
 The _block_ is the xml block in the parameter file (userinformation, system, projections, matrix) and _parameter_ is the parameter you want to modify with _value_.  Please note that each parameter argument must be a single string each space will be interpreted as delimiter for a new argument. Therefore if you want to change an array parameter you have to use "\ldots" to enclose the argument.  Eg.
 ```
-muhrec3 -f parameters.xml "projections:roi=10 10 100 100" 
+muhrec -f parameters.xml "projections:roi=10 10 100 100" 
 ```
 Muhrec use less memory when it is operated in CLI mode. 
 
@@ -29,6 +29,7 @@ from math import fmod
 
 projpath="/Volumes/DataDisk/P20140142"
 destpath=projpath+"/04_evaluation/20141126"
+# path to the application
 muhrec="/Users/kaestner/Applications/muhrec.app/Contents/MacOS/muhrec"
 cfgpath=projpath+"/04_evaluation/20141126/recon_roots.xml"
 
@@ -49,3 +50,4 @@ for i in range(firstframe,lastframe) :
 ```
 
 This script assumes that you have a well configured Recon.xml file and that the data is acquired as a long sequence, e.g. a time series of CTs.
+
