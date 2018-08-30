@@ -19,4 +19,6 @@ different detector rotations.
 
 Possible acquisition axis tilts.
 
+[[figures/tilt_sample.png]]
+
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
