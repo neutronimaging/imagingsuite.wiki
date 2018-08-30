@@ -21,7 +21,7 @@ muhrec -f parameters.xml "projections:roi=10 10 100 100"
 ```
 Muhrec use less memory when it is operated in CLI mode. 
 
-##Invoking Muhrec from a script
+## Invoking Muhrec from a script
 Sometimes it is convenient to use a script to run muhrec. Here is an example using python. The example uses the CLI interface, which may not be the best way but at least it solves the problem.
 ```python
 #!/usr/bin/env python
