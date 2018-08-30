@@ -1,1 +1,1 @@
-[[figures/muh_icon.png]]
+![MuhIcon](figures/muh_icon.png)
