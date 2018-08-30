@@ -1,3 +1,4 @@
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
 # A First Reconstruction
 
 ## Installation
@@ -126,3 +127,5 @@ The typical preprocessing chain for a cone beam reconstruction includes
 * Ring cleaning.
 
 The projection filter used for parallel beam reconstruction is not needed as it is part of the CBCT back-projection module. Finally, you also have to change the back-projection module which is located in the library file libFDKBackProjectors. It is recommended to use the fdkbp_single module as this module process the data faster (with a negligible loss of quality). 
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
