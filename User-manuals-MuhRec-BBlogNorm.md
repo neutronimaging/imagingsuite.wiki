@@ -1,3 +1,5 @@
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
+
 The BBLogNorm module implements the normalization of projection data to reference images, including open beam, dark current and images with black bodies (BB). The full normalization operation is computed using:
 
 <img src="http://latex.codecogs.com/svg.latex?p=-\log\left(\frac{D_0}{D}\cdot\frac{I-I_{DC}-I_{BG}^{sample}}{I_{OB}-I_{DC}-I_{BG}^{OB}}\right)" border="0"/>
@@ -52,3 +54,5 @@ Object file: libStdPreprocModules.so
 _Reference_
 
 P. Boillat, C. Carminati, F. Schmid, C. Grünzweig, J. Hovind, A. Kaestner, D. Mannes, M. Morgano, M. Siegwart, P. Trtik, P. Vontobel, and E.H. Lehmann, "Chasing quantitative biases in neutron imaging with scintillator-camera detectors: a practical method with black body grids," Opt. Express 26, 15769-15784 (2018) [https://doi.org/10.1364/OE.26.015769](https://doi.org/10.1364/OE.26.015769)
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
