@@ -1,3 +1,3 @@
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
 
-To be written
+A piece of software in a complex construct. We do our best to test our applications to minimise the number of bugs, but some still find their way through to the release. Therefore, we kindly ask you to report issues if you notice something that doesn't behave as expected. The best way to do this is to use the issue reporting here on GitHub
