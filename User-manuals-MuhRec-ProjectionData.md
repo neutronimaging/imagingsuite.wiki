@@ -1,6 +1,7 @@
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
+
 # The projection data
-MuhRec supports input projection data in the formats: TIFF, FITS, and Matlab
-binary. Normally the filenames of the projections are sequentially ordered and
+MuhRec supports input projection data in the formats: TIFF, FITS, and NeXus. Normally the filenames of the projections are sequentially ordered and
 each file has a base name and an index number. To enter the file name in the
 projection entry field you should use the format _base\_####.ext_. The
 number of _#_ tells MuhRec how many zeros to use in the formatting. The _#_'s can
@@ -34,3 +35,5 @@ has index 1. Stepping does not work.
 Once you have entered all projection information you can press the
 'Preview'-button and the first projection will appear in the viewer. The
 displayed projection is the raw projection.
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
