@@ -1,3 +1,5 @@
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
+
 # Detailed module descriptions
 ## Processing modules
 The processing module play a central roll in the reconstruction. They are used to manipulated the projection data prior to the back projection task. In the following sections each module is described. The order of the modules can be arbitrarily configured. In some cases it makes sense to maintain a certain order among the modules. This reordering can be done in the GUI by dragging the modules in the pre-processing module list. Unfortunately, there is a bug in the GUI package that may cause the application to crash. The reordering can also be made in the config file since the modules are executed in the order they are entered.
@@ -213,3 +215,5 @@ Object file: libInspectorModules.so
 
 [[figures/muhrecScreenShots/SaveProjectionsDlg.png]]
 Dialog to set the values of the SaveProjections module.
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
