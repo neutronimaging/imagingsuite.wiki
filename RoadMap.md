@@ -27,8 +27,8 @@ These milestones are complemented by milestones related to the requirements of t
 * Improving reconstruction performance MuhRec.
 * Transfer documentation to wiki, create first tutorial video.
 ### Milestones
-M4.1: A wiki is provided as platform for user documentation.
-M4.2: A concept for publishing tutorials has been developed.
+M4.1: A wiki is provided as platform for user documentation.<br/>
+M4.2: A concept for publishing tutorials has been developed.<br/>
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
 ### Planned work
@@ -54,7 +54,6 @@ M4.2: A concept for publishing tutorials has been developed.
 * Fixing open bugs/issues \[AK,CC\]
 
 ### Milestones
-* M4.2 A concept for publishing tutorials has been developed.
 * M5.1 Handling common data file formats. Including handling data with different organisation to handle higher dimensional data.
 * M5.2: Central library functionality can be used with python.
 
