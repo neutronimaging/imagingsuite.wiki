@@ -10,7 +10,7 @@
 * Michael Lerche, TUM, Germany
 
 ## ESS/DMSC
-* Thomas Holm Rod, ESS/DMSC, Denmark
+* Thomas Holm Rod, ESS ERIC, Denmark (DMSC)
 
 
 
