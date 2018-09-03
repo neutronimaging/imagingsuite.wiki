@@ -43,6 +43,8 @@ M4.2: A concept for publishing tutorials has been developed.
     * Decide application scope and name with support from stakeholders.
     * Mockup design of user interface. 
     * BB module \[CC\]
+* Assist people form J-Park to transfer code to GitHub
+* Obtain and adapt Tremsin's pulse overlap correction code for other OS.
 * Revise image and plot viewer (lower priority) \[AK\]
     * Region of interest manager
     * Revise zooming
