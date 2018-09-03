@@ -27,6 +27,8 @@ These milestones are complemented by milestones related to the requirements of t
 * Improving reconstruction performance MuhRec.
 * Transfer documentation to wiki, create first tutorial video.
 ### Milestones
+M4.1: A wiki is provided as platform for user documentation.
+M4.2: A concept for publishing tutorials has been developed.
 
 ## Development cycle 2 \[current, Jun 2018 - Nov 2018\]
 ### Planned work
@@ -50,10 +52,9 @@ These milestones are complemented by milestones related to the requirements of t
 * Fixing open bugs/issues \[AK,CC\]
 
 ### Milestones
-M2.1 Reconstruction using iterative reconstruction techniques demonstrated<br/>
-M4.2 A concept for publishing tutorials has been developed.<br/>
-M5.1 Handling common data file formats. Including handling data with different organisation to handle higher dimensional data.<br/>
-M5.2 Scripting enabled through python integration. <br/> 
+* M4.2 A concept for publishing tutorials has been developed.
+* M5.1 Handling common data file formats. Including handling data with different organisation to handle higher dimensional data.
+* M5.2: Central library functionality can be used with python.
 
 ### Started tasks
 T2.3 Handling of regions and binning.<br/>
@@ -83,6 +84,9 @@ Provide concept for large scale parallel processing.<br/>
 * Fixing open bugs/issues \[AK,CC\]
 
 ### Milestones
+* M3.1: Different use-cases for Bragg edge analysis have been demonstrated.
+* M3.2: Analysis of nGI data using SAS-view has been demonstrated.
+* M4.3: A collection of tutorials are published online.
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
 ### Planned work
@@ -98,6 +102,8 @@ Provide concept for large scale parallel processing.<br/>
     * User testing with new tools
 
 ### Milestones
+* M2.2: Image processing demonstrated.
+* M5.3: Analysis can be performed on cluster.
 
 ## Development cycle 5 \[Dec 2019 - May 2020\]
 ### Planned work
@@ -109,7 +115,10 @@ Provide concept for large scale parallel processing.<br/>
 
 ### Milestones
 * Code is feature complete. All planned features are implemented, but may not show the optimal performance.
-* Handover to DMSC.
+* M6.1: Installers are available as nightly builds for all supported OS. 
+* M6.2 Handover to DMSC.
+* M7.1 Scientific visualisation software can be purchased.
+
 
 ## Development cycle 6 \[June 2020 - Nov 2020\]
 ### Planned work
