@@ -12,6 +12,7 @@
 # User manuals
 * [User manuals](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals)
 * [MuhRec](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
+* [KipTool](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
 * [NIQA](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-NIQA)
 
 # Tutorials
