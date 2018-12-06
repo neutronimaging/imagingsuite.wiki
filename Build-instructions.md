@@ -8,6 +8,12 @@ Set the environment variables on MacOS and Linux
 This variable will be used by build and deployment scripts to find build tools for the used Qt distribution. By using this variable there is no need to locally modify the build scripts.
 
 ### Linux dependencies
+To build on linux, you need the following packages (ubuntu names):
+- libcfitsio-dev
+- libtiff-dev
+- libxml2-dev
+- libnexus0-dev
+- libfftw3-dev
 
 
 ## Windows
