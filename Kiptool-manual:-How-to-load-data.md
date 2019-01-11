@@ -10,3 +10,5 @@ Click on Load data to load the selected images.
 From the Data tab, it is furthermore possible to mirror, rotate or crop the images. After choosing one of this operation, click again on the Load data button to update the dataset. 
 
 [[figures/kiptoolScreenShots/KipToolMirrorRotateCrop.png]]
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
