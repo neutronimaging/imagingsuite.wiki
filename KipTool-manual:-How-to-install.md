@@ -8,7 +8,8 @@ Download the latest release of the software [here](https://github.com/neutronima
 
 * **Linux**: from terminal, cd to \<KipToolFolder\> and run the script _./kiptool_
 
-The kiptool mainwindow will open.
+The kiptool mainwindow will open:
+
 [[figures/kiptoolScreenShots/kiptoolMainWin.png]]
 
 
