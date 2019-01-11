@@ -4,7 +4,7 @@
 ## Installation
 The installation process of MuhRec are very limited. There is currently no installer that helps you so it requires a few manual steps to get running.
 
-* Download the latest binaries (the date is part of the file name) for your OS [here] (https://github.com/neutronimaging/imagingsuite/releases)
+* Download the latest binaries (the date is part of the file name) for your OS [here](https://github.com/neutronimaging/imagingsuite/releases)
 * Unpack the file
 * Copy (and rename) it to the location of your preference.
 * Locate the executable
