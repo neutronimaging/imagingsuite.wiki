@@ -1,1 +1,0 @@
-Here we explain how to install KipTool
