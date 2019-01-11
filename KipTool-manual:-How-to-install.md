@@ -6,9 +6,11 @@ Download the latest release of the software [here](https://github.com/neutronima
 
 * **MacOS**: double click on the executable KipTool.app
 
-* **Linux**: from terminal, cd to \<KipToolFolder\> and run the script ./kiptool
+* **Linux**: from terminal, cd to \<KipToolFolder\> and run the script _./kiptool_
 
 The kiptool mainwindow will open.
+
+
 [Go to: How to load data](https://github.com/neutronimaging/imagingsuite/wiki/Kiptool-manual:-How-to-load-data)
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
