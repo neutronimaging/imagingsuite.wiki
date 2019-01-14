@@ -11,4 +11,6 @@ From the Data tab, it is furthermore possible to mirror, rotate or crop the imag
 
 [[figures/kiptoolScreenShots/KipToolMirrorRotateCrop.png]]
 
+[Go to: Image Processing](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
+
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
