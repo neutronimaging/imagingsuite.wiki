@@ -4,5 +4,5 @@ The BaseModules implements basic image operation on a the pixel intensities. Fro
 * [ScaleData]
 * [ClampData]
 
-##DoseCorrection
+#DoseCorrection
 
