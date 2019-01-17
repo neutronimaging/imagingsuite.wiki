@@ -9,7 +9,7 @@ P. Boillat, C. Carminati, F. Schmid, C. Grnzweig, J. Hovind, A. Kaestner, D. Man
 
 C. Carminati, P. Boillat, F. Schmid, P. Vontobel, J. Hovind, M. Morgano, M. Raventos, M. Siegwart, D. Mannes, C. Gruenzweig, P. Trtik, E. Lehmann, M. Strobl, A. Kaestner, Implementation and assessment of the black body bias correction inquantitative neutron imaging, PLOS ONE 14 (1) (2019) e0210300.doi:10.1371/journal.pone.0210300
 
-[MorphSpotCleaning](#morphspotcleaning), implements advanced outlier removal, by combing a smooth threshold with morphological operations
+[MorphSpotCleaning](#morphspotcleaning), implements a moorphological filter combined with a smooth threshold to remove outliers, which may appear both as bright or dark spots in the images
 
 [StripFilter](#stripfilter), in this module vertical stripe mitigation is implemented with a combined wavelet and Fourier filtering as described in:
 B. Muench, P. Trtik, F. Marone, M. Stampanoni, Stripe and ring artifact removal with combined wavelet—fourier filtering, Optics Express 17 (10) (2009) 8567. doi:10.1364/oe.17.008567.
