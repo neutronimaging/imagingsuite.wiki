@@ -8,3 +8,5 @@ The processing modules are grouped in different libraries depending on their fun
 * [ClassificationModules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-ClassificationModules)
 
 The config button opens the module dialogs.
+
+[Return to TOC] (https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
