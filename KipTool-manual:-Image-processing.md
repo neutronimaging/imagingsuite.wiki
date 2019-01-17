@@ -9,4 +9,6 @@ The processing modules are grouped in different libraries depending on their fun
 
 The config button opens the module dialogs.
 
+[Go to: How to save data](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-How-to-save-data)
+
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
