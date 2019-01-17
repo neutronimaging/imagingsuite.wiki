@@ -2,3 +2,7 @@ The ImagingModules library implements the most used image denoising algorithms. 
 * [BBLogNorm](#bblognorm)
 * [MorphSpotCleaning](#morphspotcleaning)
 * [StripFilter](#stripfiler)
+
+[Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
