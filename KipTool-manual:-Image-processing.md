@@ -9,4 +9,4 @@ The processing modules are grouped in different libraries depending on their fun
 
 The config button opens the module dialogs.
 
-[Return to TOC] (https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
