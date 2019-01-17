@@ -11,7 +11,8 @@ C. Carminati, P. Boillat, F. Schmid, P. Vontobel, J. Hovind, M. Morgano, M. Rave
 
 #MorphSpotCleaning
 
-#StripFilter
+#StripFilter, in this module vertical stripe filtering is implemented according to 
+B. Muench, P. Trtik, F. Marone, M. Stampanoni, Stripe and ring artifact removal with combined wavelet—fourier filtering, Optics Express 17 (10) (2009) 8567. doi:10.1364/oe.17.008567.
 
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
 
