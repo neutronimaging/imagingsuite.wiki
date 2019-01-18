@@ -3,7 +3,7 @@ The ImagingModules library implements the most used image denoising algorithms. 
 * [MorphSpotCleaning](#morphspotcleaning)
 * [StripFilter](#stripfiler)
 
-[BBLogNorm](#bblognorm): implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers, as described in:
+## BBLogNorm: implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers, as described in:
 
 P. Boillat, C. Carminati, F. Schmid, C. Grnzweig, J. Hovind, A. Kaestner, D. Mannes, M. Morgano, M. Siegwart, P. Trtik, P. Vontobel, E. Lehmann, Chasing quantitative biases in neutron imaging with scintillator-camera detectors: a practical method with black body grids, Optics Express 26 (12) (2018) 15769. doi:10.1364/oe.26.015769
 
