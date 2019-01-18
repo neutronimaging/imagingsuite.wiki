@@ -16,7 +16,7 @@ saturates image intensity values below and above user defined gray values limits
 [Go back up](#basemodules)
 
 # ClampData
-scales linearly each pixel intensities according to an inter- cept and slope value given as inputs.
+scales linearly each pixel intensities according to an intercept and slope value given as inputs.
 
 [Go back up](#basemodules)
 
