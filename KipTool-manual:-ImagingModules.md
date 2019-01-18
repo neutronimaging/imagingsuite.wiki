@@ -1,3 +1,5 @@
+# ImagingModules
+
 The ImagingModules library implements the most used image denoising algorithms. From the Image processing tab click the Add button and select the ImagingModules libraries, the following modules are available:
 * [BBLogNorm](#bblognorm)
 * [MorphSpotCleaning](#morphspotcleaning)
@@ -17,7 +19,7 @@ implements a moorphological filter combined with a smooth threshold to remove ou
 in this module vertical stripe mitigation is implemented with a combined wavelet and Fourier filtering as described in:
 B. Muench, P. Trtik, F. Marone, M. Stampanoni, Stripe and ring artifact removal with combined wavelet—fourier filtering, Optics Express 17 (10) (2009) 8567. doi:10.1364/oe.17.008567.
 
-[Go back up](#kiptool)
+[Go back up](#imagingmodules)
 
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
 
