@@ -1,5 +1,5 @@
-The ImagingModules library implements the most used image denoising algorithms. From the Image processing tab click the Add button and select the ImagingModules libraries, the following modules are available: 
-* [BBLogNorm](#bblognorm)(#up)
+The ImagingModules library implements the most used image denoising algorithms. From the Image processing tab click the Add button and select the ImagingModules libraries, the following modules are available[:](#up) 
+* [BBLogNorm](#bblognorm)
 * [MorphSpotCleaning](#morphspotcleaning)
 * [StripeFilter](#stripefilter)
 
