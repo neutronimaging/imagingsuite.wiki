@@ -17,6 +17,8 @@ implements a moorphological filter combined with a smooth threshold to remove ou
 in this module vertical stripe mitigation is implemented with a combined wavelet and Fourier filtering as described in:
 B. Muench, P. Trtik, F. Marone, M. Stampanoni, Stripe and ring artifact removal with combined wavelet—fourier filtering, Optics Express 17 (10) (2009) 8567. doi:10.1364/oe.17.008567.
 
+[Go up](#KipTool)
+
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
