@@ -12,7 +12,7 @@ creates a binary image with white value where pixels are above a user defined th
 
 # DoubleThreshold
 
-applies the region growing algorithm, starting from a small presegmented region (defined where image \textgreater higher threshold) bounded by a larger region (where image \textgreater lower threshold).
+applies the region growing algorithm, starting from a small presegmented region (defined where image . higher threshold) bounded by a larger region (where image < lower threshold).
 
 [Go back up](#classificationmodules)
 
