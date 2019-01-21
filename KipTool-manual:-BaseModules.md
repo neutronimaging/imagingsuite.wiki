@@ -7,7 +7,9 @@ The BaseModules implements basic image operation on a the pixel intensities. Fro
 
 # DoseCorrection
 implements dose correction by normalizing images by the mean value of a user selected open beam region of interest (ROI) of the image itself;
+
 [[figures/kiptoolScreenShots/DoseCorrectionDlg.png]]
+
 [Go back up](#basemodules)
 
 # ScaleData
