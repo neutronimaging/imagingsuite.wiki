@@ -6,7 +6,7 @@ The BaseModules implements basic image operation on a the pixel intensities. Fro
 * [ClampData](#clampdata)
 
 # DoseCorrection
-implements dose correction by normalizing images by the mean value of a user selected open beam region of interest (ROI) of the image itself;
+Implements dose correction by normalizing images by the mean value of a user selected open beam region of interest (ROI) of the image itself.
 Inputs are:
 * selected ROI of an open beam region
 * Slope and Intercecpt for linear scaling of pixel intensity
@@ -16,14 +16,18 @@ Inputs are:
 [Go back up](#basemodules)
 
 # ScaleData
-saturates image intensity values below and above user defined gray values limits;
+Scales linearly each pixel intensities according to an intercept and slope value given as inputs.
+Inputs are:
+* Slope and Intercept of the linear function used to scale each pixel intensity
 
 [[figures/kiptoolScreenShots/ScaleDataDlg.png]]
 
 [Go back up](#basemodules)
 
 # ClampData
-scales linearly each pixel intensities according to an intercept and slope value given as inputs.
+Saturates image intensity values below and above user defined grey values limits.
+Inputs are:
+* min and max pixel intensity values to applied for clamping
 
 [[figures/kiptoolScreenShots/ClampDataDlg.png]]
 
