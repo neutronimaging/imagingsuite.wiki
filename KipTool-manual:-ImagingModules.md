@@ -8,7 +8,7 @@ The ImagingModules library implements the most used image denoising algorithms. 
 # BBLogNorm: 
 implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers, as described in:
 
-P. Boillat, C. Carminati, F. Schmid, C. Grnzweig, J. Hovind, A. Kaestner, D. Mannes, M. Morgano, M. Siegwart, P. Trtik, P. Vontobel, E. Lehmann, Chasing quantitative biases in neutron imaging with scintillator-camera detectors: a practical method with black body grids, Optics Express 26 (12) (2018) 15769. doi:10.1364/oe.26.015769
+P. Boillat, C. Carminati, F. Schmid, C. Gruenzweig, J. Hovind, A. Kaestner, D. Mannes, M. Morgano, M. Siegwart, P. Trtik, P. Vontobel, E. Lehmann, Chasing quantitative biases in neutron imaging with scintillator-camera detectors: a practical method with black body grids, Optics Express 26 (12) (2018) 15769. doi:10.1364/oe.26.015769
 
 C. Carminati, P. Boillat, F. Schmid, P. Vontobel, J. Hovind, M. Morgano, M. Raventos, M. Siegwart, D. Mannes, C. Gruenzweig, P. Trtik, E. Lehmann, M. Strobl, A. Kaestner, Implementation and assessment of the black body bias correction inquantitative neutron imaging, PLOS ONE 14 (1) (2019) e0210300.doi:10.1371/journal.pone.0210300
 
