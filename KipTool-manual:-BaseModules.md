@@ -15,10 +15,14 @@ implements dose correction by normalizing images by the mean value of a user sel
 # ScaleData
 saturates image intensity values below and above user defined gray values limits;
 
+[[figures/kiptoolScreenShots/ScaleDataDlg.png]]
+
 [Go back up](#basemodules)
 
 # ClampData
 scales linearly each pixel intensities according to an intercept and slope value given as inputs.
+
+[[figures/kiptoolScreenShots/ClampDataDlg.png]]
 
 [Go back up](#basemodules)
 
