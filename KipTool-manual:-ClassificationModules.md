@@ -4,11 +4,15 @@ The ClassificationModules implement basic operation for image segmentation. From
 * [BasicThreshold](#basicthreshold)
 * [DoubleThreshold](#doublethreshold)
 
-# BasicThreshold
+# BasicThreshold:
+
+creates a binary image with white value where pixels are above a user defined threshold value.
 
 [Go back up](#classificationmodules)
 
 # DoubleThreshold
+
+applies the region growing algorithm, starting from a small presegmented region (defined where image \textgreater higher threshold) bounded by a larger region (where image \textgreater lower threshold).
 
 [Go back up](#classificationmodules)
 
