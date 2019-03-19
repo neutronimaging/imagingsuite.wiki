@@ -115,6 +115,7 @@ Cone beam reconstruction requires a different back-projection module and an exte
 Starting from a clean configuration [File]=>[New] you have to make some changes that are described below.
 
 Cone beam reconstruction is a feature under development. This means you cannot expect the same reconstruction speed as you are used to with the parallel beam back projection. In fact, you may have to wait longer time for a few slices depending on system. 
+
 The cone beam reconstruction code was derived from the open source implementation of the FDK algorithm developed in plastimatch (https://www.plastimatch.org/) and adapted to work in the MuhRec framework.
 
 ## Configure the geometry
