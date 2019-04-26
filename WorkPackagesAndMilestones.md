@@ -125,8 +125,8 @@ This task is to great extent already implemented but new components will be adde
 At the later stages of the IKC the responsibility of the code shall be transferred to ESS/DMSC. 
 
 ### Deliverables
-* [ ] D6.1: Deployment routines for supported OS.
-* [ ] D6.2: Running build system.
+* [x] D6.1: Deployment routines for supported OS.
+* [x] D6.2: Running build system.
 
 ## WP7: Visualization
 <b>Lead:</b> C. Carminati <br/>
