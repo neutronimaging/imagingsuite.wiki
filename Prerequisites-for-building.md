@@ -45,8 +45,7 @@ The Linux installation requires that you install the development tools with the 
         1. Install mesaGL: sudo yum install mesa-libGL-devel
         2. Install default Qt5 (5.9.2 for Centos 7.6): sudo yum install qt5-qtbase qt5-qtbase-devel qt-creator
 4. Set environment variables in ~/.bashrc
-    1. export WORKSPACE=/home/<your account>/git
+    1. export WORKSPACE=/home/"your account"/git
     2. export QTBINPATH=/usr/lib64/qt5/bin/ (this is the default CentOS location for Qt)
-
 
 ## Windows
