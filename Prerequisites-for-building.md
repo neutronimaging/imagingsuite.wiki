@@ -23,4 +23,30 @@ The Linux installation requires that you install the development tools with the 
 * Download and install the Qt environment, the one is in the distribution may be too old.
 * Install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev,libfftw3-dev and dependencies
 
+### CentOS
+1. Install essentially everything needed for compilation: sudo yum -y groups install "Development Tools"
+2. Install scientific support: sudo yum -y groups install “Scientific support"
+3. Install following using sudo yum install
+    1. Fftw3-devel
+    2. Cfitsio + cfitsio-devel
+        1. Download latest epel-release rpm from http://download-ib01.fedoraproject.org/pub/epel/7/x86_64/
+        2. Install epel-release rpm: sudo rpm -Uvh epel-release*rpm
+        3. Install cfitsio rpm package: sudo yum install cfitsio cfitsio-devel
+        4. CentOS and Ubuntu stores the fits headers on different locations. This has to be handled in the QMake .pro files.
+            1. Determine which distro using the file /etc/os-release
+            2. Add include path if distro is CentOS
+    1. Libtiff-devel
+    2. Libxml2-devel
+    3. Libnexus0-devel
+        1. Install dependencies: sudo yum install hdf hdf-devel hdf5 hdf5-devel mxml mxml-devel
+        2. yum-config-manager --add-repo https://yum.isis.rl.ac.uk/rhel/7/x86_64 (https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories)
+        3. 
+    4. Install Qt
+        1. Install mesaGL: sudo yum install mesa-libGL-devel
+        2. Install default Qt5 (5.9.2 for Centos 7.6): sudo yum install qt5-qtbase qt5-qtbase-devel qt-creator
+4. Set environment variables in ~/.bashrc
+    1. export WORKSPACE=/home/<your account>/git
+    2. export QTBINPATH=/usr/lib64/qt5/bin/ (this is the default CentOS location for Qt)
+
+
 ## Windows
