@@ -12,7 +12,7 @@ There are also some gnu libraries needed. They are best obtained through [MacPor
    sudo port install libxml2<br/>
    sudo port install tiff <br/>
    sudo port install cfitsio<br/>
-   sudo port install fftw3-single<br/>
+   sudo port install fftw-3-single<br/>
 
 The last library installs fftw3 as dependency 
 
