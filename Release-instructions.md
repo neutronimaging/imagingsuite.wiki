@@ -22,8 +22,8 @@ The testing shall be done on a vanilla system, i.e. the test system shall not ha
 Write release note for the application. The document is located in the application folder.
 The note shall describe latest updates and fixed issues. In addition is should also mention known critical issues and provide a link to the GitHub issues. The release note will be added to the release upload. 
 Extracting detailed release info:
-- The script `build/loghistory.sh` lists all commits since a year back. Use the closed issues list on GitHub.
-- Make a list of closed issues related to the application since the last release. 
+1. The script `build/loghistory.sh` lists all commits since a year back. Use the closed issues list on GitHub.
+2. Make a list of closed issues related to the application since the last release. <br/>
     ```curl -i "https://api.github.com/repos/neutronimaging/imagingsuite/issues?state=closed"```
 
 
