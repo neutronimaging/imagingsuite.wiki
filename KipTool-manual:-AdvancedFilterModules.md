@@ -38,11 +38,16 @@ For each iteration, you should check
 3. Changes in the histogram. Do you get a significant improvement in peak widths? This indicates a successful improvement in SNR.
 
 At some point, you will lose relevant image features. So you'll have to pay attention to this.
- 
+
+## Further parameters
+The ISS filter module also provides further parameters for experimental purposes. These are the regularization that can be chosen between the ROF model and a TV-1 model (also in Burger et al. 2006). We have little experience with the TV-1 model, but so far we prefer the ROF which is set as default. The other parameter is the choice of the initial image for the processing. Our experience is that the original image produces more reliable results with the current implementation of the filter.
+
+If you are interested in seeing the progress of the filter there is a switch to save the middle XY-slice for each iteration. This can be useful for demonstration and debugging purposes.
+
 [Go back up](#advancedfiltermodules)
 
 # DiffusionFilter
-
+The diffusion filter module implements a filter based on the [Perona and Malik 1990](https://doi.org/10.1109/34.56205) using regularization according to [Catte et al. 1992](https://www.jstor.org/stable/2158083) and the AOS scheme introduced by [Weickert et al. 1998](https://doi.org/10.1109/83.661190).
 [Go back up](#advancedfiltermodules)
 
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
