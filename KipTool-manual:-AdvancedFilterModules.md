@@ -1,11 +1,44 @@
 # AdvancedFilterModules
 
-The AdvancedFilterModules implement advanced filter for edge-preserving smoothing. From the Image processing tab click the Add button and select the AdvancedFilterModules libraries, the following modules are available:
+The AdvancedFilterModules implement an advanced filter for edge-preserving smoothing. From the Image processing tab click the Add button and select the AdvancedFilterModules libraries, the following modules are available:
 * [ISSFilter](#issfilter)
 * [DiffusionFilter](#diffusionfilter)
 
 # ISSFilter
+The Inverse Scale Space Filter is an edge-preserving de-noising filter based on the paper by [Burger et al. 2006]( http://dx.doi.org/10.4310/cms.2006.v4.n1.a7). The filter solves the differential equation:<br/>
+<img src="http://latex.codecogs.com/svg.latex?\frac{du}{dt}=\frac{\mathrm{div}\,\mathrm{grad}\, u}{|\mathrm{grad}\, u|} + \lambda\,(u-f-v)" border="0"/><br/>
+<img src="http://latex.codecogs.com/svg.latex?\frac{dv}{dt}=\alpha (u-v)" border="0"/><br/>
 
+using an iterative solver on the discrete equations. Here the total solution time <img src="http://latex.codecogs.com/svg.latex?T=N\cdot\tau" border="0"/> can be selected using a number of iterations, <img src="http://latex.codecogs.com/svg.latex?N" border="0"/>, and time increments, <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/>. It is important that the value of <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/> is less than 0.125 to maintain numerical stability of the solution. Decrease <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/> if you want to improve the quality of the solution but then <img src="http://latex.codecogs.com/svg.latex?N" border="0"/> must be increased to maintain a constant <img src="http://latex.codecogs.com/svg.latex?T" border="0"/>. The sensitivity to noise is decreased for small <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/>. Another constraint is that <img src="http://latex.codecogs.com/svg.latex?\alpha<1/4 \lambda" border="0"/> otherwise the eigenvalues of the system become complex and the solution will oscillate. The equation works best when the data is normalized to zero-mean and variance equal to one, this can be done automatically by setting the parameter autoscale to true. This setting will compute a new normalization for every data set, i.e. if you tune the filter for a small ROI and change to the full image a new normalization will be made and the settings used for the sub-image are not guaranteed to be perfect for the full view image. 
+## The error curve
+The error curve shows how the filter performs. The figure below shows an error plot for the ISS filter when it runs to stability. Here, it can be seen that after a large change the filter brings the error back to a minimum, i.e. the original image is obtained again. Ideally, you should never let the filter run beyond the error curve peak and mostly the best result is obtained in the interval <img src="http://latex.codecogs.com/svg.latex?(2/3\,\epsilon_{max},\epsilon_{max}]" border="0"/> which is marked in the plot. You can also use the error curve to check if the filter settings are stable. A stable filter produces a smooth error curve while the in-stable solution produces an oscillating error curve.<br/>
+
+[[figures/kiptool/iss-error.svg]]<br/>
+Figure: An error curve from the ISS iterations.<br/>
+
+## The difference image
+A quality check is to inspect the difference image. A well tuned ISS filter should only show noise and artifact in the difference image between the original and filtered. If you see any structures you know that the filter is modifying the structures in the image. This is an indication that you should try to tweak the parameters a bit more.<br/>
+[[figures/kiptool/iss-difference.png]]<br/>
+Figure: An image before and after ISS filtering and their difference.<br/>
+
+## A typical tuning sequence
+For tuning, we recommend using a small ROI eg. 100x100x20. The chosen region should not contain too great contrast variations. In our experience, it is best to try using the default parameters as a starting point for filter tuning and observe the error curve. A great <img src="http://latex.codecogs.com/svg.latex?T" border="0"/> for the solution time could be set to identify the <img src="http://latex.codecogs.com/svg.latex?\epsilon_{max}" border="0"/> and with that find a good <img src="http://latex.codecogs.com/svg.latex?T" border="0"/> for your filtering task. Next step is to refine the values of <img src="http://latex.codecogs.com/svg.latex?\alpha" border="0"/> and <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>. This is done iteratively using a sequence like 
+
+| Iteration     | <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>           | <img src="http://latex.codecogs.com/svg.latex?\alpha" border="0"/>  |
+| ------------- |:-------------:| -----:|
+| 0             | 1.0 | 0.25 |
+| 1      | 1.0      |   0.1 |
+| 2 | 0.5      |    0.1 |
+| 3 | 0.5      |    0.05 |
+| 4 | 0.25      |    0.05 |
+
+For each iteration, you should check
+1. Image improvement
+2. Difference between original and filtered. Can you see image structures in the difference image? If structures are visible you should continue tune the filter.
+3. Changes in the histogram. Do you get a significant improvement in peak widths? This indicates a successful improvement in SNR.
+
+At some point, you will lose relevant image features. So you'll have to pay attention to this.
+ 
 [Go back up](#advancedfiltermodules)
 
 # DiffusionFilter
