@@ -9,7 +9,7 @@ The BaseModules implements basic image operation on a the pixel intensities. Fro
 Implements dose correction by normalizing images by the mean value of a user selected open beam region of interest (ROI) of the image itself.
 Inputs are:
 * selected ROI of an open beam region
-* Slope and Intercecpt for linear scaling of pixel intensity
+* Slope and Intercept for linear scaling of pixel intensity
 
 [[figures/kiptoolScreenShots/DoseCorrectionDlg.png]]
 
