@@ -46,4 +46,4 @@ Locate the deployment scripts for each application in the applications folder. T
 * KipTool `imagingsuite/deploy/`
     * Windows - /win/deploykiptool_win.bat
     * MacOS - /mac/deploy_kiptool_mac.sh
-    * Linux - /linux/deploykiptool_ubuntu_withQT.sg
+    * Linux - /linux/deploykiptool_ubuntu_withQT.sh
