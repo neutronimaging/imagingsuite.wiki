@@ -39,7 +39,11 @@ The build scripts in the folder imagingsuite/builds are set up to build all proj
 # Deployment 
 Locate the deployment scripts for each application in the applications folder. The script will bundle prepare the binaries for distribution. 
 ## Locations of the deployment scripts
-* Muhrec `imaging suite/applications/muhrec3/`
-    * Windows - copy_dlls.bat
-    * MacOS - deploymuhrec3_mac_debug.sh
-    * Linux - deploymuhrec3_ubuntu_withQT.sh
+* Muhrec `imagingsuite/deploy/`
+    * Windows - /win/deploymuhrec_win.bat
+    * MacOS - /mac/deploy_muhrec_mac_debug.sh
+    * Linux - /linux/deploymuhrec_ubuntu_withQT.sh
+* KipTool `imagingsuite/deploy/`
+    * Windows - /win/deploykiptool_win.bat
+    * MacOS - /mac/deploy_kiptool_mac.sh
+    * Linux - /linux/deploykiptool_ubuntu_withQT.sg
