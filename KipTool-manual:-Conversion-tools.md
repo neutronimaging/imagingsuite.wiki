@@ -6,8 +6,16 @@ Different image conversion tools are implemented, they can be accessed from the 
 
 # Reslice Images
 
+[[figures/kiptoolScreenShots/ReslicerDialog.png]]
+
 # Merge Volumes
 
+[[figures/kiptoolScreenShots/MergeVolumes.png]]
+
 # File Conversion
+
+[[figures/kiptoolScreenShots/FileConversion.png]]
+[[figures/kiptoolScreenShots/CombineScans.png]]
+[[figures/kiptoolScreenShots/CombineRepeatedProjections.png]]
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
