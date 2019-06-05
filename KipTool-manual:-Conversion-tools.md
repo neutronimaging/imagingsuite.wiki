@@ -6,6 +6,7 @@ Several tools for image manipulation are implemented, they can be accessed from 
 
 # Reslice Images
 
+With this dialog it is possible to reslice a 3D dataset along the other two orthogonal directions. Data are directly streamed to disk to the given destination path.
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
 
 # Merge Volumes
