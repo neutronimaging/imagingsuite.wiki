@@ -23,7 +23,11 @@ Steps:
 
 ## Merge Volumes
 
-This modules implement the stitching of registered dataset. This module requires that the two volumes have a common overlapping region that will be averaged and a new merged volume will be created and saved.
+This module implements the stitching of registered datasets. The module requires that the two volumes have a common overlapping region that will be averaged. After that, a new merged volume will be created and saved.
+
+Steps:
+1. In the _Input data_ area, browse to the input data paths.
+
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
 ## File Conversion
