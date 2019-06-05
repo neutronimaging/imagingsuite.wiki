@@ -3,9 +3,9 @@ Several tools for image manipulation are implemented, they can be accessed from 
 [[figures/kiptoolScreenShots/FileProcessingMenu.png]]
 
 The following tools are available:
-* [Reslice Images](##Reslice Images)
-* [Merge Volumes](##Merge Volumes)
-* [File Conversion](##File Conversion)
+* [Reslice Images](#Reslice Images)
+* [Merge Volumes](#Merge Volumes)
+* [File Conversion](#File Conversion)
 
 ## Reslice Images
 
