@@ -4,19 +4,22 @@ Several tools for image manipulation are implemented, they can be accessed from 
 * [Merge Volumes](#mergevolumes)
 * [File Conversion](#fileconversion)
 
-# Reslice Images
+## Reslice Images
 
 With this dialog it is possible to reslice a 3D dataset along the other two orthogonal directions. Data are directly streamed to disk to the given destination path.
+
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
 
-# Merge Volumes
+## Merge Volumes
 
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
-# File Conversion
+## File Conversion
 
 [[figures/kiptoolScreenShots/FileConversion.png]]
+
 [[figures/kiptoolScreenShots/CombineScans.png]]
+
 [[figures/kiptoolScreenShots/CombineRepeatedProjections.png]]
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
