@@ -4,10 +4,10 @@ Different image conversion tools are implemented, they can be accessed from the 
 * [Merge Volumes](#mergevolumes)
 * [File Conversion](#fileconversion)
 
-#Reslice Images
+# Reslice Images
 
-#Merge Volumes
+# Merge Volumes
 
-#File Conversion
+# File Conversion
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
