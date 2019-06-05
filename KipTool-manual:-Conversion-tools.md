@@ -10,6 +10,13 @@ The following tools are available:
 ## Reslice Images
 
 With this dialog it is possible to reslice a 3D dataset along the other two orthogonal directions. Data are directly streamed to disk to the given destination path.
+Steps:
+1. browse to the input files
+2. adjust if needed the first and last image indexes
+3. click Preview to visualize a middle slice of the input dataset
+4. select the desired orthogonal plane: XZ, YZ, or both
+5. select the destination path
+6. Click on start reslicing to run the module
 
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
 
