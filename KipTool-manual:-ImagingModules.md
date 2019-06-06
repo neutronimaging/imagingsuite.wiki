@@ -8,7 +8,7 @@ The ImagingModules library implements the most used image denoising algorithms. 
 # BBLogNorm 
 Implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers, as described in [Boillat et al.](https://doi.org/10.1364/OE.26.015769) and [Carminati et al.](https://doi.org/10.1371/journal.pone.0210300)
 
-[figures/kiptoolScreeenShots/BBModule_TAB1.png]
+[[figures/kiptoolScreeenShots/BBModule_TAB1.png]]
 
 
 [Go back up](#imagingmodules)
