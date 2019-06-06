@@ -36,6 +36,12 @@ Steps:
 
 ## File Conversion
 
+The _File Conversion_ tool implements several type of image manipulation. The basic operation is the file format conversion.
+
+Steps:
+1. Select the source files to be converted, use the + button to select a series of files to be converted
+2. In the output area select the destination path and the desired file mask. The extension of the file mask automatically defines the output image format. In the shown example, we convert a set of images from fits to tif.
+
 [[figures/kiptoolScreenShots/FileConversion.png]]
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
