@@ -70,4 +70,5 @@ From the skip list, one can choose files in the loaded dataset to be excluded fr
 By checking _ROI_, images can be cropped through a user-given region of interest. Click on the Get button to open a dialog that interactively allows to choose the region to be used for image cropping.
 
 [Go back up]()
+
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
