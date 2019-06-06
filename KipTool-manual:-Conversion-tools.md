@@ -7,7 +7,7 @@ The following tools are available:
 * [Merge Volumes](#mergevolumes)
 * [File Conversion](#fileconversion)
 
-# Reslice Images
+# ResliceImages
 
 With this dialog it is possible to reslice a 3D dataset along the other two orthogonal directions. Data are directly streamed to disk to the given destination path.
 
