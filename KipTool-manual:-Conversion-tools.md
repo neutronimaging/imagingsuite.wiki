@@ -3,11 +3,11 @@ Several tools for image manipulation are implemented, they can be accessed from 
 [[figures/kiptoolScreenShots/FileProcessingMenu.png]]
 
 The following tools are available:
-* [Reslice Images](#resliceimages)
-* [Merge Volumes](#mergevolumes)
-* [File Conversion](#fileconversion)
+* [Reslice Images](#reslice-images)
+* [Merge Volumes](#merge-volumes)
+* [File Conversion](#file-conversion)
 
-## ResliceImages 
+## Reslice Images 
 
 With this dialog it is possible to reslice a 3D dataset along the other two orthogonal directions. Data are directly streamed to disk to the given destination path.
 
@@ -23,7 +23,7 @@ Steps:
 
 [Go back up]()
 
-## MergeVolumes
+## Merge Volumes
 
 This module implements the stitching of registered datasets. The module requires that the two volumes have a common overlapping region that will be averaged. After that, a new merged volume will be created and saved.
 
@@ -39,7 +39,7 @@ Steps:
 [Go back up]()
 
 
-## FileConversion
+## File Conversion
 
 The _File Conversion_ tool implements several type of image manipulation. The basic operation is the **file format conversion**.
 
