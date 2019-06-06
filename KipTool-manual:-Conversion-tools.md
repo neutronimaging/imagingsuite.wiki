@@ -41,8 +41,15 @@ The _File Conversion_ tool implements several type of image manipulation. The ba
 Steps:
 1. Select the source files to be converted, use the + button to select a series of files to be converted
 2. In the output area select the destination path and the desired file mask. The extension of the file mask automatically defines the output image format. In the shown example, we convert a set of images from fits to tif.
+3. Click the _Start conversion_ button to start the processing.
 
 [[figures/kiptoolScreenShots/FileConversion.png]]
+
+Combination of different scans is also possible. This could be useful when for example a scan was interrupted resulting in two datasets with different names.
+Steps:
+1. Select the scans to be combined with the + button, in the example we select two scans.
+2. Choose the destination path and eventually change the file mask extension to the desired format.
+3. Click the _Start conversion_ button to start the processing.
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
 
