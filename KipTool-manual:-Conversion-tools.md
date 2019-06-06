@@ -1,3 +1,5 @@
+# Conversion Tools
+
 Several tools for image manipulation are implemented, they can be accessed from the menu in the main window by clicking on _File processing_. These tools are independent from eventually loaded data and processing chain in the main window.
 
 [[figures/kiptoolScreenShots/FileProcessingMenu.png]]
@@ -21,7 +23,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
 
-[Go back up]()
+[Go back up](#conversion-tools)
 
 ## Merge Volumes
 
@@ -36,7 +38,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
-[Go back up]()
+[Go back up](#conversion-tools)
 
 
 ## File Conversion
@@ -50,7 +52,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/FileConversion.png]]
 
-[Go back up]()
+[Go back up](#conversion-tools)
 
 **Combination of different scans** is also possible. This could be useful when for example a scan was interrupted resulting in two datasets with different names.
 Steps:
@@ -60,7 +62,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
 
-[Go back up]()
+[Go back up](#conversion-tools)
 
 **Combine repeated projections**. Often the same projection is taken repeated times during a neutron imaging experiment to increase the image quality. The Conversion tool implements several averaging algorithms for combining repeated projections.
 Steps:
@@ -78,6 +80,6 @@ From the skip list, one can choose files in the loaded dataset to be excluded fr
 
 By checking _ROI_, images can be cropped through a user-given region of interest. Click on the Get button to open a dialog that interactively allows to choose the region to be used for image cropping.
 
-[Go back up]()
+[Go back up](#conversion-tools)
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
