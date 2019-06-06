@@ -29,6 +29,8 @@ Steps:
 1. In the _Input data_ area, browse to the input data paths.
 2. Click on the _Load data_ buttons, a transversal slice of the loaded datasets will appear in the bottom panels
 3. In the _Mix geometry_ area select the order of the mixing, where mix A-B means that the last part of the first dataset (Data A) will be mixed with the first part of the second dataset (Data B), and viceversa. Select _Mix start_ as the slice position of the first data set where to begin the stitching. Select _Mix length_, as the number of slices to be used as overlapping region. _Mix start_ + _Mix length_ intuitively can not be bigger then the image size of the first dataset, and the second dataset must have a number of slices obviously at least equal to the Mix length.
+4. Click on _Test mix_ to see the effect of the stitching on the test transversal plane (bottom right image)
+5. Click on Start to start the stitching for the entire dataset. A new single multi-frame will be created according to the given destination path and file mask.
 
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
