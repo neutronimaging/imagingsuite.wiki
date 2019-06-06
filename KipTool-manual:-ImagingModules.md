@@ -8,6 +8,19 @@ The ImagingModules library implements the most used image denoising algorithms. 
 # BBLogNorm 
 Implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers, as described in [Boillat et al.](https://doi.org/10.1364/OE.26.015769) and [Carminati et al.](https://doi.org/10.1371/journal.pone.0210300)
 
+The module dialog guides the user in the tuning of the parameters.
+In the first tab of the module dialog **Module Settings** do the following:
+1. Choose the Averaging method from the pull-down menu. This will be applied every time an averaging operation has to be applied to a stack of images (e.g. to the stack of open beam and dark current images). Options: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum. Default: ImageWeightedAverage.
+2. Choose the Referencing method from the pull-down menu. This allows to choose between the options Norm and LogNorm. The difference between the two options is the computation of the -log to the referenced images, this happens only in the LogNorm option. Default: LogNorm.
+3. Select the BB options from the pull-down menu. Options:
+   * noBB
+   * Interpolate
+   * Average
+   * OneToOne
+   * ExternalBB
+
+4. In case your raw data are tomographic projections, select the first and last angle of the tomographic position.
+
 [[figures/kiptoolScreenShots/BBModule_TAB1.png]]
 
 [[figures/kiptoolScreenShots/BBModule_TAB2.png]]
