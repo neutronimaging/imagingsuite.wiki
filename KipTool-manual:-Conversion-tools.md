@@ -21,6 +21,8 @@ Steps:
 
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
 
+[Go back up]()
+
 ## MergeVolumes
 
 This module implements the stitching of registered datasets. The module requires that the two volumes have a common overlapping region that will be averaged. After that, a new merged volume will be created and saved.
@@ -34,6 +36,9 @@ Steps:
 
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
+[Go back up]()
+
+
 ## FileConversion
 
 The _File Conversion_ tool implements several type of image manipulation. The basic operation is the **file format conversion**.
@@ -45,6 +50,8 @@ Steps:
 
 [[figures/kiptoolScreenShots/FileConversion.png]]
 
+[Go back up]()
+
 **Combination of different scans** is also possible. This could be useful when for example a scan was interrupted resulting in two datasets with different names.
 Steps:
 1. Select the scans to be combined with the + button, in the example we select two scans.
@@ -52,6 +59,8 @@ Steps:
 3. Click the _Start conversion_ button to start the processing. A new single dataset with consistent name indexes will be saved to the disk.
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
+
+[Go back up]()
 
 **Combine repeated projections**. Often the same projection is taken repeated times during a neutron imaging experiment to increase the image quality. The Conversion tool implements several averaging algorithms for combining repeated projections.
 Steps:
