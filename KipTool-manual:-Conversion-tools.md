@@ -21,7 +21,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
 
-## Merge Volumes
+## MergeVolumes
 
 This module implements the stitching of registered datasets. The module requires that the two volumes have a common overlapping region that will be averaged. After that, a new merged volume will be created and saved.
 
@@ -34,7 +34,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
-## File Conversion
+## FileConversion
 
 The _File Conversion_ tool implements several type of image manipulation. The basic operation is the **file format conversion**.
 
@@ -69,5 +69,5 @@ From the skip list, one can choose files in the loaded dataset to be excluded fr
 
 By checking _ROI_, images can be cropped through a user-given region of interest. Click on the Get button to open a dialog that interactively allows to choose the region to be used for image cropping.
 
-
+[Go back up]()
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
