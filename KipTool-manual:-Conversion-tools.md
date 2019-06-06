@@ -36,7 +36,7 @@ Steps:
 
 ## File Conversion
 
-The _File Conversion_ tool implements several type of image manipulation. The basic operation is the file format conversion.
+The _File Conversion_ tool implements several type of image manipulation. The basic operation is the **file format conversion**.
 
 Steps:
 1. Select the source files to be converted, use the + button to select a series of files to be converted
@@ -45,7 +45,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/FileConversion.png]]
 
-Combination of different scans is also possible. This could be useful when for example a scan was interrupted resulting in two datasets with different names.
+**Combination of different scans** is also possible. This could be useful when for example a scan was interrupted resulting in two datasets with different names.
 Steps:
 1. Select the scans to be combined with the + button, in the example we select two scans.
 2. Choose the destination path and eventually change the file mask extension to the desired format.
@@ -53,7 +53,7 @@ Steps:
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
 
-Combine repeated projections. Often the same projection is taken repeated times during a neutron imaging experiment to increase the image quality. The Conversion tool implements several averaging algorithms for combining repeated projections.
+**Combine repeated projections**. Often the same projection is taken repeated times during a neutron imaging experiment to increase the image quality. The Conversion tool implements several averaging algorithms for combining repeated projections.
 Steps:
 1. Load the input datasets with the + button.
 2. Check _Combine images_ on the right side of the windows.
@@ -62,5 +62,8 @@ Steps:
 5. Click on Start conversion to start the processing and save the results in the given destination path with the chosen file name and extension.
 
 [[figures/kiptoolScreenShots/CombineRepeatedProjections.png]]
+
+Other options are the **Skip list** and the **cropping**.
+
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
