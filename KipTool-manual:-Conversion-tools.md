@@ -49,9 +49,17 @@ Combination of different scans is also possible. This could be useful when for e
 Steps:
 1. Select the scans to be combined with the + button, in the example we select two scans.
 2. Choose the destination path and eventually change the file mask extension to the desired format.
-3. Click the _Start conversion_ button to start the processing.
+3. Click the _Start conversion_ button to start the processing. A new single dataset with consistent name indexes will be saved to the disk.
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
+
+Combine repeated projections. Often the same projection is taken repeated times during a neutron imaging experiment to increase the image quality. The Conversion tool implements several averaging algorithms for combining repeated projections.
+Steps:
+1. Load the input datasets with the + button.
+2. Check _Combine images_ on the right side of the windows.
+3. Select how many images you want to combine. In the example, the input dataset is made of 2400 images, the projections were repeatedly acquired 3 times, so that the output will be made of 800 files. Check your math: the remainder should be zero.
+4. Select your preferred method in the pull-down method: Sum, Average, Median, Weighted Average, Min and Max. Default is Weighted Average.
+5. Click on Start conversion to start the processing and save the results in the given destination path with the chosen file name and extension.
 
 [[figures/kiptoolScreenShots/CombineRepeatedProjections.png]]
 
