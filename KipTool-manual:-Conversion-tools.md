@@ -1,13 +1,15 @@
+# Conversion Tools
+
 Several tools for image manipulation are implemented, they can be accessed from the menu in the main window by clicking on _File processing_. These tools are independent from eventually loaded data and processing chain in the main window.
 
 [[figures/kiptoolScreenShots/FileProcessingMenu.png]]
 
 The following tools are available:
-* [Reslice Images](#resliceimages)
-* [Merge Volumes](#mergevolumes)
-* [File Conversion](#fileconversion)
+* [Reslice Images](#reslice-images)
+* [Merge Volumes](#merge-volumes)
+* [File Conversion](#file-conversion)
 
-## Reslice Images
+## Reslice Images 
 
 With this dialog it is possible to reslice a 3D dataset along the other two orthogonal directions. Data are directly streamed to disk to the given destination path.
 
@@ -20,6 +22,8 @@ Steps:
 6. Click on _Start reslicing_ to run the module.
 
 [[figures/kiptoolScreenShots/ReslicerDialog.png]]
+
+[Go back up](#conversion-tools)
 
 ## Merge Volumes
 
@@ -34,6 +38,9 @@ Steps:
 
 [[figures/kiptoolScreenShots/MergeVolumes.png]]
 
+[Go back up](#conversion-tools)
+
+
 ## File Conversion
 
 The _File Conversion_ tool implements several type of image manipulation. The basic operation is the **file format conversion**.
@@ -45,6 +52,8 @@ Steps:
 
 [[figures/kiptoolScreenShots/FileConversion.png]]
 
+[Go back up](#conversion-tools)
+
 **Combination of different scans** is also possible. This could be useful when for example a scan was interrupted resulting in two datasets with different names.
 Steps:
 1. Select the scans to be combined with the + button, in the example we select two scans.
@@ -52,6 +61,8 @@ Steps:
 3. Click the _Start conversion_ button to start the processing. A new single dataset with consistent name indexes will be saved to the disk.
 
 [[figures/kiptoolScreenShots/CombineScans.png]]
+
+[Go back up](#conversion-tools)
 
 **Combine repeated projections**. Often the same projection is taken repeated times during a neutron imaging experiment to increase the image quality. The Conversion tool implements several averaging algorithms for combining repeated projections.
 Steps:
@@ -69,5 +80,6 @@ From the skip list, one can choose files in the loaded dataset to be excluded fr
 
 By checking _ROI_, images can be cropped through a user-given region of interest. Click on the Get button to open a dialog that interactively allows to choose the region to be used for image cropping.
 
+[Go back up](#conversion-tools)
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
