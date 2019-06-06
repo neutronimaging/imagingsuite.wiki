@@ -10,6 +10,9 @@ Implements the image referencing with the black body approach: reference normali
 
 [[figures/kiptoolScreenShots/BBModule_TAB1.png]]
 
+[[figures/kiptoolScreenShots/BBModule_TAB2.png]]
+
+[[figures/kiptoolScreenShots/BBModule_TAB3.png]]
 
 [Go back up](#imagingmodules)
 
