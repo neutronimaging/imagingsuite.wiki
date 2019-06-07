@@ -48,6 +48,8 @@ In the **Output** tab, there is the option to save the computed backgrounds to a
 
 [[figures/kiptoolScreenShots/BBModule_TAB3.png]]
 
+The effect of the BB correction is a higher density in corrected projections, compared to the non-corrected ones, as a results of the compensation of the erroneous increase of transmission due to neutron scattering. Picture is reproduced from [Carminati et al.](https://doi.org/10.1371/journal.pone.0210300)
+
 [Go back up](#imagingmodules)
 
 # MorphSpotCleaning
