@@ -31,7 +31,7 @@ In the second tab **BB images**:
 2. Load the sample images with BB. Here select an open beam region (red roi). Be sure to avoid the BB grid.
 3. Click on the _Compute error_ button to compute the BB mask and the interpolation error that is obtained by using the Interpolation method under the points defined by the BB mask. 
 
-**Other hints**: in most cases the default parameters for the BB mask segmentation and interpolation scheme are valid. However, should the BB mask segmentation fails, try to change the segmentation method to _Manual threshold_. There the input is a normalized threshold value, between 0 and 1, below which the points the BB open beam images are considered BBs. Try different threshold until a correct BB mask appears in the right bottom image panel. In case the Error appears somewhat "big" (tentatively above 0.3), then try to change the radius size, which defines the area within each BB to be used for computation, and or the interpolation method and order. 
+**Other hints**: in most cases the default parameters for the BB mask segmentation and interpolation scheme are valid. However, should the BB mask segmentation fails, try to change the segmentation method to _Manual threshold_. There the input is a normalized threshold value, between 0 and 1, below which the points the BB open beam images are considered BBs. Try different threshold until a correct BB mask appears in the right bottom image panel. Should the _Error_ appear somewhat "big" (tentatively above 0.3), then try to change the radius size, which defines the area within each BB to be used for computation, and or the interpolation method and order. 
 
 [[figures/kiptoolScreenShots/BBModule_TAB2.png]]
 
