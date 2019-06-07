@@ -19,6 +19,8 @@ In the first tab of the module dialog **Module Settings** do the following:
    * _OneToOne_: in this case each projection input data has an individual BB measure, with one to one correspondence
    * _ExternalBB_: backgrounds are computed in this case elsewhere and can be loaded as _Pre-processed BB images_ in the bottom part of this dialog. This option might be useful when the same BB measurements are used for several datasets, so that the backgrounds are computed once and then re-used for other datasets
 
+Default: _Interpolate_.
+
 4. In case your raw data are tomographic projections, select the first and last angle of the tomographic position.
 
 [[figures/kiptoolScreenShots/BBModule_TAB1.png]]
