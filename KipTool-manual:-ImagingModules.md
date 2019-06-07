@@ -16,8 +16,8 @@ In the first tab of the module dialog **Module Settings** do the following:
    * _noBB_: in absence of BB image to be processed. In this case, the usual flat field correction with dose  normalization is applied.
    * _Interpolate_: in case a sparse set of BB images is acquired and the background for missing measurements is computed by linear interpolation. This is common for tomography, where a sparse tomography with BB is acquired and possibly time series, if BB images are acquired at different time step of the process.
    * _Average_: a stack of BB images is acquired. In this case the stack is averaged according to the Average method, and the same background is corrected for each input.
-   * _OneToOne_: 
-   * _ExternalBB_:
+   * _OneToOne_: in this case each projection input data has an individual BB measure, with one to one correspondence
+   * _ExternalBB_: backgrounds are computed in this case elsewhere and can be loaded as _Pre-processed BB images_ in the bottom part of this dialog. This option might be useful when the same BB measurements are used for several datasets, so that the backgrounds are computed once and then re-used for other datasets
 
 4. In case your raw data are tomographic projections, select the first and last angle of the tomographic position.
 
