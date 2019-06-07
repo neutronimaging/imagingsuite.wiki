@@ -14,7 +14,10 @@ From the module dialog, the choice of the manual threshold is guided by displayi
 
 # DoubleThreshold
 
-applies the region growing algorithm, starting from a small presegmented region (defined where image . higher threshold) bounded by a larger region (where image < lower threshold).
+applies the double threshold algorithm, also called hysteresis threshold. The image is thresholded twice with a narrower and a larger threshold. The image obtained with the narrower threshold is used as the seed for a region growing, which is stopped when reaching the image obtained with the larger threshold.
+With the dialog, once can choose the compare function:
+- when _greater_: img_th1 = (img > higher thresh), img_th2 = (img > lower thresh)
+- when _less_: img_th1 = (img < lower thres), img_th2 = (img < higher thresh)
 
 [[figures/kiptoolScreenShots/DoubleThreshold.png]]
 
