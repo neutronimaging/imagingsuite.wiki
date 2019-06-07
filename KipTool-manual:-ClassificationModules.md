@@ -15,9 +15,11 @@ From the module dialog, the choice of the manual threshold is guided by displayi
 # DoubleThreshold
 
 applies the double threshold algorithm, also called hysteresis threshold. The image is thresholded twice with a narrower and a larger threshold. The image obtained with the narrower threshold is used as the seed for a region growing, which is stopped when reaching the image obtained with the larger threshold.
-With the dialog, once can choose the compare function:
+With the dialog, it is possible to choose the compare function:
 - when _greater_: img_th1 = (img > higher thresh), img_th2 = (img > lower thresh)
 - when _less_: img_th1 = (img < lower thres), img_th2 = (img < higher thresh)
+
+The image histogram with displayed threshold helps the user to tune the segmentation parameters.
 
 [[figures/kiptoolScreenShots/DoubleThreshold.png]]
 
