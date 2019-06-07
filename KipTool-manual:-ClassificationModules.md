@@ -1,6 +1,6 @@
 # ClassificationModules
 
-The ClassificationModules implement basic operation for image segmentation. From the Image processing tab click the Add button and select the ClassificationModules libraries, the following modules are available:
+The _ClassificationModules_ implement basic operation for image segmentation. From the Image processing tab click the _Add_ button and select the _ClassificationModules_ libraries, the following modules are available:
 * [BasicThreshold](#basicthreshold)
 * [DoubleThreshold](#doublethreshold)
 
