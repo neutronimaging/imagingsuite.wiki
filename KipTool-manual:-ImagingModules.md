@@ -6,7 +6,16 @@ The ImagingModules library implements the most used image denoising algorithms. 
 * [StripeFilter](#stripefilter)
 
 # BBLogNorm 
-Implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers, as described in [Boillat et al.](https://doi.org/10.1364/OE.26.015769) and [Carminati et al.](https://doi.org/10.1371/journal.pone.0210300)
+Implements the image referencing with the black body approach: reference normalization with scattering and systematic bias correction by processing dedicated images obtained with interposed grid of "blak bodies", i.e. neutron absorbers. Please refer to  [Boillat et al.](https://doi.org/10.1364/OE.26.015769) and [Carminati et al.](https://doi.org/10.1371/journal.pone.0210300) for a full detailed description of the algorithm.
+
+Briefly, the full normalization operation is computed using:
+
+<img src="http://latex.codecogs.com/svg.latex?p=-\log\left(\frac{D_0}{D}\cdot\frac{I-I_{DC}-I_{BG}^{sample}}{I_{OB}-I_{DC}-I_{BG}^{OB}}\right)" border="0"/>
+
+
+where background images (BG) are computed from BB images (background image computed from open beam images with BBs: <img src="http://latex.codecogs.com/svg.latex?{I_{BG}^{OB}}" border="0"/>, background image computed from sample image with BBs: <img src="http://latex.codecogs.com/svg.latex?I_{BG}^{sample}" border="0"/>) and compensate for scattered neutrons from the sample and the experimental setup.
+BB images are expected to be acquired without the sample (open beam images with BB) and with the sample (sample images with BB). 
+Several options for this module are available and can be configured through the module dialog.
 
 The module dialog guides the user in the tuning of the parameters.
 In the first tab of the module dialog **Module Settings** do the following:
