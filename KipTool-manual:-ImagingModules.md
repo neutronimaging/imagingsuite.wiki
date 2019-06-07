@@ -13,11 +13,11 @@ In the first tab of the module dialog **Module Settings** do the following:
 1. Choose the Averaging method from the pull-down menu. This will be applied every time an averaging operation has to be applied to a stack of images (e.g. to the stack of open beam and dark current images). Options: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum. Default: ImageWeightedAverage.
 2. Choose the Referencing method from the pull-down menu. This allows to choose between the options Norm and LogNorm. The difference between the two options is the computation of the -log to the referenced images, this happens only in the LogNorm option. Default: LogNorm.
 3. Select the BB options from the pull-down menu. Options:
-   * noBB: in absence of BB image to be processed. In this case, the usual flat field correction with dose  normalization is applied.
-   * Interpolate: in case a sparse set of BB images is acquired and the background for missing measures is computed by linear interpolation. This is common for tomography, where a sparse tomography with BB is acquired and possibly time series, if BB images are acquired at different time step of the process.
-   * Average: a stack of BB images is acquired. In this case the stack is averaged according to the Average method, and the same background is corrected for each input.
-   * OneToOne: 
-   * ExternalBB
+   * _noBB_: in absence of BB image to be processed. In this case, the usual flat field correction with dose  normalization is applied.
+   * _Interpolate_: in case a sparse set of BB images is acquired and the background for missing measurements is computed by linear interpolation. This is common for tomography, where a sparse tomography with BB is acquired and possibly time series, if BB images are acquired at different time step of the process.
+   * _Average_: a stack of BB images is acquired. In this case the stack is averaged according to the Average method, and the same background is corrected for each input.
+   * _OneToOne_: 
+   * _ExternalBB_:
 
 4. In case your raw data are tomographic projections, select the first and last angle of the tomographic position.
 
