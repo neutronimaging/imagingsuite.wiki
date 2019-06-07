@@ -10,8 +10,8 @@ Implements the image referencing with the black body approach: reference normali
 
 The module dialog guides the user in the tuning of the parameters.
 In the first tab of the module dialog **Module Settings** do the following:
-1. Choose the Averaging method from the pull-down menu. This will be applied every time an averaging operation has to be applied to a stack of images (e.g. to the stack of open beam and dark current images). Options: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum. Default: ImageWeightedAverage.
-2. Choose the Referencing method from the pull-down menu. This allows to choose between the options Norm and LogNorm. The difference between the two options is the computation of the -log to the referenced images, this happens only in the LogNorm option. Default: LogNorm.
+1. Choose the Averaging method from the pull-down menu. This will be applied every time an averaging operation has to be applied to a stack of images (e.g. to the stack of open beam and dark current images). Options: _ImageWeightedAverage_, _ImageAverage_, _ImageMedian_, _ImageMax_, _ImageMin_, _ImageSum_. Default: _ImageWeightedAverage_.
+2. Choose the Referencing method from the pull-down menu. This allows to choose between the options _Norm_ and _LogNorm_. The difference between the two options is the computation of the -log to the referenced images, this happens only in the _LogNorm_ option. Default: _LogNorm_.
 3. Select the BB options from the pull-down menu. Options:
    * _noBB_: in absence of BB image to be processed. In this case, the usual flat field correction with dose  normalization is applied.
    * _Interpolate_: in case a sparse set of BB images is acquired and the background for missing measurements is computed by linear interpolation. This is common for tomography, where a sparse tomography with BB is acquired and possibly time series, if BB images are acquired at different time step of the process.
@@ -28,12 +28,14 @@ Default: _Interpolate_.
 
 In the second tab **BB images**:
 1. Load the open beam with BB image. Check the displayed image in the bottom left panel. On this image select a region including all BBs to be used for background interpolation. To do so, click on the the green _Get_ roi button before selecting the region. The green ROI will appear on the panel. Here avoid BBs which are only partially in the FOV and eventually the beam limiter.
-2. Load the sample images with BB. Here select an open beam region (red roi). Be sure to avoid the BB grid.
+2. Load the sample images with BB. Here select an open beam region (red roi). Be sure to avoid the BB grid. In case the BB sample images are taken with a sparse tomography, type the first Scan angle and last scan Angle corresponding 
 3. Click on the _Compute error_ button to compute the BB mask and the interpolation error that is obtained by using the Interpolation method under the points defined by the BB mask. 
 
-**Other hints**: in most cases the default parameters for the BB mask segmentation and interpolation scheme are valid. However, should the BB mask segmentation fails, try to change the segmentation method to _Manual threshold_. There the input is a normalized threshold value, between 0 and 1, below which the points the BB open beam images are considered BBs. Try different threshold until a correct BB mask appears in the right bottom image panel. Should the _Error_ appear somewhat "big" (tentatively above 0.3), then try to change the radius size, which defines the area within each BB to be used for computation, and or the interpolation method and order. 
+**Other hints**: in most cases the default parameters for the BB mask segmentation and interpolation scheme are valid. However, should the BB mask segmentation fails, try to change the segmentation method to _Manual threshold_. There the input is a normalized threshold value, between 0 and 1, below which the points the BB open beam images are considered BBs. Try different threshold until a correct BB mask appears in the right bottom image panel. Should the _Error_ appear somewhat "big" (tentatively above 0.3), then try to change the radius size, which defines the area within each BB to be used for computation and/or the interpolation method and order. 
 
 [[figures/kiptoolScreenShots/BBModule_TAB2.png]]
+
+In the **Output** tab, there is the option to save the computed backgrounds to a user defined destination. One image will be saved for the instrumental background (computed from the the OB image with BB) and a stack of images for the sample scattering, with a number of images equal to number of input projection images. These type of images could then possibly used as _ExternalBB_ (see the first tab description) to process other datasets with similar experimental setup. 
 
 [[figures/kiptoolScreenShots/BBModule_TAB3.png]]
 
