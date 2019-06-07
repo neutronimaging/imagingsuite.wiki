@@ -7,7 +7,7 @@ The _ClassificationModules_ implement basic operation for image segmentation. Fr
 # BasicThreshold:
 
 creates a binary image with white value where pixels are above a user defined threshold value.
-
+[[figures/kiptoolScreenShots/BasicThreshold.png]]
 [Go back up](#classificationmodules)
 
 # DoubleThreshold
