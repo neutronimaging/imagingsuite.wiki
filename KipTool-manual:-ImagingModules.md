@@ -76,7 +76,7 @@ Click on the _Apply_ button to observe the effect of the stripe cleaning with th
  
 [[figures/kiptoolScreenShots/WaveletRingCleaning.png]]
 
-Hint: My experience is that shorter wavelets produce better results and mostly three or less levels. Typical effects of over filtering are wide ripples (rings). If you have very wide lines it can be beneficial to increase the number of levels.
+_Hints_: My experience is that shorter wavelets produce better results and mostly three or less levels. Typical effects of over filtering are wide ripples (rings). If you have very wide lines it can be beneficial to increase the number of levels.
 
 [Go back up](#imagingmodules)
 
