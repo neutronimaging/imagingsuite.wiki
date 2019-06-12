@@ -72,6 +72,8 @@ Filter parameters are:
 * _Filter cut-off_: Width of the Gaussian that forms the stop band. Default value 0.05
 * _Filter method_: . Default value: Vertical FFT
 
+[[figures/kiptoolScreenShots/WaveletRingCleaning.png]]
+
 Hint: My experience is that shorter wavelets produce better results and mostly three or less levels. Typical effects of over filtering are wide ripples (rings). If you have very wide rings it cn be beneficial to increase the number of levels.
 
 [Go back up](#imagingmodules)
