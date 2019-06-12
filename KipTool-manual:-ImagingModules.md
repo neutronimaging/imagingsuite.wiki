@@ -61,6 +61,20 @@ The effect of the BB correction is a higher density in corrected projections, co
 # MorphSpotCleaning
 implements a moorphological filter combined with a smooth threshold to remove outliers, which may appear both as bright or dark spots in the images
 
+Morph spot clean uses a gray scale morphological algorithm to find spots. It has the characteristic that also low intensity and wide spots can be corrected. I mostly run this module after normalization but it can also be used on the raw data.
+This is a snap shot of an algorithm under development that already performs well. It is rather slow, so it not recommended to use it during geometry tuning. 
+
+* cleanmethod - There are different ways to replace the outliers. The default morphcleanreplace replaces with the value from a smoothed projection. 
+* connectivity - The morphological processing operates on pixel neighborhoods. The default value is conn4.
+* threshold - The threshold is used to discriminate the outliers from real image data. In the dialog a cumulative histogram helps you to find a suitable threshold 0.006
+* detectionmethod - You can select to clean positive, negative, or both types of outliers. Negative (holes) are mostly caused by outliers in the projections while positive (peaks) origniate in the reference data.
+* edgesmooth - An initialization parameter for the edge processing. It can be left at the default value 5
+* maxarea - Regions with more pixels than this value will be rejected from the spot list. Default value 30.
+* maxlevel - Data clamping for gray levels greater than this value. Default value is 12
+* minlevel - -0.1
+* sigma - Width of the mixing function, the value is mostly about 10% of the threshold. Default 0.01
+* threading This is a experimental switch to activate multithreaded processing. Currently , this a slower processing than single threaded. Default value: false
+
 [Go back up](#imagingmodules)
 
 # StripeFilter
