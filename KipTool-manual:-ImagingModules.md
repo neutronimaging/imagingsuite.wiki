@@ -67,10 +67,10 @@ implements a moorphological filter combined with a smooth threshold to remove ou
 in this module vertical stripe mitigation is implemented with a combined wavelet and Fourier filtering as described in [Muench et al.](https://doi.org/10.1364/OE.17.008567). A typical use case is the application of such a filter to compensate for vertical lines in the sinogram domain, which in turn result in ring artifact in the reconstructed computed tomography. However, it can be used for mitigating vertical lines that can occur in general during image acquisition.
 
 Filter parameters are:
-* _Wavelet name_: The name of the wavelet base. \Default value: daub25 
-* _Decomposition level_: Number of decomposition levels. \Default value: 5
-* _Filter cut-off_: Width of the Gaussian that forms the stop band. \ Default value 0.1
-* _Filter method_: 
+* _Wavelet name_: The name of the wavelet base. Default value: daub15
+* _Decomposition level_: Number of decomposition levels. Default value: 3
+* _Filter cut-off_: Width of the Gaussian that forms the stop band. Default value 0.05
+* _Filter method_: . Default value: Vertical FFT
 
 Hint: My experience is that shorter wavelets produce better results and mostly three or less levels. Typical effects of over filtering are wide ripples (rings). If you have very wide rings it cn be beneficial to increase the number of levels.
 
