@@ -52,8 +52,15 @@ If you are interested in seeing the progress of the filter there is a switch to 
 
 [Go back up](#advancedfiltermodules)
 
-# DiffusionFilter
-The diffusion filter module implements a filter based on the [Perona and Malik 1990](https://doi.org/10.1109/34.56205) using regularization according to [Catte et al. 1992](https://www.jstor.org/stable/2158083) and the AOS scheme introduced by [Weickert et al. 1998](https://doi.org/10.1109/83.661190).
+# Diffusion filter
+The diffusion filter module implements a filter based on the [Perona and Malik 1990](https://doi.org/10.1109/34.56205) using regularization according to [Catte et al. 1992](https://www.jstor.org/stable/2158083) and the AOS scheme introduced by [Weickert et al. 1998](https://doi.org/10.1109/83.661190).<br />
+<img src="http://latex.codecogs.com/svg.latex?\frac{du}{dt}=G_{\sigma}(|\mathrm{div}\,\mathrm{grad}\, u|^2)\cdot \mathrm{grad}\,u" border="0"/><br/>
+Where the diffusivity function <br />
+<img src="http://latex.codecogs.com/svg.latex?G(s)=1-\exp\left(-\frac{3.315}{(s/\lambda)^8}\right)" border="0"><br /> 
+is a steep treshold function applied to the Laplacian of the image smoothed by a Gaussian filter with the width <img src="http://latex.codecogs.com/svg.latex?\sigma" border="0"/>. The threshold, <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>, controls the filter behaviour at edges in the image such that edges have low diffusion, i.e. blocking the filter operation, while flat regions have diffusion approaching one and thus experience the full diffusion effect. In all, this results in the edge preserving smoothing properties on the filter.
+
+
+
 [Go back up](#advancedfiltermodules)
 
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
