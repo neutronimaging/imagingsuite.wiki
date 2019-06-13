@@ -76,11 +76,13 @@ Steps:
 
 [[figures/kiptoolScreenShots/CombineRepeatedProjections.png]]
 
-Other options are the **Skip list** and the **cropping**.
+Other options are the **Skip list**, the **cropping**, and the **Scan order** conversion.
 
 From the skip list, one can choose files in the loaded dataset to be excluded from the processing. This option was implemented to exclude those neutron images that came with a lower dose. By clicking on the _Get skip list_ button, the program is able to predict which images need to be excluded, given the histogram counts, so that images with lower counts come from lower dose and are possibly 'bad'.
 
 By checking _ROI_, images can be cropped through a user-given region of interest. Click on the Get button to open a dialog that interactively allows to choose the region to be used for image cropping.
+
+By selecting in the _Scan order_ pull-down menu the Golden ratio option, the program will reorder the input dataset in ascending angle order.
 
 [Go back up](#conversion-tools)
 
