@@ -82,7 +82,7 @@ From the skip list, one can choose files in the loaded dataset to be excluded fr
 
 By checking _ROI_, images can be cropped through a user-given region of interest. Click on the Get button to open a dialog that interactively allows to choose the region to be used for image cropping.
 
-By selecting in the _Scan order_ pull-down menu the Golden ratio option, the program will reorder the input dataset in ascending angle order.
+By selecting in the _Scan order_ pull-down menu the _Golden ratio_ option, the program will reorder the input dataset in ascending angle order.
 
 [Go back up](#conversion-tools)
 
