@@ -4,6 +4,11 @@ The AdvancedFilterModules implement an advanced filter for edge-preserving smoot
 * [ISSFilter](#issfilter)
 * [DiffusionFilter](#diffusionfilter)
 
+
+[Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
+
+[Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
+
 # ISSFilter
 The Inverse Scale Space Filter is an edge-preserving de-noising filter based on the paper by [Burger et al. 2006]( http://dx.doi.org/10.4310/cms.2006.v4.n1.a7). The filter solves the differential equation:<br/>
 <img src="http://latex.codecogs.com/svg.latex?\frac{du}{dt}=\frac{\mathrm{div}\,\mathrm{grad}\, u}{|\mathrm{grad}\, u|} + \lambda\cdot\,(u-f-v)" border="0"/><br/>
