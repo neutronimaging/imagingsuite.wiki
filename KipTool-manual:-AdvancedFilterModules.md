@@ -86,7 +86,7 @@ The diffusion filter is an iterative filter that requires some iterations to ach
 
 ## The difference image from the diffusion filter
 A quality check is to inspect the difference image. A well-tuned diffusion filter should only show noise and artifact in the difference image between the original and filtered. If you see any structures you know that the filter is modifying the structures in the image. This is an indication that you should try to tweak the parameters a bit more.<br/>
-[[figures/kiptool/kiptool-nldiff.png]]<br/>
+[[figures/kiptool/kiptool_nldiff.png]]<br/>
 <i><b>Figure:</b> An image before and after ISS filtering and their difference.</i><br/>
 
 [Go back up](#advancedfiltermodules)
