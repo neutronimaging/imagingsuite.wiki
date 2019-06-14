@@ -78,6 +78,7 @@ The values in the diffusivity map are calculated using the diffusivity function 
 [[figures/kiptool/hist_thres.svg]]<br/>
 <i><b>Figure:</b> The threshold level (<img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>) is chosen with the help of the cumulative histogram of the smooth Laplacian.</i><br/>
 
+The next figure demonstrates how the Laplacian smoothing focusses the blocking regions to the real edges in the image and reduces the number of spurious edges. There is, however, a risk that the smoothing may cancel low contrast edges, which then are left unprotected from the diffusion process.
 [[figures/kiptool/diffusivityimg.svg]]<br/>
 <i><b>Figure:</b> Diffusivity maps for different smoothing strength applied to the Laplacian of u.</i><br/>
 
