@@ -59,8 +59,16 @@ Where the diffusivity function <br />
 <img src="http://latex.codecogs.com/svg.latex?G(s)=1-\exp\left(-\frac{3.315}{(s/\lambda)^8}\right)" border="0"><br /> 
 is a steep treshold function applied to the Laplacian of the image smoothed by a Gaussian filter with the width <img src="http://latex.codecogs.com/svg.latex?\sigma" border="0"/>. The threshold, <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>, controls the filter behaviour at edges in the image such that edges have low diffusion, i.e. blocking the filter operation, while flat regions have diffusion approaching one and thus experience the full diffusion effect. In all, this results in the edge preserving smoothing properties on the filter.
 
+<br/>
+[[figures/kiptool/diffusion_smooth.svg]]<br/>
+Figure: Using Gaussian smoothing of the Laplacian improves the diffusivity map.<br/>
 
+<br/>
+[[figures/kiptool/hist_thres.svg]]<br/>
+Figure: The threshold level (<img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>) is chosen with the help of the cumulative histogram of the smooth Laplacian.<br/>
 
+[[figures/kiptool/diffusivityimg.svg]]<br/>
+Figure: An error curve from the ISS iterations.<br/>
 [Go back up](#advancedfiltermodules)
 
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
