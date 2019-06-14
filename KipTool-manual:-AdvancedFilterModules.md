@@ -79,7 +79,7 @@ The smoothing reduces the impact of noise in the Laplacian as is shown in the fi
 
 [[figures/kiptool/diffusivityimg.svg]]<br/>
 <i><b>Figure:</b> Diffusivity maps for different smoothing strength applied to the Laplacian of u.</i><br/>
-[Go back up](#advancedfiltermodules)
+
 
 ### Solution time parameters
 The diffusion filter is an iterative filter that requires some iterations to achieve the desired filter effect. The total solution time is defined as <img src="http://latex.codecogs.com/svg.latex?T=\tau\,N" border="0"/>. The computing time is proportional to the number of iterations, <img src="http://latex.codecogs.com/svg.latex?N" border="0"/>, and the accuracy and filter stability depends on the time increments <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/>. Solutions with small increments are usually less sensitive to noise.
@@ -88,6 +88,9 @@ The diffusion filter is an iterative filter that requires some iterations to ach
 A quality check is to inspect the difference image. A well-tuned diffusion filter should only show noise and artifact in the difference image between the original and filtered. If you see any structures you know that the filter is modifying the structures in the image. This is an indication that you should try to tweak the parameters a bit more.<br/>
 [[figures/kiptool/kiptool-nldiff.png]]<br/>
 <i><b>Figure:</b> An image before and after ISS filtering and their difference.</i><br/>
+
+[Go back up](#advancedfiltermodules)
+
 [Return to Image Processing modules](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
 
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
