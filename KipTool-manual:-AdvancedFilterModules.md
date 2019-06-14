@@ -82,7 +82,7 @@ The next figure demonstrates how the Laplacian smoothing focusses the blocking r
 [[figures/kiptool/diffusivityimg.svg]]<br/>
 <i><b>Figure:</b> Diffusivity maps for different smoothing strength applied to the Laplacian of u.</i><br/>
 
-
+<b>Note: </b> the Laplacian image and the cumulative histogram will be implemented in the tuning dialog in a future version of KipTool, see [issue 304](https://github.com/neutronimaging/imagingsuite/issues/304) .
 ### Solution time parameters
 The diffusion filter is an iterative filter that requires some iterations to achieve the desired filter effect. The total solution time is defined as <img src="http://latex.codecogs.com/svg.latex?T=\tau\,N" border="0"/>. The computing time is proportional to the number of iterations, <img src="http://latex.codecogs.com/svg.latex?N" border="0"/>, and the accuracy and filter stability depends on the time increments <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/>. Solutions with small increments are usually less sensitive to noise.
 
