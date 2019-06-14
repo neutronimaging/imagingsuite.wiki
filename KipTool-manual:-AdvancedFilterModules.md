@@ -73,6 +73,7 @@ The smoothing reduces the impact of noise in the Laplacian as is shown in the fi
 [[figures/kiptool/diffusion_smooth.svg]]<br/>
 <i><b>Figure:</b> Using Gaussian smoothing of the Laplacian improves the diffusivity map.</i><br/>
 
+The values in the diffusivity map are calculated using the diffusivity function above. The value of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/> is best found using the cumulative histogram of the Laplacian image. Usually, images have far fewer edge pixels than 'bulk' pixels. therefore the threshold is set to start reducing the diffusivity for a few percents of the Laplacian pixels that are obvious outliers in the data. The green curve in the figure below will produce a good filter effect while the orange one will allow smoothing for most pixels including the edges we want to preserve.
 <br/>
 [[figures/kiptool/hist_thres.svg]]<br/>
 <i><b>Figure:</b> The threshold level (<img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>) is chosen with the help of the cumulative histogram of the smooth Laplacian.</i><br/>
