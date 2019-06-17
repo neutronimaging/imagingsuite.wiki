@@ -20,12 +20,12 @@ An iterative solver is used on the discrete equations. Here the total solution t
 The error curve shows how the filter performs. The figure below shows an error plot for the ISS filter when it runs to stability. Here, it can be seen that after a large change the filter brings the error back to a minimum, i.e. the original image is obtained again. Ideally, you should never let the filter run beyond the error curve peak and mostly the best result is obtained in the interval <img src="http://latex.codecogs.com/svg.latex?(2/3\,\epsilon_{max},\epsilon_{max}]" border="0"/> which is marked in the plot. You can also use the error curve to check if the filter settings are stable. A stable filter produces a smooth error curve while the in-stable solution produces an oscillating error curve.<br/>
 
 [[figures/kiptool/iss-error.svg]]<br/>
-Figure: An error curve from the ISS iterations.<br/>
+<i><b>Figure:</b> An error curve from the ISS iterations.</i><br/>
 
 ## The difference image
 A quality check is to inspect the difference image. A well tuned ISS filter should only show noise and artifact in the difference image between the original and filtered. If you see any structures you know that the filter is modifying the structures in the image. This is an indication that you should try to tweak the parameters a bit more.<br/>
 [[figures/kiptool/iss-difference.png]]<br/>
-Figure: An image before and after ISS filtering and their difference.<br/>
+<i><b>Figure:</b> An image before and after ISS filtering and their difference.</i><br/>
 
 ## A typical tuning sequence
 For tuning, we recommend using a small ROI eg. 100x100x20. The chosen region should not contain too great contrast variations. In our experience, it is best to try using the default parameters as a starting point for filter tuning and observe the error curve. A great <img src="http://latex.codecogs.com/svg.latex?T" border="0"/> for the solution time could be set to identify the <img src="http://latex.codecogs.com/svg.latex?\epsilon_{max}" border="0"/> and with that find a good <img src="http://latex.codecogs.com/svg.latex?T" border="0"/> for your filtering task. Next step is to refine the values of <img src="http://latex.codecogs.com/svg.latex?\alpha" border="0"/> and <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>. This is done iteratively using a sequence like 
@@ -54,12 +54,42 @@ If you are interested in seeing the progress of the filter there is a switch to 
 
 # Diffusion filter
 The diffusion filter module implements a filter based on the [Perona and Malik 1990](https://doi.org/10.1109/34.56205) using regularization according to [Catte et al. 1992](https://www.jstor.org/stable/2158083) and the AOS scheme introduced by [Weickert et al. 1998](https://doi.org/10.1109/83.661190).<br />
-<img src="http://latex.codecogs.com/svg.latex?\frac{du}{dt}=G_{\sigma}(|\mathrm{div}\,\mathrm{grad}\, u|^2)\cdot \mathrm{grad}\,u" border="0"/><br/>
+<img src="http://latex.codecogs.com/svg.latex?\frac{du}{dt}=D(G_{\sigma}*(|\mathrm{div}\,\mathrm{grad}\, u|^2))\cdot \mathrm{grad}\,u" border="0"/><br/>
 Where the diffusivity function <br />
-<img src="http://latex.codecogs.com/svg.latex?G(s)=1-\exp\left(-\frac{3.315}{(s/\lambda)^8}\right)" border="0"><br /> 
-is a steep treshold function applied to the Laplacian of the image smoothed by a Gaussian filter with the width <img src="http://latex.codecogs.com/svg.latex?\sigma" border="0"/>. The threshold, <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>, controls the filter behaviour at edges in the image such that edges have low diffusion, i.e. blocking the filter operation, while flat regions have diffusion approaching one and thus experience the full diffusion effect. In all, this results in the edge preserving smoothing properties on the filter.
+<img src="http://latex.codecogs.com/svg.latex?D(s)=1-\exp\left(-\frac{3.315}{(s/\lambda)^8}\right)" border="0"><br /> 
+is a treshold function applied to the Laplacian of the image smoothed by a Gaussian filter with the width <img src="http://latex.codecogs.com/svg.latex?\sigma" border="0"/>. The threshold, <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>, controls the filter behaviour at edges in the image such that edges have low diffusion, i.e. blocking the filter operation, while flat regions have diffusion approaching one and thus experience the full diffusion effect. In all, this results in the edge preserving smoothing properties on the filter.
 
+## Filter parameters
+The diffusion filter is controlled by four parameters:
+* <img src="http://latex.codecogs.com/svg.latex?\sigma" border="0"/> - Diffusivity smoothing.
+* <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/> - Diffusivity threshold.
+* <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/> - Solution time increment.
+* <img src="http://latex.codecogs.com/svg.latex?N" border="0"/> - Number of iterations.
+The default parameters are usually a good starting point for data with zero mean and std dev = 1. 
 
+### Diffusion parameters
+The smoothing reduces the impact of noise in the Laplacian as is shown in the figure below. A noisy diffusivity map would not be able to reduce the noise very well as the steep outliers of the noise also would be protected from smoothing.
+<br/>
+[[figures/kiptool/diffusion_smooth.svg]]<br/>
+<i><b>Figure:</b> Using Gaussian smoothing of the Laplacian improves the diffusivity map.</i><br/>
+
+The values in the diffusivity map are calculated using the diffusivity function above. The value of <img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/> is best found using the cumulative histogram of the Laplacian image. Usually, images have far fewer edge pixels than 'bulk' pixels. therefore the threshold is set to start reducing the diffusivity for a few percents of the Laplacian pixels that are obvious outliers in the data. The green curve in the figure below will produce a good filter effect while the orange one will allow smoothing for most pixels including the edges we want to preserve.
+<br/>
+[[figures/kiptool/hist_thres.svg]]<br/>
+<i><b>Figure:</b> The threshold level (<img src="http://latex.codecogs.com/svg.latex?\lambda" border="0"/>) is chosen with the help of the cumulative histogram of the smooth Laplacian.</i><br/>
+
+The next figure demonstrates how the Laplacian smoothing focusses the blocking regions to the real edges in the image and reduces the number of spurious edges. There is, however, a risk that the smoothing may cancel low contrast edges, which then are left unprotected from the diffusion process.
+[[figures/kiptool/diffusivityimg.svg]]<br/>
+<i><b>Figure:</b> Diffusivity maps for different smoothing strength applied to the Laplacian of u.</i><br/>
+
+<b>Note: </b> the Laplacian image and the cumulative histogram will be implemented in the tuning dialog in a future version of KipTool, see [issue 304](https://github.com/neutronimaging/imagingsuite/issues/304) .
+### Solution time parameters
+The diffusion filter is an iterative filter that requires some iterations to achieve the desired filter effect. The total solution time is defined as <img src="http://latex.codecogs.com/svg.latex?T=\tau\,N" border="0"/>. The computing time is proportional to the number of iterations, <img src="http://latex.codecogs.com/svg.latex?N" border="0"/>, and the accuracy and filter stability depends on the time increments <img src="http://latex.codecogs.com/svg.latex?\tau" border="0"/>. Solutions with small increments are usually less sensitive to noise.
+
+## The difference image from the diffusion filter
+A quality check is to inspect the difference image. A well-tuned diffusion filter should only show noise and artifact in the difference image between the original and filtered. If you see any structures you know that the filter is modifying the structures in the image. This is an indication that you should try to tweak the parameters a bit more.<br/>
+[[figures/kiptool/kiptool_nldiff.png]]<br/>
+<i><b>Figure:</b> An image before and after ISS filtering and their difference.</i><br/>
 
 [Go back up](#advancedfiltermodules)
 
