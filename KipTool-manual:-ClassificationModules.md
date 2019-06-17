@@ -9,7 +9,7 @@ The _ClassificationModules_ implement basic operation for image segmentation. Fr
 creates a binary image with white value where pixels are above a user defined threshold value.
 From the module dialog, the choice of the manual threshold is guided by displaying this value (green line) on top of image histogram. In the image panels, the original and processed images are shown.
 
-[[figures/kiptoolScreenShots/BasicThreshold.png]]
+[[figures/kiptoolScreenShots/BasicThreshold_v2.png]]
 [Go back up](#classificationmodules)
 
 # DoubleThreshold
@@ -21,7 +21,7 @@ With the dialog, it is possible to choose the compare function:
 
 The image histogram with displayed threshold helps the user to tune the segmentation parameters.
 
-[[figures/kiptoolScreenShots/DoubleThreshold.png]]
+[[figures/kiptoolScreenShots/Double_Threshold_v2.png]]
 
 [Go back up](#classificationmodules)
 
