@@ -6,7 +6,7 @@
 
 The AdvancedFilterModules implement an advanced filter for edge-preserving smoothing. From the Image processing tab click the Add button and select the AdvancedFilterModules libraries, the following modules are available:
 * [ISSFilter](#issfilter)
-* [DiffusionFilter](#diffusionfilter)
+* [DiffusionFilter](#diffusion-filter)
 
 # ISSFilter
 The Inverse Scale Space Filter is an edge-preserving de-noising filter based on the paper by [Burger et al. 2006]( http://dx.doi.org/10.4310/cms.2006.v4.n1.a7). The filter solves the differential equation:<br/>
