@@ -80,8 +80,7 @@ The difference image shows the absolute difference between the original and proc
 * maxarea - Regions with more pixels than this value will be rejected from the spot list. Default value 30.
 * maxlevel - Data clamping for gray levels greater than this value. Default value is 12
 * minlevel - -0.1
-* sigma - Width of the mixing function, the value is mostly about 10% of the threshold. Default 0.01
-* threading This is a experimental switch to activate multithreaded processing. Currently , this a slower processing than single threaded. Default value: false
+* sigma - Width of the mixing function, the value is mostly about 10% of the threshold. Default value is 0.01.
 
 [Go back up](#imagingmodules)
 
