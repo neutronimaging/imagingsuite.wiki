@@ -1,0 +1,17 @@
+Python is becoming the state of the art scripting language in many scientific applications. We provide the ability to use a selection of the functions and classes in our core libraries.
+## Compiling
+You have to recompile the libraries with your python version before you can use the python bindings.
+This is done using CMake. 
+
+## Imaging algorithms
+The imaging algorithms library contains a collection of classes that are mainly intended for image corrections and artefact reduction.
+
+Currently, we have implemented the following classes:
+- AverageImage
+- Polynomial Correction
+
+The following classes will be implemented in the future:
+- MorphSpotClean
+- StripeFilter
+- ReferenceImageCorrection
+- TomoCenter
