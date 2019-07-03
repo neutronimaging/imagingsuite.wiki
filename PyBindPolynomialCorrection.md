@@ -1,0 +1,1 @@
+[Return to Python bindings manual](User-manual-PyBindings)
