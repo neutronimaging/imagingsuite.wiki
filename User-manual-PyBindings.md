@@ -7,8 +7,8 @@ This is done using CMake.
 The imaging algorithms library contains a collection of classes that are mainly intended for image corrections and artefact reduction.
 
 Currently, we have implemented the following classes:
-- [AverageImage](PyBindAverageImage)
-- [Polynomial Correction](PyBindPolynomialCorrection)
+- [AverageImage](Python-Binding-AverageImage)
+- [Polynomial Correction](Python-Binding-PolynomialCorrection)
 
 The following classes will be implemented in the future:
 - MorphSpotClean
