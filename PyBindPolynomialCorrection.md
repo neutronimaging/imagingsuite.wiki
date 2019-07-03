@@ -1,4 +1,5 @@
 [Return to Python bindings manual](User-manual-PyBindings)
+
 Example
 ```python 
 import numpy as np 
