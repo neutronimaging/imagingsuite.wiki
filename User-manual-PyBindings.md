@@ -9,10 +9,10 @@ The imaging algorithms library contains a collection of classes that are mainly 
 Currently, we have implemented the following classes:
 - [AverageImage](Python-Binding-AverageImage)
 - [Polynomial Correction](Python-Binding-PolynomialCorrection)
+- [MorphSpotClean](Python-Binding-MorphSpotClean)
+- [StripeFilter](Python-Binding-StripeFilter)
 
 The following classes will be implemented in the future:
-- MorphSpotClean
-- StripeFilter
 - ReferenceImageCorrection
 - TomoCenter
 
