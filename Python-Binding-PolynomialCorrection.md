@@ -1,6 +1,12 @@
 [Return to Python bindings manual](User-manual-PyBindings)
 
-Example
+# API
+## Methods 
+
+## Enums
+
+
+# Example
 ```python 
 import numpy as np 
 import imagalg
