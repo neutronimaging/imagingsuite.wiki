@@ -16,9 +16,14 @@ The inverse scale space filter is a powerful denoising filter that is able to re
 - __setRegularizationType)__(self: advancedfilters.ISSfilter3D, arg0: advancedfilters::eRegularizationType) - Sets the regularization type using eRegularizationType enum.
 
 #### Related enums
-- __eInitialImageType__
-    - InitialImageOriginal = eInitialImageType.InitialImageOriginal 
+- __eInitialImageType__ - Selects the u_0 for the filter processing
+    - InitialImageOriginal = eInitialImageType.InitialImageOriginal (__default__) 
     - InitialImageZero = eInitialImageType.InitialImageZero
+
+- __eRegularizationType__ - Selects the type of regularization.
+    - RegularizationTV1 = eRegularizationType.RegularizationTV1 (experimental)
+    - RegularizationTV2 = eRegularizationType.RegularizationTV2 (__default__)
+
 ## Example code
 ``` python
 import numpy as np
