@@ -1,4 +1,5 @@
 [Return to Python bindings manual](User-manual-PyBindings)
+
 Morph Spot Clean is a powerful outlier removal algorithm based on a morphological fill hole algorithm. The class applies the filter in-place to save memory.
 ## API
 The API contains the following methods
