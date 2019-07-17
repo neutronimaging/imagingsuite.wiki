@@ -57,4 +57,4 @@ plt.savefig('avgresults.png')
 ```
 
 Runing the example script should produce a plot like
-[[figures/pybind/avgresult.png]]
+[[figures/pybind/avgresults.png]]
