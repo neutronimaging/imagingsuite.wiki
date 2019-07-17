@@ -1,5 +1,11 @@
 [Return to Python bindings manual](User-manual-PyBindings)
+# API
+## Methods 
 
+## Enums
+
+
+# Example
 ``` python
 import numpy as np
 import matplotlib.pyplot as plt
