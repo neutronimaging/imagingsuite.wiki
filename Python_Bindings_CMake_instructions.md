@@ -1,5 +1,8 @@
 # Important information
-The python bindings are compiled to work with a specific python version only. This means that you need to know which python interpreter is uses during compilation, otherwise it will not work to import the binding library.
+The python bindings are compiled to work with a specific python version only. This means that you need to know which python interpreter is uses during compilation, otherwise it will not work to import the binding library. You can determine which python interpreter is used by calling 
+``` bash
+which python
+```
 
 # Prerequisites
 ## CMake
