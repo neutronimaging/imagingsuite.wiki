@@ -6,16 +6,19 @@ The inverse scale space filter is a powerful denoising filter that is able to re
 
 ### class ISSfilter3D
 #### Methods 
-- __init__(...)
-      __init__(self: advancedfilters.ISSfilter3D) -> None
-- entropies() - Returns a vector with the entropy of each filter iteration.
-- errors() - Returns a vector with the error of each filter iteration
-- initialImageType() - Returns the type of the initial image using the eInitialImageType enum.
-- regularizationType() - Returns the regularization type.
-- process(img: numpy.ndarray[float32], tau: float=0.125, plambda: float=1.0, palpha: float=0.25, N: int=10, saveIterations: bool=False, itPath: str='iteration_####.tif')
-- setInitialImageType(arg0: advancedfilters::eInitialImageType) - Sets the type of the initial image using the eInitialImageType enum.
-- setRegularizationType(self: advancedfilters.ISSfilter3D, arg0: advancedfilters::eRegularizationType) - Sets the regularization type using eRegularizationType enum.
+- __init()__ - Constructor
+- __entropies()__ - Returns a vector with the entropy of each filter iteration.
+- __errors()__ - Returns a vector with the error of each filter iteration
+- __initialImageType()__ - Returns the type of the initial image using the eInitialImageType enum.
+- __regularizationType()__ - Returns the regularization type.
+- __process__(img: numpy.ndarray[float32], tau: float=0.125, plambda: float=1.0, palpha: float=0.25, N: int=10, saveIterations: bool=False, itPath: str='iteration_####.tif')
+- __setInitialImageType__(arg0: advancedfilters::eInitialImageType) - Sets the type of the initial image using the eInitialImageType enum.
+- __setRegularizationType)__(self: advancedfilters.ISSfilter3D, arg0: advancedfilters::eRegularizationType) - Sets the regularization type using eRegularizationType enum.
 
+#### Related enums
+- __eInitialImageType__
+    - InitialImageOriginal = eInitialImageType.InitialImageOriginal 
+    - InitialImageZero = eInitialImageType.InitialImageZero
 ## Example code
 ``` python
 import numpy as np
