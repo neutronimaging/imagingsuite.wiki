@@ -3,21 +3,12 @@
 The inverse scale space filter is a powerful denoising filter that is able to remove much of the noise without blurring the edges. More information about the filter and its tuning can be found in the [kip tool manual](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-AdvancedFilterModules).
 
 ## API
-class ISSfilter3D(pybind11_builtins.pybind11_object)
- |  Method resolution order:
- |      ISSfilter3D
- |      pybind11_builtins.pybind11_object
- |      builtins.object
- |  
- |  Methods defined here:
- |  
- |  __init__(...)
- |      __init__(self: advancedfilters.ISSfilter3D) -> None
- |  
- |  entropies(...)
- |      entropies(self: advancedfilters.ISSfilter3D) -> List[float]
- |      
- |      Returns a vector with the entropy of each filter iteration
+
+### class ISSfilter3D
+#### Methods 
+- __init__(...)
+      __init__(self: advancedfilters.ISSfilter3D) -> None
+- entropies() - Returns a vector with the entropy of each filter iteration.
  |  
  |  errors(...)
  |      errors(self: advancedfilters.ISSfilter3D) -> List[float]
