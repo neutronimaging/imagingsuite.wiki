@@ -1,10 +1,12 @@
 [Return to Python bindings manual](User-manual-PyBindings)
+## The Inverse scale space filter
+The inverse scale space filter is a powerful denoising filter that is able to remove much of the noise without blurring the edges. More information about the filter and its tuning can be found in the (kip tool manual)[KipTool-manual:-AdvancedFilterModules.md].
 
-![]([[figures/pybind/issresults.png]])
+## API
 
+
+## Example code
 ``` python
-import os
-import sys
 import numpy as np
 import skimage.io as io
 import math
@@ -25,7 +27,7 @@ imgp=img.copy()
 
 iss.setInitialImageType(af.InitialImageOriginal)
 N=10
-iss.process(imgp, tau=0.05,N=N,plambda=0.04, palpha=0.01)
+iss.process(imgp, tau=0.1,N=25,plambda=0.04, palpha=0.01)
 
 plt.subplot(2,2,1)
 plt.imshow(img[50])
@@ -38,3 +40,5 @@ plt.plot(iss.errors())
 plt.savefig('issresults.png')
 
 ```
+Executing this code should produce a plot like this
+![]([[figures/pybind/issresults.png]])
