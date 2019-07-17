@@ -12,6 +12,13 @@ The inverse scale space filter is a powerful denoising filter that is able to re
 - __initialImageType()__ - Returns the type of the initial image using the eInitialImageType enum.
 - __regularizationType()__ - Returns the regularization type.
 - __process__(img: numpy.ndarray[float32], tau: float=0.125, plambda: float=1.0, palpha: float=0.25, N: int=10, saveIterations: bool=False, itPath: str='iteration_####.tif')
+    - img: numpy.ndarray[float32] - the image to be filtered. The operation is in-place, i.e. the result will be returned in this image.
+    - tau: float=0.125 - time increment of the solver.
+    - plambda: float=1.0 - regularisation parameter lambda.
+    - palpha: float=0.25 - regularisation parameter alpha.
+    - N: int=10 - number of iterations
+    - saveIterations: bool=False - switch to save the iteration images, the mid slice will only be saved. Note this feature is currently not active.
+    - itPath: str='iteration_####.tif' - base name of the saved images.
 - __setInitialImageType__(arg0: advancedfilters::eInitialImageType) - Sets the type of the initial image using the eInitialImageType enum.
 - __setRegularizationType)__(self: advancedfilters.ISSfilter3D, arg0: advancedfilters::eRegularizationType) - Sets the regularization type using eRegularizationType enum.
 
