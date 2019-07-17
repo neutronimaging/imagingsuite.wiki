@@ -18,6 +18,7 @@ The following classes will be implemented in the future:
 
 ## Advanced filters
 Denoising is a very common task when working with imaging data. 
-We plan to implement Python bindings to the:
 - [Inverse scale-space filter](Python-Binding-ISSFilter)
 - [Diffusion filter](Python-Binding-DiffusionFilter)
+
+## Imaging quality assessment
