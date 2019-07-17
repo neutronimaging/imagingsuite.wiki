@@ -1,3 +1,4 @@
+[Return to python binding manual main page](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-PyBindings)
 The python bindings are implemented using the template library [pybind11](https://pybind11.readthedocs.io/en/stable/). This is a convenient library for binding C++ code to python.
 
 # Prerequisites
