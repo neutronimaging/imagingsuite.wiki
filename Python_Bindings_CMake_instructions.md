@@ -13,7 +13,7 @@ pip install pybind11
 ```
 
 ## CMake
-The compilation of the python bindings is done using CMake. You need to install CMake version >3.11 for the compilation to work.
+The compilation of the python bindings is done using CMake. You need to install CMake version >3.11 for the compilation to work. The CMake files is configured to download the required pybind11 components while compiling.
 
 ## KIPL core library
 The python bindings depend on features in the KIPL core library. This needs to be compiled and linked with the binding library. The KIPL library also has dependencies that have to be available to use the bindings. 
