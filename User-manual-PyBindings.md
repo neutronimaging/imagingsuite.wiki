@@ -21,6 +21,9 @@ Denoising is a very common task when working with imaging data.
 - [Inverse scale-space filter](Python-Binding-ISSFilter)
 - [Diffusion filter](Python-Binding-DiffusionFilter)
 
+To come 
+- Iterated median filter
+
 ## Imaging quality assessment
 The QA library contains the following classes that will be implemented with python bindings.
 - BallAnalysis
