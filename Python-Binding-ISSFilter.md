@@ -86,4 +86,4 @@ plt.savefig('issresults.png')
 
 ```
 Executing this code should produce a plot like this
-![ISS result](figures/pybind/issresults.png)
+[[figures/pybind/issresults.png]]
