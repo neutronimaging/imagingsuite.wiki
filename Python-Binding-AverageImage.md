@@ -2,15 +2,13 @@
 
 ``` python
 import numpy as np
+import matplotlib.pyplot as plt
+import skimage.io as io
 from imagalg import AverageImage
 
-N=10
-a=np.linspace(0,N-1,N)
-b=np.linspace(0,N,N+1)
-c=np.linspace(0,N+1,N+2)
-x,y,z=np.meshgrid(a,b,c)
-img=x+y*N+z*N*N
+img=io.imread('../../UnitTests/data/frame0000_100x100x100.tif').astype('float32')
 
+# Create an instance of the Average image class
 avg=AverageImage()
 
 # Average combination
@@ -28,6 +26,7 @@ d =avg.process(img,AverageImage.ImageMedian,[])
 # Weighted average
 e=avg.process(img,AverageImage.ImageWeightedAverage,[])
 
+plt.figure(figsize=[11,6])
 plt.subplot(2,3,1)
 plt.imshow(a)
 plt.title('Average')
@@ -47,6 +46,6 @@ plt.title('Median')
 plt.subplot(2,3,5)
 plt.imshow(e)
 plt.title('Weighted Average')
-
+plt.tight_layout()
 plt.savefig('avgresults.png')
 ```
