@@ -16,7 +16,7 @@ pip install pybind11
 The compilation of the python bindings is done using CMake. You need to install CMake version >3.11 for the compilation to work. The CMake files is configured to download the required pybind11 components while compiling.
 
 ## KIPL core library
-The python bindings depend on features in the KIPL core library. This needs to be compiled and linked with the binding library. The KIPL library also has dependencies that have to be available to use the bindings. 
+The python bindings depend on features in the KIPL core library. This needs to be compiled and linked with the binding library. The KIPL library also has dependencies that have to be available to use the bindings. Building kipl is best done using the build scripts in ```imaging suite/build```
 
 # Building
 1. Install support for pybind in your python environment
@@ -49,4 +49,4 @@ Run the script 'copydeps.sh' to copy needed libs to the build folders. The scrip
 We have implemented unit tests to verify that the python bindings work.
 
 # Known problems
-1. The shared object files on MacOS have the extension .dylib. This is unfortunately not understood by the python environment that only accepts .so libs. Solution: You have to stand in the folder of the library with bindings to import the library. This is a problem also when you try to run the unit tests.
+1. The shared object files on MacOS have the extension .dylib. This is unfortunately not understood by the python environment that only accepts .so libs. __Solution__: You have to stand in the folder of the library with bindings to import the library. This is a problem also when you try to run the unit tests.
