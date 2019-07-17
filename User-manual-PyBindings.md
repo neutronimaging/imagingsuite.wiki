@@ -22,3 +22,10 @@ Denoising is a very common task when working with imaging data.
 - [Diffusion filter](Python-Binding-DiffusionFilter)
 
 ## Imaging quality assessment
+The QA library contains the following classes that will be implemented with python bindings.
+- BallAnalysis
+- BallAssemblyAnalysis
+- CollimationEstimator
+- ContrastSampleAnalysis
+- ProfileExtractor
+- ResolutionEstimator
