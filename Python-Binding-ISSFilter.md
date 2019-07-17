@@ -1,6 +1,6 @@
 [Return to Python bindings manual](User-manual-PyBindings)
 ## The Inverse scale space filter
-The inverse scale space filter is a powerful denoising filter that is able to remove much of the noise without blurring the edges. More information about the filter and its tuning can be found in the (kip tool manual)[KipTool-manual:-AdvancedFilterModules.md].
+The inverse scale space filter is a powerful denoising filter that is able to remove much of the noise without blurring the edges. More information about the filter and its tuning can be found in the (kip tool manual)[https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-AdvancedFilterModules].
 
 ## API
 
