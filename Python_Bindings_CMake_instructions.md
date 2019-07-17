@@ -21,7 +21,7 @@ The python bindings depend on features in the KIPL core library. This needs to b
 # Building
 1. Install support for pybind in your python environment
 ```bash
-<python home>/bin$./pip install pybind11
+$ <python home>/bin$./pip install pybind11
 ```
 2. Build 'kipl' as this is a required dependency
 3. Build the library using the following commands from the '<git root>/imagingsuite/core/algorithms/' folder: 
