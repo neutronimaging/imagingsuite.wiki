@@ -4,12 +4,12 @@ You need a C++ compiler that supports at least C++11 to compile the python bindi
 ## Python interpreter
 The python bindings are compiled to work with a specific python version only, it doesn't matter if you use 2.7 or 3.x. The unit tests are however made for python 3.x. This means that you need to know which python interpreter is uses during compilation, otherwise it will not work to import the binding library. You can determine which python interpreter is used by calling 
 ``` bash
-which python
+$ which python
 ```
 
 In order to make the bindings work you need to install support for pybind11
 ``` bash
-pip install pybind11
+$ pip install pybind11
 ```
 
 ## CMake
