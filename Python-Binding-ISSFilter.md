@@ -2,6 +2,8 @@
 ## The Inverse scale space filter
 The inverse scale space filter is a powerful denoising filter that is able to remove much of the noise without blurring the edges. More information about the filter and its tuning can be found in the [kip tool manual](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-AdvancedFilterModules).
 
+The filter operates in-place on 3D images only. This means the result is returned in the input image.
+
 ## API
 
 ### class ISSfilter3D
