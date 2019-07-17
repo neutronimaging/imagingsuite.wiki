@@ -26,7 +26,7 @@ The python bindings depend on features in the KIPL core library. This needs to b
 2. Build 'kipl' as this is a required dependency
 3. Build the library using the following commands from the '<git root>/imagingsuite/core/algorithms/' folder: 
 ```bash
-$ mkdir - p build
+$ mkdir -p build
 $ cd build
 $ cmake ..
 $ cmake --build .
@@ -34,13 +34,19 @@ $ cmake --build .
 
 ## Using a different python interpreter
 If you want to specify a different python version please replace the 
-```cmake ...```
+``` bash
+$ cmake ..
+```
 with
-```cmake -DPYTHON_EXECUTABLE:FILEPATH=<path-to-python-executable> .```
+```bash
+$ cmake -DPYTHON_EXECUTABLE:FILEPATH=<path-to-python-executable> ..
+```
 
 # Dependencies
-4. Run the script 'copydeps.sh' to copy needed libs 
+Run the script 'copydeps.sh' to copy needed libs to the build folders. The script also copies test scripts to the folder.
+
 # Testing the bindings
 We have implemented unit tests to verify that the python bindings work.
 
- 
+# Known problems
+1. The shared object files on MacOS have the extension .dylib. This is unfortunately not understood by the python environment that only accepts .so libs. Solution: You have to stand in the folder of the library with bindings to import the library. This is a problem also when you try to run the unit tests.
