@@ -1,3 +1,5 @@
+The python bindings are implemented using the template library [pybind11](https://pybind11.readthedocs.io/en/stable/). This is a convenient library for binding C++ code to python.
+
 # Prerequisites
 ## Compiler
 You need a C++ compiler that supports at least C++11 to compile the python bindings.
