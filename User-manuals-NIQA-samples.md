@@ -44,6 +44,7 @@ Cu	|8.96	|14.1cm3	|126 g
 
 ### Copper ball packings
 Total weight: 4.4g
+
 Material | Density | Volume | Weight	
 ---------|---------|--------|-------
 Al	|2.7	|1.6cm3	|2.2 g
