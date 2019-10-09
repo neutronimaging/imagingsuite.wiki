@@ -59,10 +59,18 @@ The effect of the BB correction is a higher density in corrected projections, co
 [Go back up](#imagingmodules)
 
 # MorphSpotCleaning
-implements a moorphological filter combined with a smooth threshold to remove outliers, which may appear both as bright or dark spots in the images
+Implements a morphological filter combined with a smooth threshold to remove outliers, which may appear both as bright or dark spots in the images. 
 
-Morph spot clean uses a gray scale morphological algorithm to find spots. It has the characteristic that also low intensity and wide spots can be corrected. I mostly run this module after normalization but it can also be used on the raw data.
-This is a snap shot of an algorithm under development that already performs well. It is rather slow, so it not recommended to use it during geometry tuning. 
+Morph spot clean uses the gray scale morphological algorithms find hole and find peak to detect the spots. It has the characteristic that also low intensity and wide spots can be corrected. I mostly run this module after normalization but it can also be used on the raw data.
+This is a snap shot of an algorithm under development that already performs well. It is rather slow and may sometimes detect and correct larger regions.
+ 
+The algorithm uses the difference between the original and the filled image to detect the spots and mixes the original with the filled using a sigmoid weight with a user defined threshold and width. These parameters are found with the help of the cumulative histogram of the detection image as shown in the figure below.<br/>
+[[figures/kiptool/spotclean_histogram.png]]<br/>
+<i><b>Figure: </b> Cumulative histograms of the detection images for fill hole and fill peak. The threshold functions defines how much the original image shall be corrected.</i><br/>
+The module allows using the fill hole and fill peak separately or in a sequence. The following figure shows how the algorithm performs when the two detection methods are combined.<br/>
+[[figures/kiptool/spotclean_example.png]]<br/>
+<i><b>Figure: </b> An example showing how the spot cleaning module processes an image with dark and bright spots.</i><br/>
+The difference image shows the absolute difference between the original and processed image. Clearly, the spots are removed (with exception for the one connected with the image border). There is also some noise reduction effect of the filter. This means that also Poisson noise outliers are cleaned by the method.
 
 * cleanmethod - There are different ways to replace the outliers. The default morphcleanreplace replaces with the value from a smoothed projection. 
 * connectivity - The morphological processing operates on pixel neighborhoods. The default value is conn4.
@@ -72,8 +80,7 @@ This is a snap shot of an algorithm under development that already performs well
 * maxarea - Regions with more pixels than this value will be rejected from the spot list. Default value 30.
 * maxlevel - Data clamping for gray levels greater than this value. Default value is 12
 * minlevel - -0.1
-* sigma - Width of the mixing function, the value is mostly about 10% of the threshold. Default 0.01
-* threading This is a experimental switch to activate multithreaded processing. Currently , this a slower processing than single threaded. Default value: false
+* sigma - Width of the mixing function, the value is mostly about 10% of the threshold. Default value is 0.01.
 
 [Go back up](#imagingmodules)
 

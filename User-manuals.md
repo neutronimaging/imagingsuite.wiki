@@ -12,3 +12,6 @@ The [KipTool user manual](https://github.com/neutronimaging/imagingsuite/wiki/Us
 This is an application developed in collaboration with IAEA to help participants of imaging QA round robin exercises to analyse the data from different QA samples. 
 
 The [NIQA user manual](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-NIQA) gives you instructions how to use the QA samples and how to analyse the data using the NIQA application. 
+
+# Python bindings
+A selection of classes and functions in the core and framework libraries have been ported to python. The [python binding manual](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-PyBindings) gives you instructions how to compile the libraries to use them with your python version.

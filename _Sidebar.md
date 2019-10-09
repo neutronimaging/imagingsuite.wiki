@@ -14,6 +14,7 @@
 * [MuhRec](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
 * [KipTool](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
 * [NIQA](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-NIQA)
+* [Python bindings](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-PyBindings)
 
 # Tutorials
 * [Tutorial videos](https://github.com/neutronimaging/imagingsuite/wiki/Tutorial-videos)
