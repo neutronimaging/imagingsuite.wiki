@@ -7,3 +7,7 @@
 * [Conversion Tools](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Conversion-tools)
 * [Running from the command line](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-CLI)
 
+
+# Related publications
+If you use the results in a publication. The following publication should be cited: <br/>
+* Chiara Carminati, Markus Strobl, Anders Kaestner, "KipTool, a general purpose processing tool for neutron imaging data" SoftwareX, Volume 10, 2019, 100279,ISSN 2352-7110, https://doi.org/10.1016/j.softx.2019.100279.
