@@ -13,15 +13,16 @@ There are also some gnu libraries needed. They are best obtained through [MacPor
    sudo port install tiff <br/>
    sudo port install cfitsio<br/>
    sudo port install fftw-3-single<br/>
+   sudo port install armadillo
 
-The last library installs fftw3 as dependency 
+The fftw-3-single library installs fftw3 as dependency 
 
 ## Linux
 The Linux installation requires that you install the development tools with the package manager of the distribution. Qt may be downloaded from their web site to get the latest version.
 
 * Install g++ compiler  
 * Download and install the Qt environment, the one is in the distribution may be too old.
-* Install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev,libfftw3-dev and dependencies
+* Install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev,libfftw3-dev,libarmadillo8,libarmadillo-dev and dependencies
 
 ### CentOS
 1. Install essentially everything needed for compilation: sudo yum -y groups install "Development Tools"
