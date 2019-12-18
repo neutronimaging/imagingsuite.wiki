@@ -113,6 +113,7 @@ Provide concept for large scale parallel processing.<br/>
     * Documentation
     * Instruction
 * Fixing open issues \[AK, CC\]
+* Releases of MuhRec, KipTool, and Bragg edge fitting library
 * User tests \[CC\]
 
 ### Milestones
