@@ -104,8 +104,8 @@ It is not possible to cover and foresee all variations of analysis in a single a
 Imaging instruments and in particular ToF instruments produce massive amounts of data that needs to be analyzed in short time to provide the user with information to make decisions
 
 ### Deliverables
-* [ ] D5.1: File formats like NeXus, fits, and TIFF can be read and written by all tools.
-* [ ] D5.2: Libraries can be accessed by python scripts and python can be used to enhance the functionality of compiled applications.
+* [x] D5.1: File formats like NeXus, fits, and TIFF can be read and written by all tools.
+* [x] D5.2: Libraries can be accessed by python scripts and python can be used to enhance the functionality of compiled applications.
 * [ ] D5.3: Analysis tools implemented to run on clusters.
 
 ## WP6: Deployment and testing
