@@ -40,7 +40,7 @@ Manual and automated segmentation identifies regions that can be used for the an
 
 ### Deliverables
 * [ ] D2.1: Iterative reconstruction techniques (e.g. SIRT, DART) are integrated in the reconstruction pipeline.
-* [ ] D2.2: Image processing tool kit including ROI handling is available for scripting and GUI.
+* [x] D2.2: Image processing tool kit including ROI handling is available for scripting and GUI.
 
 ## WP3: Method specific analysis
 Lead: C. Carminati<br/>
