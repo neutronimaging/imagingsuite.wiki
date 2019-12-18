@@ -91,20 +91,21 @@ Provide concept for large scale parallel processing.<br/>
 
 ## Development cycle 4 \[Jun 2019 - Nov 2019\]
 ### Planned work
-* Mass CT reconstruction on cluster \[AK\]
-    * Implementation
-    * Evaluation, identify bottle necks.
+* Develop python bindings for core functionality
+    * Find binding framework
+    * Implement bindings and build scripts 
 * Bragg edge analysis
     * Analysis of fitted parameters \[CC\]
     * Performance tuning (processing speed)
     * Preparation for cluster processing
 * Advanced ROI selection
 * Testing and fixing issues 
+    * Performance tuning
     * User testing with new tools
 
 ### Milestones
 * M2.2: Image processing demonstrated.
-* M5.3: Analysis can be performed on cluster.
+* M5.3: First level of Bragg edge analysis demonstrated.
 
 ## Development cycle 5 \[Dec 2019 - May 2020\]
 ### Planned work
