@@ -15,18 +15,18 @@ This work package aims at planning the project and to define the requirements ba
 * T1.3: Write requirement document
 
 ### Deliverables:
-* [ ] D1.1: Roadmap outlining the work to be done and when it should be completed.
+* [x] D1.1: Roadmap outlining the work to be done and when it should be completed.
 * [x] D1.2: A quality plan describing a quality framework for the development.
 * [ ] D1.3: A requirement document based on the list provided by the instrument team.
 
 ## WP2: Fundamental analysis methods
 <b>Lead:</b> A. Kaestner <br/>
 ### Objectives
-To develop and maintain image processing and analysis that are typically used to work with data from neutron imaging experiments as outlined in the requirements document by the instrument team. This includes image arithmetic’s, statistics, filter techniques and requirements with respect to CT reconstruction. Basic analysis includes segmentation and classification techniques to define and handle regions of interest. This work will build on the existing code base developed at PSI but will also be supported by other open source libraries. This is in particular relevant for reconstruction algorithms. The development will mainly be based on open source libraries.
+To develop and maintain image processing and analysis that are typically used to work with data from neutron imaging experiments as outlined in the requirements document by the instrument team. This includes image arithmetic, statistics, filter techniques and requirements with respect to CT reconstruction. Basic analysis includes segmentation and classification techniques to define and handle regions of interest. This work will build on the existing code base developed at PSI but will also be supported by other open-source libraries. This is, in particular, relevant for reconstruction algorithms. The development will mainly be based on open-source libraries.
  
 ### Milestones
 - [ ] M2.1: Reconstruction using iterative reconstruction techniques demonstrated.
-- [ ] M2.2: Image processing demonstrated.
+- [x] M2.2: Image processing demonstrated.
 
 ### Tasks
 * T2.1: CT reconstruction. [CC]<br/>
@@ -48,7 +48,7 @@ Lead: C. Carminati<br/>
 This is the central work package and aims at providing tools for the analysis of wavelength resolved image data mainly originating from time of flight experiments. Quantifying information 
 
 ### Milestones
-- [ ] M3.1: Different use-cases for Bragg edge analysis have been demonstrated.
+- [x] M3.1: Different use-cases for Bragg edge analysis have been demonstrated.
 - [ ] M3.2: Analysis of nGI data using SAS-view has been demonstrated.
 
 ### Tasks
@@ -83,7 +83,7 @@ Users shall be provided different ways to learn to use the developed analysis to
 * T4.3: Organize hands-on trainings on the use of the developed tool suites.
 
 ### Deliverables
-* [ ] D4.1: A wiki for the documentation. Updates are made to reflect new features.
+* [x] D4.1: A wiki for the documentation. Updates are made to reflect new features.
 * [ ] D4.2: Tutorials to explain different features.
 
 ## WP5: Interoperability and integration
@@ -92,7 +92,7 @@ Users shall be provided different ways to learn to use the developed analysis to
 This is a technical work package to guarantee that the data can be read, processed, and written within specified time limits. Scripting is an essential ability to allow flexible mass processing and to allow users to add and test new or modified algorithms to the processing workflow.
 ### Milestones
 - [ ] M5.1: Accessing experiment data according different binning/resampling schemes.
-- [ ] M5.2: Central library functionality can be used with python
+- [x] M5.2: Central library functionality can be used with python
 - [ ] M5.3: Analysis can be performed on cluster.
 
 ### Tasks
@@ -114,7 +114,7 @@ Imaging instruments and in particular ToF instruments produce massive amounts of
 Users should be able to download and run the analysis tools without needing to do extensive manual copying or even compilation. Robustness shall be guaranteed through testing strategies on different levels (from code to application level). All developed code shall be published on a public repository as open source. 
 
 ### Milestones
-- [ ] M6.1: Installers are available as nightly builds for all supported OS. 
+- [x] M6.1: Installers are available as nightly builds for all supported OS. 
 - [ ] M6.2: Handover to DMSC. 
 
 ### Tasks
