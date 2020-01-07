@@ -17,10 +17,11 @@ There are also some gnu libraries needed. They are best obtained through [MacPor
 
 The fftw-3-single library installs fftw3 as dependency 
 
-## Linux
+## Ubuntu
 The Linux installation requires that you install the development tools with the package manager of the distribution. Qt may be downloaded from their web site to get the latest version.
 
-* Install g++ compiler  
+* Install g++ compiler (sudo apt-get install build-essential)
+* Install git and cmake
 * Download and install the Qt environment, the one is in the distribution may be too old.
 * Install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev,libfftw3-dev,libarmadillo8,libarmadillo-dev and dependencies
 
