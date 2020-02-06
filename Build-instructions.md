@@ -3,7 +3,7 @@ Install the build environment and libraries described on
 ## MacOS and Linux
 Set the environment variables on MacOS and Linux
 - WORKSPACE to the location of your git root folder e.g. ~/git
-- QTBINPATH
+- QTBINPATH to the bin folder of your Qt installation
 
 This variable will be used by build and deployment scripts to find build tools for the used Qt distribution. By using this variable there is no need to locally modify the build scripts.
 
