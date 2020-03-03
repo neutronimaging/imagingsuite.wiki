@@ -23,7 +23,7 @@ The Linux installation requires that you install the development tools with the 
 * Install g++ compiler (sudo apt-get install build-essential)
 * Install git and cmake
 * Download and install the Qt environment, the one is in the distribution may be too old.
-* Install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev,libfftw3-dev,libarmadillo8,libarmadillo-dev and dependencies
+* Install ```sudo apt-get install libcfitsio-dev, libtiff-dev, libxml2-dev, libnexus0-dev,libfftw3-dev,libarmadillo8,libarmadillo-dev``` and dependencies
 * Install ```sudo apt-get install cmake libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
 
 ### CentOS
