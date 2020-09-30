@@ -13,7 +13,7 @@ In the first tab of the dialog (Figure 1), the following parameters can be set:
 [[figures/muhrecScreenShots/BBplugin_firstTAB.png]]
 _Figure 1: First tab of the configuration dialog for the BBLogNorm module._
 
-* _Averaging method_ allows to choose between different averaging method to be applied to stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
+* _Averaging method_ allows to choose between different averaging method to be applied to a stack of dark current, open beam and eventually BB images.<br/>  Methods available: ImageWeightedAverage, ImageAverage, ImageMedian, ImageMax, ImageMin, ImageSum  Default value: ImageWeightedAverage
 * _Referencing method_ triggers the execution of the -log. <br/> Methods available: LogNorm, Norm <br/> Default value: LogNorm
 * _BB option_ allows to choose different referencing options depending on the type of BB images. Options available: 
     * _noBB_: to be used when no BB images are available or needed. In this case no other parameters need to be configured and the referencing method is the same as the one available in the FullLogNorm module. 
