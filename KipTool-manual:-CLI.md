@@ -17,7 +17,7 @@ last  = 15   # index of the last data folder
 for idx in range(first,last+1) : 
     # define the file mask
     srcfilemask = "image:srcfilemask=<data path>\frame_{0:04}\slice_####.tif".format(idx)
-    dstpath     = "outimage::dstpath=<filtered data path>\frame_{0:04}\fslice_####.tif".format(idx)
+    dstpath     = "outimage::dstpath=<filtered data path>\frame_{0:04}\".format(idx)
 
     # you may also want to reformat the out file name "dstfilemask", do this in the same manner.
 
