@@ -1,5 +1,26 @@
-KipTool can also be operated from the command line. This is convenient when you want to process many images of the same type or to save memory when you work with large images. The CLI version doesn't have to save the original image for comparison as in the GUI. CLI processing requires that you have a process script file. The typical workflow is that you tune your processing using the GUI and then save the configuration to file. Once you have this file you can start KipTool with
+## The CLI interface
+KipTool can also be operated from the command line. This is convenient when you want to process many images of the same type or to save memory when you work with large images. The CLI version doesn't have to keep the original image for comparison as in the GUI. CLI processing requires that you have a process script file. The process script file is saved with the processed images or you can also get the last used settings in the folder ```.imagingtools``` in your home folder, e.g. ```/Users/<username>/.imagingtools```. The typical workflow is that you tune your processing using the GUI and then save the configuration to file. Once you have this file you can start KipTool with
 `kiptool -f <configfile.xml>`
 
+## 
+```python
+import os
+from subprocess import call
 
+kiptool = "<path to the kiptool folder>\\KipToolCLI.exe"
+cfgpath = "<path to config file>/kiptoolcfg.xml"
+
+first = 0    # index of first data folder 
+last  = 15   # index of the last data folder
+
+for idx in range(first,last+1) : 
+    # define the file mask
+    srcfilemask = "image:srcfilemask=<data path>\frame_{0:04}\slice_####.tif".format(idx)
+    dstpath     = "outimage::dstpath=<filtered data path>\frame_{0:04}\fslice_####.tif".format(idx)
+
+    # you may also want to reformat the out file name "dstfilemask", do this in the same manner.
+
+    # set file mask for the slices
+    call([kiptool, "-f", cfgpath, srcfilemask, dstpath])
+```
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-KipTool)
