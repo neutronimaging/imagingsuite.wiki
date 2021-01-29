@@ -2,7 +2,8 @@
 KipTool can also be operated from the command line. This is convenient when you want to process many images of the same type or to save memory when you work with large images. The CLI version doesn't have to keep the original image for comparison as in the GUI. CLI processing requires that you have a process script file. The process script file is saved with the processed images or you can also get the last used settings in the folder ```.imagingtools``` in your home folder, e.g. ```/Users/<username>/.imagingtools```. The typical workflow is that you tune your processing using the GUI and then save the configuration to file. Once you have this file you can start KipTool with
 `kiptool -f <configfile.xml>`
 
-## 
+## Invoking KipTool from a python script
+You can also call KipTool from a pythhon script. Just adapt the example below by replacing the placeholders between <...> in the script.
 ```python
 import os
 from subprocess import call
