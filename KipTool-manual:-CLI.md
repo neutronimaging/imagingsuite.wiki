@@ -11,13 +11,17 @@ from subprocess import call
 kiptool = "<path to the kiptool folder>\\KipToolCLI.exe"
 cfgpath = "<path to config file>/kiptoolcfg.xml"
 
+# Data paths
+srcdatapath = <full path to the data root folder>
+dstdatapath = <full path to the processed data root folder>
+
 first = 0    # index of first data folder 
 last  = 15   # index of the last data folder
 
 for idx in range(first,last+1) : 
     # define the file mask
-    srcfilemask = "image:srcfilemask=<data path>\frame_{0:04}\slice_####.tif".format(idx)
-    dstpath     = "outimage::dstpath=<filtered data path>\frame_{0:04}\".format(idx)
+    srcfilemask = "image:srcfilemask={0}\frame_{1:04}\slice_####.tif".format(srcdatapath,idx)
+    dstpath     = "outimage::dstpath={0}\frame_{1:04}\".format(dstdatapath,idx)
 
     # you may also want to reformat the out file name "dstfilemask", do this in the same manner.
 
