@@ -5,7 +5,7 @@
 * [Image Processing](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Image-processing)
 * [Save Data](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-How-to-save-data)
 * [Conversion Tools](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-Conversion-tools)
-* [Running from the command line](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-CLI)
+* [Running KipTool using scripts](https://github.com/neutronimaging/imagingsuite/wiki/KipTool-manual:-CLI)
 
 
 # Related publications
