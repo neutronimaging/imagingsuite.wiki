@@ -12,9 +12,10 @@ To build on linux, you need the following packages (ubuntu names):
 - libcfitsio-dev
 - libtiff-dev
 - libxml2-dev
-- libnexus0-dev
+- libnexus-dev
 - libfftw3-dev
-
+- libarmadillo-dev
+- libarmadillo9
 
 ## Windows
 Set the user environment variables 
