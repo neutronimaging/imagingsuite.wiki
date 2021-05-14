@@ -33,9 +33,9 @@ The Ubuntu install is currently under revision.
 There could be new parameters added to the configuration of each release, therefore it is recommended to start with a new project (file => new) when you update.
 
 If start-up problems persist you have to take the long trip:
-    * Delete the file CurrentRecon.xml from the folder \<home path\>/.imagingtools+
-    * Start muhrec
-    * Delete all processing modules and add them again. Browse for the dynamic library with preprocessing modules (mostly stdpreprocmodules etc., don't take the file with GUI in the filename)
-    * Press configure on the back projector and browse for the file stdbackproj.
-    * Select a back projector from the list.
-    * This should do the trick.
+- Delete the file CurrentRecon.xml from the folder ```<home folder>/.imagingtools```. This can also be done from MuhRec once it is started, in this case use the menu __Options__->__Remove currentRecon.xml__
+
+- Start muhrec
+- Start a new reconstruction using the menu __File__ -> __New__.
+
+This should do the trick.
