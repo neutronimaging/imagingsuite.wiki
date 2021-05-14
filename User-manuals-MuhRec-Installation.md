@@ -7,12 +7,18 @@ There is currently no installer that helps you so it requires a few manual steps
 * Locate the executable
 
 ## Installing on Windows
-    * <b>Windows</b> \<Muhrec folder\>/muhrec.exe <br />There may be some problems starting under windows:
+- The Muhrec executable is located in the main folder of the unzipped file.
+- It often makes sense to create a shortcut in a convenient location (main menu, desktop, etc).
 
-	*  If you get the error message that MSVCR110.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2012. Please download the 64-bit version of [Microsoft Visual C++ 2012 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=30679) from Microsoft and install.
-	*  If you get the error message that MSVCR120.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2013. Please download the 64-bit version of 
+
+### There may be some problems starting under windows:
+MuhRec requires the MSVC redistributables to run. These need to be installed separately to maintain their updates.
+
+If you get the error message that
+-  __MSVCR110.DLL is missing__. It indicates that you did not previously install the VC redistributable for Visual C++ 2012. Please download the 64-bit version of [Microsoft Visual C++ 2012 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=30679) from Microsoft and install.
+- __MSVCR120.DLL__ is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2013. Please download the 64-bit version of 
 [Microsoft Visual C++ 2013 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=40784) from Microsoft and install (unfortunately there is no direct link).
-	* If you get the error message that VCOMP140.DLL is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2015. Please download the 64-bit version of [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=53587) from Microsoft and install.
+- __VCOMP140.DLL__ is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2015. Please download the 64-bit version of [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=53587) from Microsoft and install.
 
 ## Installing on MacOS
 The muhrec.app is the executable. You can place it in the ```/Applications``` folder for system wide access.
