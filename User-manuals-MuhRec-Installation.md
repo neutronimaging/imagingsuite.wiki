@@ -12,13 +12,15 @@ There is currently no installer that helps you so it requires a few manual steps
 
 
 ### There may be some problems starting under windows:
-MuhRec requires the MSVC redistributables to run. These need to be installed separately to maintain their updates.
+MuhRec requires the [MSVC redistributable](https://support.microsoft.com/en-us/topic/the-latest-supported-visual-c-downloads-2647da03-1eea-4433-9aff-95f26a218cc0) to run. These need to be installed separately to maintain their updates.
 
 If you get the error message that
 -  __MSVCR110.DLL is missing__. It indicates that you did not previously install the VC redistributable for Visual C++ 2012. Please download the 64-bit version of [Microsoft Visual C++ 2012 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=30679) from Microsoft and install.
 - __MSVCR120.DLL__ is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2013. Please download the 64-bit version of 
 [Microsoft Visual C++ 2013 Redistributable](https://www.microsoft.com/en-US/download/details.aspx?id=40784) from Microsoft and install (unfortunately there is no direct link).
 - __VCOMP140.DLL__ is missing. It indicates that you did not previously install the VC redistributable for Visual C++ 2015. Please download the 64-bit version of [Microsoft Visual C++ 2015 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=53587) from Microsoft and install.
+
+These packages are also located in the [repository](https://github.com/neutronimaging/ExternalDependencies/tree/master/windows)
 
 ## Installing on MacOS
 The muhrec.app is the executable. You can place it in the ```/Applications``` folder for system wide access.
