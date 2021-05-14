@@ -24,7 +24,9 @@ If you get the error message that
 The muhrec.app is the executable. You can place it in the ```/Applications``` folder for system wide access.
 
 ## Installing on Ubuntu
-    * <b>Linux</b> \<Muhrec folder\>/muhrec is a script setting environment variables and call the application. 
+The Ubuntu install is currently under revision. 
+- ```Muhrec folder\>/muhrec ``` is a script setting environment variables and call the application. 
+- The file [.travis.yml]() contains a list of packages needed to build and run muhrec on ubuntu.
 
 # Starting problems
 There could be new parameters added to the configuration of each release, therefore it is recommended to start with a new project (file => new) when you update.
