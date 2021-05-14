@@ -26,7 +26,8 @@ The muhrec.app is the executable. You can place it in the ```/Applications``` fo
 ## Installing on Ubuntu
 The Ubuntu install is currently under revision. 
 - ```Muhrec folder\>/muhrec ``` is a script setting environment variables and call the application. 
-- The file [.travis.yml]() contains a list of packages needed to build and run muhrec on ubuntu.
+- It is recommended to copy the MuhRec folder into ```/opt/MuhRec```.
+- The file [.travis.yml](https://github.com/neutronimaging/imagingsuite/blob/master/.travis.yml) contains a list of packages needed to build and run muhrec on ubuntu.
 
 # Starting problems
 There could be new parameters added to the configuration of each release, therefore it is recommended to start with a new project (file => new) when you update.
