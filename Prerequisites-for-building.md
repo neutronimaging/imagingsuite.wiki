@@ -44,7 +44,8 @@ The Linux installation requires that you install the development tools with the 
         2. Install dependencies: ```sudo yum install hdf hdf-devel hdf5 hdf5-devel mxml mxml-devel```
         2. ```yum-config-manager --add-repo https://yum.isis.rl.ac.uk/rhel/7/x86_64```  (https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories)
         3. 
-    4. Install Qt
+    4. Install armadillo ```dnf --enablerepo=powertools install armadillo-devel``` 
+    5. Install Qt
         1. Install mesaGL: sudo yum install mesa-libGL-devel
         2. Install default Qt5 (5.9.2 for Centos 7.6): sudo yum install qt5-qtbase qt5-qtbase-devel qt-creator
 4. Set environment variables in ~/.bashrc
