@@ -32,7 +32,7 @@ The Linux installation requires that you install the development tools with the 
 3. Install following using sudo yum install
     1. Fftw3-devel
     2. Cfitsio + cfitsio-devel
-        1. Download latest epel-release rpm from http://download-ib01.fedoraproject.org/pub/epel/7/x86_64/
+        1. Download latest epel-release rpm from http://download-ib01.fedoraproject.org/pub/epel/7/x86_64/ or https://centos.pkgs.org/8/epel-x86_64/cfitsio-devel-3.47-1.el8.x86_64.rpm.html
         2. Install epel-release rpm: sudo rpm -Uvh epel-release*rpm
         3. Install cfitsio rpm package: sudo yum install cfitsio cfitsio-devel
         4. CentOS and Ubuntu stores the fits headers on different locations. This has to be handled in the QMake .pro files.
