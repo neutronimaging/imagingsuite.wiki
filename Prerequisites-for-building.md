@@ -38,12 +38,11 @@ The Linux installation requires that you install the development tools with the 
         4. CentOS and Ubuntu stores the fits headers on different locations. This has to be handled in the QMake .pro files.
             1. Determine which distro using the file /etc/os-release
             2. Add include path if distro is CentOS
-    1. Libtiff-devel
-    2. Libxml2-devel
+    1. ```sudo yum install libtiff-devel libxml2-devel```
     3. Libnexus0-devel
         1. ```sudo dnf --enablerepo=powertools install libaec-devel``` 
         2. Install dependencies: ```sudo yum install hdf hdf-devel hdf5 hdf5-devel mxml mxml-devel```
-        2. yum-config-manager --add-repo https://yum.isis.rl.ac.uk/rhel/7/x86_64 (https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories)
+        2. ```yum-config-manager --add-repo https://yum.isis.rl.ac.uk/rhel/7/x86_64```  (https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/6/html/deployment_guide/sec-managing_yum_repositories)
         3. 
     4. Install Qt
         1. Install mesaGL: sudo yum install mesa-libGL-devel
