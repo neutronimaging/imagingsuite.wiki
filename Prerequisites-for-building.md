@@ -26,6 +26,15 @@ The Linux installation requires that you install the development tools with the 
 * Install ```sudo apt-get install libcfitsio-dev libtiff-dev libxml2-dev libnexus1 libnexus-devlibfftw3-dev libarmadillo9 libarmadillo-dev``` and dependencies
 * Install ```sudo apt-get install cmake libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
 
+## Ubuntu 22.04 LTS
+The Linux installation requires that you install the development tools with the package manager of the distribution. Qt may be downloaded from their web site to get the latest version.
+
+* Install g++ compiler (```sudo apt-get install build-essential```)
+* Install git and cmake
+* Download and install the Qt environment, the one is in the distribution may be too old.
+* Install ```sudo apt-get install libcfitsio-dev libtiff-dev libxml2-dev libnexus1 libnexus-devlibfftw3-dev libarmadillo10 libarmadillo-dev``` and dependencies
+* Install ```sudo apt-get install cmake libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
+
 ### CentOS
 1. Install essentially everything needed for compilation: sudo yum -y groups install "Development Tools"
 2. Install scientific support: sudo yum -y groups install “Scientific support"
