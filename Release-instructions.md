@@ -23,7 +23,8 @@ Write release note for the application. The document is located in the applicati
 The note shall describe latest updates and fixed issues. In addition is should also mention known critical issues and provide a link to the GitHub issues. The release note will be added to the release upload. 
 Extracting detailed release info:
 1. The script `imagingsuite/build/loghistory.sh` lists all commits since a year back.
-2. Make a list of closed issues related to the application since the last release. <br/>
+2. ```git log --pretty=format:"%h - %an, %ar : %s" --since=2.years > ~/gitlog.txt```
+3. Make a list of closed issues related to the application since the last release. <br/>
     ```curl -i "https://api.github.com/repos/neutronimaging/imagingsuite/issues?state=closed"```
 
 
