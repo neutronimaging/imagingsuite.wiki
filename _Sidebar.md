@@ -7,6 +7,7 @@
 # Building and releasing
 * [Prerequisites](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building)
 * [Build instructions](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions)
+* [Build instructions (Windows)](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions-Windows)
 * [Release preparations](https://github.com/neutronimaging/imagingsuite/wiki/Release-instructions)
 
 # User manuals
