@@ -3,7 +3,7 @@ You need to install the following to be able to build the ImagingSuite on Window
 
 - git
 - Microsoft Visual studio 2019
-- Qt 6.2.x
+- Qt 6.2.x (greater versions will work, but I prefer the LTS version)
 - Anaconda
 
 __Note__: You must create accounts and log in to use Visual Studio and Qt. It is possibly also needed for anaconda.
