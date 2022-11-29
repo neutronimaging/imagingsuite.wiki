@@ -47,7 +47,7 @@ mkdir deployed
 - Prepare the build
 ```bash
 cd build-imagingsuite
-cmake ../imagingsuite 
+cmake ..\imagingsuite\ -DCMAKE_INSTALL_PREFIX=..\install
 cmake --build . --target install --config Release
 ```
 
