@@ -19,16 +19,15 @@ An alternative way to enter the projection data with a text file. The advantage
 of this approach is that you can use any filename and for each projection and
 you can specify the acquisition angle for each projection.
 The format of the file is
-
-* angle0 \<tab\> fileA.ext
-* angle1 \<tab\> fileB.ext
-*
-*
-*
-* angleN \<tab\> fileXYZ.ext
-
-The you use a text file to specify the projection data. You can use the file
-index numbers to select intervals in the file list. The first line in the file
+```
+angle0 \<tab\> fileA.ext
+angle1 \<tab\> fileB.ext
+.
+.
+.
+angleN \<tab\> fileXYZ.ext
+```
+Then you use a text file to specify the projection data. Valid extensions on the list file are '.txt','.lst', and '.csv'. You can use the file index numbers to select intervals in the file list. The first line in the file
 has index 1. Stepping does not work.
 
 
