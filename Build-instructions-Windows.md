@@ -1,0 +1,56 @@
+# Needed software and tools
+You need to install the following to be able to build the ImagingSuite on Windows using Qt6.2.x
+
+- git
+- Microsoft Visual studio 2019
+- Qt 6.2.x
+- Anaconda
+
+__Note__: You must create accounts and log in to use Visual Studio and Qt. It is possibly also needed for anaconda.
+
+# Set environment variables
+The deployment relies on the following environment variables
+- __WORKSPACE__ - the path to the folder with git repositories. E.g. WORKSPACE=E:\git
+- __QTBINPATH__ - the path to the Qt binaries for the used Qt versions. Eg. QTBINPATH=E:\Qt\6.2.4\msvc2019_64\bin
+
+# Clone the repositories
+All sources are stored in the github repository https://github.com/neutronimaging
+
+Use the git bash terminal to clone them:
+```bash
+cd <location of your repositories>
+$git clone https://github.com/neutronimaging/imagingsuite.git
+$git clone https://github.com/neutronimaging/ExternalDependencies.git
+$git clone https://github.com/neutronimaging/TestData.git
+$git clone https://github.com/neutronimaging/scripts.git
+```
+
+You could also clone
+- KipTool
+- nGITool
+- NIQAtool
+
+# Building
+- Open an MSVC Powershell terminal
+- Navigate to the location of you repositories
+- create some folders
+```bash
+mkdir build-imagingsuite
+mkdir install
+mkdir install\applications
+mkdir install\lib
+mkdir install\tests
+mkdir deployed
+```
+- Prepare the build
+```bash
+cd build-imagingsuite
+cmake ../imagingsuite 
+cmake --build . --target install --config Release
+```
+
+- Deploy the built binaries. Navigate to the sources folder
+```bash
+cd ../imagingsuite/deploy/win
+deploy_muhrec_cmake.bat
+```
