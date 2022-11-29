@@ -6,6 +6,8 @@ You need to install the following to be able to build the ImagingSuite on Window
 - Qt 6.2.x (greater versions will work, but I prefer the LTS version)
 - Anaconda
 
+You also need cmake, but it is provided by both Qt and Visual Studio, so you don't need to install it separately.
+
 __Note__: You must create accounts and log in to use Visual Studio and Qt. It is possibly also needed for anaconda.
 
 # Set environment variables
