@@ -52,5 +52,5 @@ cmake --build . --target install --config Release
 - Deploy the built binaries. Navigate to the sources folder
 ```bash
 cd ../imagingsuite/deploy/win
-deploy_muhrec_cmake.bat
+deploymuhrec_cmake.bat
 ```
