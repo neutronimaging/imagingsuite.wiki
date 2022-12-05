@@ -5,18 +5,19 @@ You need to install the following to be able to build the ImagingSuite on Window
 - Microsoft Visual studio 2019
 - Qt 6.2.x (greater versions will work, but I prefer the LTS version)
 - Anaconda
+- 7zip (for the packaging)
 
-You also need cmake, but it is provided by both Qt and Visual Studio, so you don't need to install it separately.
+You also need CMake, provided by both Qt and Visual Studio, so you don't need to install it separately.
 
-__Note__: You must create accounts and log in to use Visual Studio and Qt. It is possibly also needed for anaconda.
+__Note__: You must create accounts and log in to use Visual Studio and Qt. It is possibly also needed to use Anaconda.
 
 # Set environment variables
 The deployment relies on the following environment variables
-- __WORKSPACE__ - the path to the folder with git repositories. E.g. WORKSPACE=E:\git
-- __QTBINPATH__ - the path to the Qt binaries for the used Qt versions. Eg. QTBINPATH=E:\Qt\6.2.4\msvc2019_64\bin
+- __WORKSPACE__ - the path to the folder with git repositories. E.g., WORKSPACE=E:\git
+- __QTBINPATH__ - the path to the Qt binaries for the used Qt versions. E.g., QTBINPATH=E:\Qt\6.2.4\msvc2019_64\bin
 
 # Clone the repositories
-All sources are stored in the github repository https://github.com/neutronimaging
+All sources are stored in the GitHub repository https://github.com/neutronimaging.
 
 Use the git bash terminal to clone them:
 ```bash
@@ -34,7 +35,7 @@ You could also clone
 
 # Building
 - Open an MSVC Powershell terminal
-- Navigate to the location of you repositories
+- Navigate to the location of your repositories
 - create some folders
 ```bash
 mkdir build-imagingsuite
