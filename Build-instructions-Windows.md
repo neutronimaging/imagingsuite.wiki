@@ -52,7 +52,7 @@ cmake ..\imagingsuite\ -DCMAKE_INSTALL_PREFIX=..\install
 cmake --build . --target install --config Release
 ```
 
-- Deploy the built binaries. Navigate to the sources folder
+- Deploy the built binaries. Navigate to the sources folder. __Note__: You have to set the ```WORKSPACE``` variable to point to the right location for this script to work.
 ```bash
 cd ../imagingsuite/deploy/win
 deploymuhrec_cmake.bat
