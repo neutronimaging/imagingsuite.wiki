@@ -9,11 +9,14 @@ The main component needed to build the imagingsuite is the compiler Xcode (comma
 
 There are also some gnu libraries needed. They are best obtained through [MacPorts](https://www.macports.org/) that needs to be installed.
 
-   sudo port install libxml2<br/>
-   sudo port install tiff <br/>
-   sudo port install cfitsio<br/>
-   sudo port install fftw-3-single<br/>
-   sudo port install armadillo
+```bash
+sudo port install libxml2
+sudo port install tiff
+sudo port install cfitsio
+sudo port install fftw-3-single
+sudo port install armadillo
+sudo port install pybind11
+```
 
 The fftw-3-single library installs fftw3 as dependency 
 
