@@ -1,6 +1,6 @@
 To build the libraries and applications of the ImagingSuite, you will need:
-* A C++ compiler that can compile C++11 code
-* Qt 5.9 and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version. The Qt installation includes the IDE Qt Creator.<br />
+* A C++ compiler that can compile C++17 code
+* Qt 6.2.x and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version. The Qt installation includes the IDE Qt Creator.<br />
 
 Each operating system has its own set of tools and we will describe how to install them below.
 
@@ -24,7 +24,7 @@ The fftw-3-single library installs fftw3 as dependency
 The Linux installation requires that you install the development tools with the package manager of the distribution. Qt may be downloaded from their web site to get the latest version.
 
 * Install g++ compiler (sudo apt-get install build-essential)
-* Install git and cmake
+* Install git, cmake, ninja
 * Download and install the Qt environment, the one is in the distribution may be too old.
 * Install ```sudo apt-get install libcfitsio-dev libtiff-dev libxml2-dev libnexus1 libnexus-devlibfftw3-dev libarmadillo9 libarmadillo-dev``` and dependencies
 * Install ```sudo apt-get install cmake libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew1.5 libglew1.5-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
@@ -33,8 +33,8 @@ The Linux installation requires that you install the development tools with the 
 The Linux installation requires that you install the development tools with the package manager of the distribution. Qt may be downloaded from their web site to get the latest version.
 
 * Install g++ compiler (```sudo apt-get install build-essential```)
-* Install git and cmake
-* Download and install the Qt environment, the one is in the distribution may be too old.
+* Install git, cmake, and ninja
+* Download and install the Qt environment, the one provided by the distribution may be too old.
 * Install ```sudo apt-get install libcfitsio-dev libtiff-dev libxml2-dev libnexus1 libnexus-devlibfftw3-dev libarmadillo10 libarmadillo-dev``` and dependencies
 * Install ```sudo apt-get install cmake libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
 
@@ -59,8 +59,8 @@ The Linux installation requires that you install the development tools with the 
     4. Install armadillo ```dnf --enablerepo=powertools install armadillo-devel``` 
     5. Install Qt
         1. Install mesaGL: sudo yum install mesa-libGL-devel
-        2. Install default Qt5 (5.9.2 for Centos 7.6): sudo yum install qt5-qtbase qt5-qtbase-devel qt-creator
-4. Set environment variables in ~/.bashrc
+        2. Install Qt6.2.x  ( Old: sudo yum install qt5-qtbase qt5-qtbase-devel qt-creator)
+4. Set environment variables in ~/.bashrc (_need update_)
     1. export WORKSPACE=/home/"your account"/git
     2. export QTBINPATH=/usr/lib64/qt5/bin/ (this is the default CentOS location for Qt)
 
