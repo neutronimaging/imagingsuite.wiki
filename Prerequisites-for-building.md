@@ -19,6 +19,19 @@ sudo port install pybind11
 ```
 
 The fftw-3-single library installs fftw3 as dependency 
+
+### Install NeXus
+NeXus can be tricky to get running on MacOS. The best way seems to be to compile locally and install on the default path.
+```bash
+mkdir build
+cd build
+cmake ../code-4.4.2 -DENABLE_HDF5=1 -DENABLE_CXX=1  -DCMAKE_BUILD_TYPE=Release  
+cmake --build . --target install
+```
+
+Install tries to copy the files to ```/usr/local``` in the subfolders lib, share, and include.
+
+
 ## Linux
 
 ### Ubuntu 20.04 LTS
