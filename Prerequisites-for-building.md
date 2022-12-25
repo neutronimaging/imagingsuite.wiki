@@ -9,6 +9,17 @@ The main component needed to build the imagingsuite is the compiler Xcode (comma
 
 There are also some gnu libraries needed. They are best obtained through [MacPorts](https://www.macports.org/) that needs to be installed.
 
+### Install using HomeBrew
+The new way, recommended
+```bash
+brew install cmake
+brew install armadillo
+brew install FFTW
+brew install pybind11
+brew install cfitsio
+```
+### Install using MacPorts
+The former way, now deprecated
 ```bash
 sudo port install libxml2
 sudo port install tiff
