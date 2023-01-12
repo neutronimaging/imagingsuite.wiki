@@ -37,9 +37,25 @@ Building in Qt Creator is best done by creating a session including the required
 # Build with scripts
 The build scripts in the folder imagingsuite/builds are set up to build all projects from scratch. You can use it directly after cloning the repository. You can either call each build script individually or the build_all.sh which builds all projects at once. Build all has the advantage that the component are built in the correct order. The build takes about 5 minutes to complete, this may vary depending on your computer.
 
-```cmake ..\imagingsuite\ -G="Visual Studio 16 2019" -DCMAKE_PREFIX_PATH=C:\Qt\6.2.2\msvc2019_64\lib\cmake\ -DCMAKE_INSTALL_PREFIX="../install/"``` 
+```bash
+cmake ..\imagingsuite\ -G="Visual Studio 16 2019" -DCMAKE_PREFIX_PATH=C:\Qt\6.2.2\msvc2019_64\lib\cmake\ -DCMAKE_INSTALL_PREFIX="../install/" 
+cmake --build . --config Release
+```
 
-```cmake --build . --config Release```
+## Build with conan
+
+```bash
+mkdir build-imagingsuite
+cd build-imagingsuite
+
+conan install ..\imagingsuite\ --profile ..\imagingsuite\profiles\windows_msvc_16_release
+activate.bat
+C:\Qt\Tools\CMake_64\bin\cmake.exe ..\imagingsuite\ -DCMAKE_BUILD_TYPE=Release
+C:\Qt\Tools\CMake_64\bin\cmake.exe --build . --config Release
+
+deactivate.bat
+```
+
 
 # Deployment 
 Locate the deployment scripts for each application in the applications folder. The script will bundle prepare the binaries for distribution. 
