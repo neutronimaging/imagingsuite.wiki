@@ -51,7 +51,7 @@ cd build-imagingsuite
 conan install ..\imagingsuite\ --profile ..\imagingsuite\profiles\windows_msvc_16_release
 activate.bat
 C:\Qt\Tools\CMake_64\bin\cmake.exe ..\imagingsuite\ -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=C:\Qt\6.2.2\msvc2019_64\lib\cmake\ -DCMAKE_INSTALL_PREFIX="../install/"
-C:\Qt\Tools\CMake_64\bin\cmake.exe --build . --config Release
+C:\Qt\Tools\CMake_64\bin\cmake.exe --build . --config Release --target install
 
 deactivate.bat
 ```
