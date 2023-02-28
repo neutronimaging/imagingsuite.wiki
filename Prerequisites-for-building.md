@@ -58,10 +58,11 @@ The Linux installation requires that you install the development tools with the 
 The Linux installation requires you to install the development tools with the distribution package manager. Qt may be downloaded from their website to get the latest version.
 
 * Install g++ compiler (```sudo apt-get install build-essential```)
-* Install git, CMake, and ninja
+* Install git, CMake, and ninja ```sudo apt-get install cmake git ninja``
 * Download and install the Qt environment; the one provided by the distribution may be too old.
 * Install ```sudo apt-get install libcfitsio-dev libtiff-dev libxml2-dev libnexus1 libnexus-dev libfftw3-dev libarmadillo10 libarmadillo-dev pybind11-dev``` and dependencies
-* Install ```sudo apt-get install cmake libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
+* Install ```sudo apt-get install libx11-dev xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3```
+
 
 ### CentOS 8.x
 1. Install essentially everything needed for compilation: sudo yum -y groups install "Development Tools"
