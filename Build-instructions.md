@@ -41,6 +41,9 @@ The build scripts in the folder imagingsuite/builds are set up to build all proj
 cmake ..\imagingsuite\ -G="Visual Studio 16 2019" -DCMAKE_PREFIX_PATH=C:\Qt\6.2.2\msvc2019_64\lib\cmake\ -DCMAKE_INSTALL_PREFIX="../install/" 
 cmake --build . --config Release
 ```
+## Build on Ubuntu
+```~/Qt/Tools/CMake/bin/cmake ../imagingsuite/ -DCMAKE_INSTALL_PREFIX=../install -DPYTHON_LIBRARY=/home/kaestner/anaconda3/lib/libpython3.9.so -DPYTHON_INCLUDE_DIR=/home/kaestner/anaconda3/include/python3.9m -DPYTHON_EXECUTABLE=/home/kaestner/anaconda3/bin/python -DCMAKE_PREFIX_PATH=~/Qt/6.2.4/gcc_64 -G="Ninja"```
+
 
 ## Build with conan
 
