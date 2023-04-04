@@ -50,7 +50,7 @@ mkdir deployed
 - Prepare the build
 ```bash
 cd build-imagingsuite
-conan install ..\imagingsuite\ --profile ..\KipTool\profiles\windows_msvc_16_release
+conan install ..\imagingsuite\ --profile ..\imagingsuite\profiles\windows_msvc_16_release
 activate.bat
 cmake ..\imagingsuite\ -DCMAKE_INSTALL_PREFIX=..\install
 cmake --build . --target install --config Release
