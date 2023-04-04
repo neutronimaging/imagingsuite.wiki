@@ -46,8 +46,11 @@ mkdir build-imagingsuite install deployed
 The imaging suite is built using cmake for the build configuration. This is a tool that can be installed separately, but here we will use the cmake provided by Qt. This has the advantage that Qt dependencies are found automatically during the build. 
 The first step is to configure the build by referencing the CMakeLists.txt file in the root of the imagingsuite folder:
 ```bash
-ls
+cmake ../imagingsuite -GNinja -DCMAKE_INSTALL_PREFIX=../install -DDYNAMIC_LIB=ON -DCMAKE_PREFIX_PATH=<path to Qt installation>/Qt/6.2.4/macos
 ```
+The Qt version must be updated to your version.
+
+
 Here, we used _ninja_ as build tool. This is a much faster build tool than the default _make_. Once the configuration finishes successfully we are ready to start the build
 ```bash
 ls
