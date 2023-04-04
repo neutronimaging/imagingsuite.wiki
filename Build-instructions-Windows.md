@@ -54,6 +54,11 @@ cd build-imagingsuite
 conan install ..\imagingsuite\ --profile ..\imagingsuite\profiles\windows_msvc_16_release
 activate.bat
 ```
+After the build is completed, you should also deactivate the conan environment by typing:
+```bash
+deactivate.bat
+```
+
 ## Run cmake 
 ```bash
 cmake ..\imagingsuite\ -DCMAKE_INSTALL_PREFIX=..\install
