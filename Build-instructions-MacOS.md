@@ -58,6 +58,15 @@ cmake --build . --target install
 
 The resulting build artefacts are now copied to the folder ```<WORKSPACE>/install```
 
+## Run unit tests
+There is a collection of unit tests for the imagingsuite modules. These can be run using ```ctest```.
+Go to the root of the build folder (```<WORKSPACE>/build-imagingsuite``` is you used the same folders as in the instructions) and type
+```bash
+ctest
+``` 
+
+The tests depend on data from the TestData repository.
+
 # Deployment 
 The cmake-build creates the binaries for the application and their supporting libraries, but they can't be used as built. First you have to run a deployment script that copies additional dependencies and creates the correct paths for each lib and application. 
 The muhrec deployment script is located in 
