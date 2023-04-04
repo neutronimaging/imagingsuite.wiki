@@ -1,4 +1,25 @@
 # Prerequisites 
+To build the libraries and applications of the ImagingSuite, you will need:
+* A C++ compiler that can compile C++17 code
+* Qt 6.2.x and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version. The Qt installation includes the IDE Qt Creator.<br />
+
+Each operating system has its own set of tools and we will describe how to install them below.
+
+## MacOS
+The main component needed to build the imagingsuite is the compiler Xcode (command line tools). It can be downloaded on [Xcode](https://developer.apple.com/download/) or on AppStore.
+
+There are also some gnu libraries needed. They are best obtained through [MacPorts](https://www.macports.org/) that needs to be installed.
+
+### Install using HomeBrew
+The new way, recommended
+```bash
+brew install cmake
+brew install armadillo
+brew install FFTW
+brew install pybind11
+brew install cfitsio
+```
+
 Set the environment variables on MacOS. This best done in the file ```~/.zshrc```: 
 - WORKSPACE to the location of your git root folder e.g. ~/git
 - QTBINPATH to the bin folder of your Qt installation
