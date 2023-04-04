@@ -68,7 +68,9 @@ The cmake configuration may need additional parameters to find the correct compi
 ```bash
 C:\Qt\Tools\CMake_64\bin\cmake.exe ..\imagingsuite\ -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=C:\Qt\6.2.2\msvc2019_64\lib\cmake\ -DCMAKE_INSTALL_PREFIX="../install/" -DCMAKE_MODULE_PATH="c:/Users/ander/source/repos/build-imagingsuite
 ```
-I prefer to use the cmake from Qt as it is better prepared for Qt dependencies.
+You may also have to specify which compiler you use. This is done by adding the argument ```-G="Visual Studio 16 2019"```.
+
+__Note__: I prefer to use the cmake from Qt as it is better prepared for Qt dependencies.
 
 ## Deploy the built binaries. 
 Navigate to the sources folder. __Note__: You have to set the ```WORKSPACE``` environment variable to point to the right location for this script to work.
