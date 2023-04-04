@@ -1,17 +1,19 @@
 # Prerequisites 
+
+## Tools to install
 To build the libraries and applications of the ImagingSuite, you will need:
-* A C++ compiler that can compile C++17 code
-* Qt 6.2.x and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version. The Qt installation includes the IDE Qt Creator.<br />
+* A C++ compiler that can compile C++17 code. The main component needed to build the imagingsuite is the compiler Xcode (command line tools). It can be downloaded on [Xcode](https://developer.apple.com/download/) or on AppStore.
+* Qt 6.2.x and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version. The Qt installation includes the IDE Qt Creator.  
 
-Each operating system has its own set of tools and we will describe how to install them below.
+Set the environment variables on MacOS. This best done in the file ```~/.zshrc```: 
+- WORKSPACE to the location of your git root folder e.g. ~/git
+- QTBINPATH to the bin folder of your Qt installation
 
-## MacOS
-The main component needed to build the imagingsuite is the compiler Xcode (command line tools). It can be downloaded on [Xcode](https://developer.apple.com/download/) or on AppStore.
+These variables will be used by build and deployment scripts to find build tools for the used Qt distribution. By using these variables there is no need to locally modify the build scripts.
 
-There are also some gnu libraries needed. They are best obtained through [MacPorts](https://www.macports.org/) that needs to be installed.
-
-### Install using HomeBrew
-The new way, recommended
+## Installing dependencies
+### Packet manager
+The imaging suite also needs a collection of gnu dependencies. These are best installed using [Homebrew](https://brew.sh/). 
 ```bash
 brew install cmake
 brew install armadillo
@@ -19,17 +21,17 @@ brew install FFTW
 brew install pybind11
 brew install cfitsio
 ```
+### Install NeXus
+NeXus is a library to read and write files in the HDF5-based format.
+It can be tricky to get running on MacOS. The best way seems to be to compile locally and install on the default path.
+```bash
+mkdir build
+cd build
+cmake ../code-4.4.2 -DENABLE_HDF5=1 -DENABLE_CXX=1  -DCMAKE_BUILD_TYPE=Release  
+cmake --build . --target install
+```
 
-Set the environment variables on MacOS. This best done in the file ```~/.zshrc```: 
-- WORKSPACE to the location of your git root folder e.g. ~/git
-- QTBINPATH to the bin folder of your Qt installation
-
-This variable will be used by build and deployment scripts to find build tools for the used Qt distribution. By using this variable there is no need to locally modify the build scripts.
-
-# Installing dependencies
-## Packet manager
-The imaging suite is based on a collection of dependencies. These are best installed using [Homebrew](https://brew.sh/). 
-
+Install tries to copy the files to ```/usr/local``` in the subfolders lib, share, and include. So, you may need to used ```sudo``` for the installation.
 
 # Building
 
