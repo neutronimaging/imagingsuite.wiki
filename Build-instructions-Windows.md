@@ -36,6 +36,7 @@ $git clone https://github.com/neutronimaging/NIQAtool.git
 ```
 
 # Building
+## Create needed folders for the build
 - Open a Powershell terminal
 - Navigate to the location of your repositories
 - Create some folders
@@ -47,11 +48,14 @@ mkdir install\lib
 mkdir install\tests
 mkdir deployed
 ```
-- Prepare the build
+## Prepare the build
 ```bash
 cd build-imagingsuite
 conan install ..\imagingsuite\ --profile ..\imagingsuite\profiles\windows_msvc_16_release
 activate.bat
+```
+## Run cmake 
+```bash
 cmake ..\imagingsuite\ -DCMAKE_INSTALL_PREFIX=..\install
 cmake --build . --target install --config Release
 ```
@@ -61,7 +65,8 @@ C:\Qt\Tools\CMake_64\bin\cmake.exe ..\imagingsuite\ -DCMAKE_BUILD_TYPE=Release -
 ```
 I prefer to use the cmake from Qt as it is better prepared for Qt dependencies.
 
-- Deploy the built binaries. Navigate to the sources folder. __Note__: You have to set the ```WORKSPACE``` environment variable to point to the right location for this script to work.
+## Deploy the built binaries. 
+Navigate to the sources folder. __Note__: You have to set the ```WORKSPACE``` environment variable to point to the right location for this script to work.
 ```bash
 cd ../imagingsuite/deploy/win
 deploymuhrec_cmake.bat
