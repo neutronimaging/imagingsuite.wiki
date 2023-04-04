@@ -23,4 +23,6 @@ git clone https://github.com/neutronimaging/TestData.git
 ```
 
 # Platform specific build instructions
-
+* [Build instructions for Windows](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions-Windows)
+* [Build instructions for MacOS](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions-MacOS)
+* [Build instructions for Liunx](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions-Linux)
