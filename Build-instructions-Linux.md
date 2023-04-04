@@ -43,11 +43,11 @@ cmake --build . --target install
 
 The resulting build artefacts are now copied to the folder ```<WORKSPACE>/install```
 
-## Build with conan
-
-# Deployment 
-The cmake-build creates the binaries for the application and their supporting libraries, but they can't be used as built. First you have to run a deployment script that copies additional dependencies and creates the correct paths for each lib and application. 
+# Deployment <under development>
+The cmake-build creates the binaries for the application and they're supporting libraries, but they can't be used as built. First you have to run a deployment script that copies additional dependencies and creates the correct paths for each lib and application. 
 The muhrec deployment script is located in 
 ```bash
 <WORKSPACE>/imagingsuite/deploy/linux/deploymuhrec_ubuntu_withQT.sh
 ```
+
+The linux deployment scripts are still under development. Since Ubuntu 22.04 it is required to set the RPATH variables correctly. This still needs to be fixed.
