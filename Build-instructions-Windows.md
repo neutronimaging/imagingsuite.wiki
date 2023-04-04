@@ -30,16 +30,15 @@ $git clone https://github.com/neutronimaging/scripts.git
 
 You could also clone
 ```bash
-$git clone https://github.com/neutronimaging/imagingsuite.git
-$git clone https://github.com/neutronimaging/imagingsuite.git
-- KipTool
-- nGITool
-- NIQAtool
+$git clone https://github.com/neutronimaging/KipTool.git
+$git clone https://github.com/neutronimaging/nGITool.git
+$git clone https://github.com/neutronimaging/NIQAtool.git
+```
 
 # Building
-- Open an MSVC Powershell terminal
+- Open a Powershell terminal
 - Navigate to the location of your repositories
-- create some folders
+- Create some folders
 ```bash
 mkdir build-imagingsuite
 mkdir install
@@ -52,12 +51,17 @@ mkdir deployed
 ```bash
 cd build-imagingsuite
 conan install ..\imagingsuite\ --profile ..\KipTool\profiles\windows_msvc_16_release
-activate
+activate.bat
 cmake ..\imagingsuite\ -DCMAKE_INSTALL_PREFIX=..\install
 cmake --build . --target install --config Release
 ```
+The cmake configuration may need additional parameters to find the correct compiler, Qt, and python. Then the configuration call turns into
+```bash
+C:\Qt\Tools\CMake_64\bin\cmake.exe ..\imagingsuite\ -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=C:\Qt\6.2.2\msvc2019_64\lib\cmake\ -DCMAKE_INSTALL_PREFIX="../install/" -DCMAKE_MODULE_PATH="c:/Users/ander/source/repos/build-imagingsuite
+```
+I prefer to use the cmake from Qt as it is better prepared for Qt dependencies.
 
-- Deploy the built binaries. Navigate to the sources folder. __Note__: You have to set the ```WORKSPACE``` variable to point to the right location for this script to work.
+- Deploy the built binaries. Navigate to the sources folder. __Note__: You have to set the ```WORKSPACE``` environment variable to point to the right location for this script to work.
 ```bash
 cd ../imagingsuite/deploy/win
 deploymuhrec_cmake.bat
