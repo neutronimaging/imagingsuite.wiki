@@ -56,8 +56,13 @@ ls
 
 # Deployment 
 The cmake-build creates the binaries for the application and their supporting libraries, but they can't be used as built. First you have to run a deployment script that copies additional dependencies and creates the correct paths for each lib and application. 
-The muhrec deployment script is located in ```<repos workspace>/imagingsuite/mac/deploy_imageviewer_mac_arm64.sh```. This script senses the CPU-type on the current system and copies the needed files.
+The muhrec deployment script is located in 
+```bash 
+<repos workspace>/imagingsuite/mac/deploy_muhrec_mac_arm64.sh
+<repos workspace>/imagingsuite/mac/deploy_imageviewer_mac_arm64.sh
+``` 
+These scripts sense the CPU-type on the current system and copies the needed files.
 
-The deployed obtains a dummy-signature using code sign. This makes it possible to run the application on any mac.
+The deployed app bundles obtain a dummy-signature using code sign. This makes it possible to run the application on any mac.
 
 The deployment script copies the complete app bundle to the folder ```<repos workspace>/deployed``` as app bundles and also as .dmg file for distribution. 
