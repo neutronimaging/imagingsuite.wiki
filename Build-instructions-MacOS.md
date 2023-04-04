@@ -35,6 +35,24 @@ Set the environment variables on MacOS. This best done in the file ```~/.zshrc``
 These variables will be used by build and deployment scripts to find build tools for the used Qt distribution. By using these variables there is no need to locally modify the build scripts.
 
 # Building
+## Create folder structure
+Navigate to the repos root ```<WORKSPACE>``` and create the folders needed for build and deployment.
+```bash
+cd <WORKSPACE>
+mkdir build-imagingsuite install deployed
+```
+
+## Start the build
+The imaging suite is built using cmake for the build configuration. This is a tool that can be installed separately, but here we will use the cmake provided by Qt. This has the advantage that Qt dependencies are found automatically during the build. 
+The first step is to configure the build by referencing the CMakeLists.txt file in the root of the imagingsuite folder:
+```bash
+ls
+```
+Here, we used _ninja_ as build tool. This is a much faster build tool than the default _make_. Once the configuration finishes successfully we are ready to start the build
+```bash
+ls
+```
+
 
 # Deployment 
 The cmake-build creates the binaries for the application and their supporting libraries, but they can't be used as built. First you have to run a deployment script that copies additional dependencies and creates the correct paths for each lib and application. 
