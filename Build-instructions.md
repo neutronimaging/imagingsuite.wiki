@@ -1,4 +1,6 @@
 Building imagingsuite requires the following steps
+# Prerequisites
+Make sure that you have installed [all need tools and environments](https://github.com/neutronimaging/imagingsuite/wiki/Prerequisites-for-building)
 
 # Clone repositories
 Navigate to the root folder for your local repositories and clone the following repositories from https://github.com/neutronimaging :
