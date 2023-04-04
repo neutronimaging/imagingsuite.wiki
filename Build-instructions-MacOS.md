@@ -40,6 +40,7 @@ Navigate to the repos root ```<WORKSPACE>``` and create the folders needed for b
 ```bash
 cd <WORKSPACE>
 mkdir build-imagingsuite install deployed
+cd build-imagingsuite
 ```
 
 ## Start the build
