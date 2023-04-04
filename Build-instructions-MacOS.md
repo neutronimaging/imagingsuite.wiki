@@ -48,14 +48,14 @@ The first step is to configure the build by referencing the CMakeLists.txt file 
 ```bash
 cmake ../imagingsuite -GNinja -DCMAKE_INSTALL_PREFIX=../install -DDYNAMIC_LIB=ON -DCMAKE_PREFIX_PATH=<path to Qt installation>/Qt/6.2.4/macos
 ```
-The Qt version must be updated to your version.
+The Qt version must be updated to your version. Here, we used _ninja_ as build tool. This is a much faster build tool than the default _make_. 
 
-
-Here, we used _ninja_ as build tool. This is a much faster build tool than the default _make_. Once the configuration finishes successfully we are ready to start the build
+Once the configuration finishes successfully we are ready to start the build
 ```bash
-ls
+cmake --build . --target install
 ```
 
+The resulting build artefacts are now copied to the folder ```<WORKSPACE>/install```
 
 # Deployment 
 The cmake-build creates the binaries for the application and their supporting libraries, but they can't be used as built. First you have to run a deployment script that copies additional dependencies and creates the correct paths for each lib and application. 
