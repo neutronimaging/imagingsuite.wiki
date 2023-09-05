@@ -56,7 +56,12 @@ The muhrec deployment script is located in
 ```bash
 <WORKSPACE>/imagingsuite/deploy/linux/deploymuhrec_ubuntu_withQT.sh
 ```
-The python bindings are 
+The python bindings are deployed using the following script. But it is good clone the python utility repository before doing so.
+```bash
+cd <WORKSPACE>
+git clone https://github.com/neutronimaging/scripts.git
+```
+This repository provides useful functions for reading data and some processing.
 ```bash
 <WORKSPACE>/imagingsuite/deploy/linux/deploy_pythonbindings_ubuntu.sh
 ```
