@@ -14,7 +14,7 @@ To build on linux, you need the following packages (ubuntu names):
 ## Anaconda dependencies
 These dependencies are needed to use the python bindings.
 ```
-conda install cmake ninja
+conda install cmake ninja pybind11
 ```
 
 ## Environment variables
