@@ -17,6 +17,12 @@ The ExternalDependiences repository contains headers and binaries from libraries
 ```bash
 git clone https://github.com/neutronimaging/ExternalDependencies.git
 ```
+## scripts
+The python bindings are deployed including the following collection of scripts. 
+```bash
+git clone https://github.com/neutronimaging/scripts.git
+```
+This repository provides useful functions for reading data and some processing.
 
 ## TestData
 The TestData repository is a collection of data used by unit tests
