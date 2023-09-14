@@ -46,9 +46,8 @@ The muhrec deployment script is located in
 ```bash
 <WORKSPACE>/imagingsuite/deploy/linux/deploymuhrec_ubuntu_withQT.sh
 ```
-
+and for the python bindings:
 ```bash
 <WORKSPACE>/imagingsuite/deploy/linux/deploy_pythonbindings_ubuntu.sh
 ```
 
-The linux deployment scripts are still under development. Since Ubuntu 22.04 it is required to set the RPATH variables correctly. This still needs to be fixed.
