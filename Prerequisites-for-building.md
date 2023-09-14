@@ -1,6 +1,6 @@
 To build the libraries and applications of the ImagingSuite, you will need:
 * A C++ compiler that can compile C++17 code
-* Qt 6.2.x and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version. The Qt installation includes the IDE Qt Creator.<br />
+* Qt 6.2.x and newer. [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version of the _Qt Online installer_. The Qt installation includes the IDE Qt Creator.<br />
 
 Each operating system has its own set of tools and we will describe how to install them below.
 
