@@ -26,7 +26,7 @@ cd build-imagingsuite
 
 ## Start the build
 The imaging suite is built using cmake for the build configuration. This is a tool that can be installed separately, but here we will use the cmake provided by Qt. This has the advantage that Qt dependencies are found automatically during the build. The first step is to configure the build by referencing the CMakeLists.txt file in the root of the imagingsuite folder:
-```~/Qt/Tools/CMake/bin/cmake ../imagingsuite/ -DCMAKE_INSTALL_PREFIX=../install -DPYTHON_LIBRARY=<anaconda path>/anaconda3/lib/libpython3.9.so -DPYTHON_INCLUDE_DIR=<anaconda path>/anaconda3/include/python3.9m -DPYTHON_EXECUTABLE=<anaconda path>/anaconda3/bin/python -DCMAKE_PREFIX_PATH=~/Qt/6.2.4/gcc_64 -G="Ninja"```
+```~/Qt/Tools/CMake/bin/cmake ../imagingsuite/ -DCMAKE_INSTALL_PREFIX=../install -DPYTHON_LIBRARY=<anaconda path>/anaconda3/lib/libpython3.9.so -DPYTHON_INCLUDE_DIR=<anaconda path>/anaconda3/include/python3.9 -DPYTHON_EXECUTABLE=<anaconda path>/anaconda3/bin/python -DCMAKE_PREFIX_PATH=~/Qt/6.2.4/gcc_64 -G="Ninja"```
 
 Here, we used _ninja_ as build tool. This is a much faster build tool than the default _make_. 
  
