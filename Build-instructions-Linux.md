@@ -1,5 +1,5 @@
 # Prerequisites 
-Install the build environment and libraries described on 
+Install the build environment and libraries described on [prerequisites](Prerequisites_for_building)
 
 ## Anaconda dependencies
 These dependencies are needed to use the python bindings.
