@@ -53,4 +53,68 @@ for i in range(firstframe,lastframe) :
 
 This script assumes that you have a well configured Recon.xml file and that the data is acquired as a long sequence, e.g. a time series of CTs.
 
+## Parameter list
+### User information
+#### ```userinformation:operator```
+#### ```userinformation:instrument```
+#### ```userinformation:projectnumber```
+#### ```userinformation:sample```
+#### ```userinformation:comment```
+
+### System
+#### ```system:memory```
+#### ```system:loglevel```
+#### ```system:validate```
+#### ```system:maxthreads```
+#### ```system:threadmethod```
+
+### Projections
+#### ```projections:dims```
+#### ```projections:resolution```
+#### ```projections:binning```
+#### ```projections:margin```
+#### ```projections:firstindex```
+#### ```projections:lastindex```
+#### ```projections:projectionstep```
+#### ```projections:repeatline```
+#### ```projections:scantype```
+#### ```projections:center```
+#### ```projections:translation```
+#### ```projections:tiltangle```
+#### ```projections:tiltpivot```
+#### ```projections:correcttilt```
+#### ```projections:filemask```
+#### ```projections:path```
+#### ```projections:referencepath```
+#### ```projections:obfilemask```
+#### ```projections:obfirstindex```
+#### ```projections:obcount```
+#### ```projections:dcfilemask```
+#### ```projections:dcfirstindex```
+#### ```projections:dccount```
+#### ```projections:roi```
+#### ```projections:projroi```
+#### ```projections:doseroi```
+#### ```projections:scanarc```
+#### ```projections:rotate```
+#### ```projections:flip```
+#### ```projections:direction```
+#### ```projections:sod```
+#### ```projections:sdd```
+#### ```projections:pPoint```
+#### ```projections:skiplistmode```
+
+### Matrix
+#### ```matrix:rotation```
+#### ```matrix:serialize```
+#### ```matrix:path```
+#### ```matrix:matrixname```
+#### ```matrix:filetype```
+#### ```matrix:firstindex```
+#### ```matrix:grayinterval```
+#### ```matrix:useroi```
+#### ```matrix:roi```
+
+
+
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
