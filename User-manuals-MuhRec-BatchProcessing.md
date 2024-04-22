@@ -77,8 +77,38 @@ There is a [list of arguments](https://github.com/neutronimaging/imagingsuite/wi
 ]
 ```
 ## Starting the batch processing
+The batch_runner script runs a set of reconstruction batches using MuhRec. The batches are specified in a JSON file using the format described above.
 
+### Usage 
+To run the batch_runner, you need a terminal window with an available Python installation.  
+
+```bash
+python batch_runner.py [-h] [-b BATCHFILE] [-m MUHRECPATH]
+```
+#### Options
+|Short | Long| Description|
+|:---|:---|:---|
+| -h | --help | Show a help message and exit |
+| -b BATCHFILE | --batchfile BATCHFILE | A JSON file with batch descriptions.|
+| -m MUHRECPATH | --muhrecpath MUHRECPATH | Path to the muhrec executable.|
 
 ## Generate a batches from longer series
+Prepares a set of reconstruction batches for the batch_runner. The batches are created from a longer series of projections like a golden ratio or a multiple-turn scan. The script produces batches with a given number of projections. 
+This script reduces the risk of typing error while creating the batch file for series.
+ 
+### Usage
 
+```bash 
+python goldenbatch.py [-h] [-t TEMPLATE] [-s STEP] [-f FIRST] [-l LAST] [-o OUTPUT]
+```
+
+#### Options
+|Short | Long| Description|
+|:---|:---|:---|
+| -h | --help | Show a help message and exit|
+| -t TEMPLATE | --template TEMPLATE | A json file with batch descriptions. The first batch will be used as template for the generated sequence |
+| -s STEP | --step STEP | Number of projections to reconstruct in a batch.|
+| -f FIRST | --first FIRST | The index of the first projection. |
+| -l LAST | --last LAST | The index of the last projection. |
+| -o OUTPUT | --output OUTPUT | The name of the produced batch file. |
 
