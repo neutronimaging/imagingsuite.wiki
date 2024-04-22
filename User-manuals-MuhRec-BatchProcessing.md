@@ -30,6 +30,8 @@ The batches to process are described in a _json_ formatted file with the followi
 
 As you can see a list of entries and it is important to use the opening and closing brackets ```[...]``` and each batch block must be separated by commas ```,```.
 
+The arguments override the parameters in the ```reconconfig.xml``` file. There is a [list of arguments](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-CLI#parameter-list) on the CLI operation manual page. 
+
 ### The elements of a batch file
 #### ```name```
 The name element is only a label to describe the current batch. The value can be anything.
