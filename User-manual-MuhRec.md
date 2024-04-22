@@ -11,6 +11,7 @@
     * [Tilt correction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-Tilt)
     * [Spatio-temporal tomography](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-SpatioTemporal)
     * [Reconstruction from command line](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-CLI)
+    * [Batch reconstruction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-BatchProcessing)
 * [Development and bugs](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-DevBugs)
 * [Parameter file format](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-ParFile)
 
