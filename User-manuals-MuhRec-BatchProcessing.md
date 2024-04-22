@@ -3,7 +3,7 @@
 # Reconstructing multiple volumes efficiently
 
 ## Introduction 
-The script shown on the reconstruct from CLI page requires some thinking and coding to put it in order. Batch processing was developed to reduce the need for programming. Instead, you'll need to provide only a file describing the batches to reconstruct. 
+The script shown on the [reconstruct from CLI](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-CLI) page requires some thinking and coding to put it in order. Batch processing was developed to reduce the need for programming. Instead, you'll need to provide only a file describing the batches to reconstruct. 
 
 ## Prerequisites
 You need the following to run the batch scripts:
