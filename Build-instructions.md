@@ -21,25 +21,43 @@ git clone https://github.com/neutronimaging/TestData.git
 # Build instructions
 Ensure that you are using your conda environment with the correct version of Python, Conan and CMake, if you opted to use conda environment for building (recommended). Navigate to the imagingsuite root folder and run conan with the profile corresponding to your platform. Profiles for Windows with Visual Studio 2022, Linux with gcc 11, MacOS Big Sur with clang 13 and x64 arch and MacOS Sonoma with clang 15 and ARM arch are provided with the repository.
 For configurations not mentioned here, a new profile will need to be created manually. The correct profile is chosen when running the conan command as shown below for Windows:
-```conan install . --profile:host profiles\windows_msvc_17_release --profile:build profiles\windows_msvc_17_release --build=missing```
+```bash
+conan install . --profile:host profiles\windows_msvc_17_release --profile:build profiles\windows_msvc_17_release --build=missing
+```
 Once Conan has installed all your dependencies, navigate to the newly created "build-imagingsuite" folder located at "../build-imagingsuite" and run cmake to configure the build:
-```cmake ../imagingsuite/ -DCMAKE_PREFIX_PATH=%QTPATH%/lib/cmake/```
+```bash
+cmake ../imagingsuite/ -DCMAKE_PREFIX_PATH=%QTPATH%/lib/cmake/
+```
 If multiple c++ and c compilers are present on your system, it might be necessary to specifically specify them using the `-DCMAKE_CXX_COMPILER` and `-DCMAKE_C_COMPILER` flags.
 Then build the applications using cmake. The --config flag is necessary for multi-config compilers such as visual studio:
-```cmake --build . --config Release```
+```bash
+cmake --build . --config Release
+```
 Following the build, the applications needs to be "deployed" by Qt to have the correct Qt dependencies (Not needed for Linux).
 To deploy the applications, navigate to the folder they have been built in (`cd applications/Release` for Windows and `cd Release` for MacOS) and run the corresponding Qtdeploy scripts:
-```${QTPATH}/bin/windeployqt muhrec.exe
-${QTPATH}/bin/windeployqt imageviewer.exe```
+```bash
+${QTPATH}/bin/windeployqt muhrec.exe
+${QTPATH}/bin/windeployqt imageviewer.exe
+```
 Exchange "windeployqt" with "macdeployqt" for MacOS.
 On Linux the runpaths of the shared libraries needs to be amended to point to their current directory. This is most easily done with patchelf. Navigate to the lib directory: build-imagingsuite/Release/lib and run the following command:
-```patchelf --set-rpath '$ORIGIN' *.so*```
+```bash
+patchelf --set-rpath '$ORIGIN' *.so*
+```
 If you want to run the test suite, it can now be done from the root build folder with the ctest command:
-```ctest --build-config Release```
+```bash
+ctest --build-config Release
+```
 Finally you can bundle the built application into a distributable zip folder:
 Windows (in the parent directoryof build-imagingsuite)
-```7z a Windows-MuhRec.zip "build-imagingsuite/applications/Release/*" -xr!t*.exe -xr!muhreccli.exe -xr!verticalslicer.exe "build-imagingsuite/lib/Release/*.cp*" #-xr!Testing```
+```bash
+7z a Windows-MuhRec.zip "build-imagingsuite/applications/Release/*" -xr!t*.exe -xr!muhreccli.exe -xr!verticalslicer.exe "build-imagingsuite/lib/Release/*.cp*" #-xr!Testing
+```
 Linux (in the build-imagingsuite/Release directory)
-```zip -r ../../Ubuntu-MuhRec.zip * -x "applications/t*" -x "applications/verticalslicer" -x "generators*"```
+```bash
+zip -r ../../Ubuntu-MuhRec.zip * -x "applications/t*" -x "applications/verticalslicer" -x "generators*"
+```
 MacOS (in the build-imagingsuite/Release directory)
-```zip -r ../../MacOS-arch-MuhRec.zip * -x "t*" -x "verticalslicer" -x "generators*" -x "lib/*.dylib" -x "lib/*.h"```
+```bash
+zip -r ../../MacOS-arch-MuhRec.zip * -x "t*" -x "verticalslicer" -x "generators*" -x "lib/*.dylib" -x "lib/*.h"
+```
