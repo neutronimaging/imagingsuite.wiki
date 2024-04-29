@@ -20,16 +20,22 @@ git clone https://github.com/neutronimaging/TestData.git
 
 # Build instructions
 Ensure that you are using your conda environment with the correct version of Python, Conan and CMake, if you opted to use conda environment for building (recommended). Navigate to the imagingsuite root folder and run conan with the profile corresponding to your platform. Profiles for Windows with Visual Studio 2022, Linux with gcc 11, MacOS Big Sur with clang 13 and x64 arch and MacOS Sonoma with clang 15 and ARM arch are provided with the repository.
+
+## Run conan
+
+### On Windows
 For configurations not mentioned here, a new profile will need to be created manually. The correct profile is chosen when running the conan command as shown below for Windows:
 ```bash
 conan install . --profile:host profiles\windows_msvc_17_release --profile:build profiles\windows_msvc_17_release --build=missing
 ```
 
-## On MacOS
+### On MacOS
 ```bash
 conan install . --profile:host profiles/macos_arm_clang_15_release --profile:build profiles/macos_arm_clang_15_release --build=missing
+cmake --preset conan-release
 ```
 
+## Prepare CMake 
 Once Conan has installed all your dependencies, navigate to the newly created "build-imagingsuite" folder located at "../build-imagingsuite" and run cmake to configure the build:
 ```bash
 cmake ../imagingsuite/ -DCMAKE_PREFIX_PATH=%QTPATH%/lib/cmake/
