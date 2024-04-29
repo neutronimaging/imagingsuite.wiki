@@ -24,6 +24,12 @@ For configurations not mentioned here, a new profile will need to be created man
 ```bash
 conan install . --profile:host profiles\windows_msvc_17_release --profile:build profiles\windows_msvc_17_release --build=missing
 ```
+
+## On MacOS
+```bash
+conan install . --profile:host profiles/macos_arm_clang_15_release --profile:build profiles/macos_arm_clang_15_release --build=missing
+```
+
 Once Conan has installed all your dependencies, navigate to the newly created "build-imagingsuite" folder located at "../build-imagingsuite" and run cmake to configure the build:
 ```bash
 cmake ../imagingsuite/ -DCMAKE_PREFIX_PATH=%QTPATH%/lib/cmake/
