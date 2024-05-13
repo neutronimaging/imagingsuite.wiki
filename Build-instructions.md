@@ -33,7 +33,11 @@ conan install . --profile:host profiles\windows_msvc_17_release --profile:build 
 ### On MacOS
 ```bash
 conan install . --profile:host profiles/macos_arm_clang_15_release --profile:build profiles/macos_arm_clang_15_release --build=missing
-cmake --preset conan-release
+```
+
+### On Ubuntu
+```bash
+conan install . --profile:host profiles/linux_gcc_11_release --profile:build profiles/linux_gcc_11_release --build=missing
 ```
 
 ## Prepare CMake 
