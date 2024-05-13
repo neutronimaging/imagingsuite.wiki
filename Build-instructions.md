@@ -55,21 +55,41 @@ Then build the applications using cmake. The --config flag is necessary for mult
 ```bash
 cmake --build . --config Release
 ```
+
+## Deployment
+### Windows
 Following the build, the applications needs to be "deployed" by Qt to have the correct Qt dependencies (Not needed for Linux).
 To deploy the applications, navigate to the folder they have been built in (`cd applications/Release` for Windows and `cd Release` for MacOS) and run the corresponding Qtdeploy scripts:
 ```bash
 ${QTPATH}/bin/windeployqt muhrec.exe
 ${QTPATH}/bin/windeployqt imageviewer.exe
 ```
+
+### MacOS
 Exchange "windeployqt" with "macdeployqt" for MacOS.
+```bash
+${QTPATH}/bin/windeployqt Release/MuhRec.app
+${QTPATH}/bin/windeployqt Release/ImageViewer.app
+```
+The apps must also be signed
+```
+codesign --force --deep --sign - Release/MuhRec.app
+codesign --force --deep --sign - Release/ImageViewer.app
+```
+
+### Linux
 On Linux the runpaths of the shared libraries needs to be amended to point to their current directory. This is most easily done with patchelf. Navigate to the lib directory: build-imagingsuite/Release/lib and run the following command:
 ```bash
 patchelf --set-rpath '$ORIGIN' *.so*
 ```
+
+## Testing
 If you want to run the test suite, it can now be done from the root build folder with the ctest command:
 ```bash
 ctest --build-config Release
 ```
+
+## Bundle
 Finally you can bundle the built application into a distributable zip folder:
 Windows (in the parent directoryof build-imagingsuite)
 ```bash
