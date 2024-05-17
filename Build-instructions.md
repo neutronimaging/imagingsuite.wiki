@@ -88,6 +88,7 @@ If you want to run the test suite, it can now be done from the root build folder
 ```bash
 ctest --build-config Release
 ```
+Testing requires that you ran the deployment in the Applications/Release folder.
 
 ## Bundle
 Finally you can bundle the built application into a distributable zip folder:
