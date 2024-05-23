@@ -3,8 +3,7 @@ To build the libraries and applications of the ImagingSuite, you will need:
 * Qt 6.2.x and newer with at minimum the Qtchars module, we recommend the LTE version 6.5.3, . [Download Qt](https://www.qt.io/download-qt-for-application-development) there is a free community version of the _Qt Online installer_. The Qt installation includes the IDE Qt Creator.
    - For the build to know where Qt is installed, it is required to set an environment variable "QTPATH" to the platform folder of the Qt installation, for example, using the bash command `export QTPATH="C:\Qt\6.5.3\msvc2918_64"`
 * A python of version 3.6 or higher, we recommend setting this using a Conda environment.
-* The C++ package manager Conan, version 2.0 or higher, which can be installed by pip 
-* CMake version 3.19 or higher, which can also be installed by pip <br />
+* The C++ package manager Conan, version 2.0 or higher, which can be installed by pip  <br />
 
 Each operating system has its own compiler and may require extra tools and we will describe how to install them below.
 
