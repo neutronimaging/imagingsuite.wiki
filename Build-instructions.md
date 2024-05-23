@@ -57,8 +57,8 @@ ${QTPATH}/bin/windeployqt imageviewer.exe
 ### MacOS
 Exchange "windeployqt" with "macdeployqt" for MacOS.
 ```bash
-${QTPATH}/bin/windeployqt Release/MuhRec.app
-${QTPATH}/bin/windeployqt Release/ImageViewer.app
+${QTPATH}/bin/macdeployqt Release/MuhRec.app
+${QTPATH}/bin/macdeployqt Release/ImageViewer.app
 ```
 The apps must also be signed
 ```
