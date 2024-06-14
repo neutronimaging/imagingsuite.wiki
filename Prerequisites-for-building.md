@@ -22,7 +22,8 @@ brew install sse2neon
 The Linux installation requires you to install the development tools with the distribution package manager. Qt may be downloaded from their website to get a newer version than the one coming with the distro.
 
 * Install g++ compiler (```sudo apt-get install build-essential```)
-* Install ```sudo apt-get install -y xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3 libxkbcommon-dev```
-
+* Install ```sudo apt-get install -y xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3 libxkbcommon-dev patchelf```
+### Install QT via APT (OPTIONAL)
+* Run: ```sudo apt-get install -y qt6-base-dev, qmake6, libqt6charts6-dev```
 ## Windows
 Install Visual Studio 2022 for the c++ compiler version 17
