@@ -93,3 +93,31 @@ MacOS (in the "build-imagingsuite/Release" directory)
 ```bash
 zip -r ../../MuhRec-MacOS-Arch.zip lib/* *.app/* -x "lib/*.dylib" -x "lib/*.h"
 ```
+
+## Build python package
+
+### Copy binaries
+Copy bindings and shared libraries to the package folder:
+```bash
+cd Release/lib
+cp *.dylib ../../../imagingsuite/package/pymuhrec
+cp *.so ../../../imagingsuite/package/pymuhrec
+```
+
+### Build wheels
+```bash
+cd imagingsuite/package
+export _PYTHON_HOST_PLATFORM="macosx-14.0-arm64"
+export ARCHFLAGS="-arch arm64"
+python -m build
+```
+### Install wheel
+```bash
+cd imaingsuite/package/dist
+pip install *.whl
+```
+### Test wheel with pytest
+```bash
+pip install pytest
+pytest imagingsuite/package/tests
+```
