@@ -109,8 +109,28 @@ cp *.so ../../../imagingsuite/package/pymuhrec
 cd imagingsuite/package
 export _PYTHON_HOST_PLATFORM="macosx-14.0-arm64"
 export ARCHFLAGS="-arch arm64"
+```
+
+#### Prepare build environment
+This only needs to be done once
+```bash
+conda create --name testenv
+conda activate testing
+conda install numpy matplotlib script astropy pytest
+pip install build
+```
+
+#### Build the wheel
+Activate the environment if it wasn't done already
+```bash
+conda activate testing
+```
+
+And build
+```bash
 python -m build
 ```
+
 ### Install wheel
 ```bash
 cd imaingsuite/package/dist
