@@ -116,7 +116,7 @@ This only needs to be done once
 ```bash
 conda create --name testenv
 conda activate testing
-conda install numpy matplotlib script astropy pytest
+conda install numpy matplotlib scipy scikit-image astropy pytest
 pip install build
 ```
 
