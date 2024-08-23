@@ -23,7 +23,7 @@ The Linux installation requires you to install the development tools with the di
 
 * Install g++ compiler (```sudo apt-get install build-essential```)
 * Install ```sudo apt-get install -y xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3 libxkbcommon-dev patchelf```
-### Install QT via command line (optional)
+### Install Qt via command line (optional)
 * Run: ```sudo apt-get install -y python3-pip```
 
 Install aqt
@@ -35,15 +35,15 @@ pip3 install aqt
 ```
 aqt list-qt linux desktop
 ``` 
-to list qt versions for Linux
+to list Qt versions for Linux
 
-* Example (installing version 6.5.3 for x86-64 architecture):
+* Example (installing Qt version 6.5.3 for x86-64 architecture):
 ```
 cd ~
 aqt install-qt linux desktop 6.5.3 gcc_64 
 ```
 
-This will install QT in `~/Qt`
+This will install Qt in `~/Qt`
 
 
 ## Windows
