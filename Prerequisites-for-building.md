@@ -26,6 +26,7 @@ The Linux installation requires you to install the development tools with the di
 ### Install QT via command line (optional)
 * Run: ```sudo apt-get install -y python3-pip```
 
+Install aqt
 ```bash
 pip3 install aqt
 ```
