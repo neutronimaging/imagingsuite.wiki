@@ -4,7 +4,7 @@ To build the libraries and applications of the ImagingSuite, you will need:
    - For the build to know where Qt is installed, it is required to set an environment variable "QTPATH" to the platform folder of the Qt installation, for example, using the bash command `export QTPATH="C:\Qt\6.5.3\msvc2918_64"`
 * A python of version 3.6 or higher, we recommend setting this using a Conda environment.
 * The C++ package manager Conan, version 2.0 or higher, which can be installed by pip  <br />
-* Newest version of cmake, which should be installed by pip
+* Newest version of cmake, which can be installed by pip
 
 Each operating system has its own compiler and may require extra tools and we will describe how to install them below.
 
