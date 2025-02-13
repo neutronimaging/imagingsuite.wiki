@@ -19,11 +19,11 @@ brew install sse2neon
 
 ## Linux
 
-### Ubuntu 22.04 LTS
+### Ubuntu 24.04 LTS
 The Linux installation requires you to install the development tools with the distribution package manager. Qt may be downloaded from their website to get a newer version than the one coming with the distro.
 
 * Install g++ compiler (```sudo apt-get install build-essential```)
-* Install ```sudo apt-get install -y xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libglfw3-dev libglfw3 libxkbcommon-dev patchelf```
+* Install ```sudo apt-get install -y xorg-dev libglu1-mesa-dev freeglut3-dev libglew2.2 libglew-dev libglu1-mesa libglu1-mesa-dev libgl1 libglx-mesa0 libgl1-mesa-dev libglfw3-dev libglfw3 libxkbcommon-dev patchelf```
 ### Install Qt via command line (optional)
 * Run: ```sudo apt-get install -y python3-pip```
 
