@@ -11,7 +11,7 @@
     * [Build instructions (MacOS)](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions-MacOS)
     * [Build instructions (Linux)](https://github.com/neutronimaging/imagingsuite/wiki/Build-instructions-Linux)
 * [Release preparations](https://github.com/neutronimaging/imagingsuite/wiki/Release-instructions)
-    * [Release testing](* [Release preparations](https://github.com/neutronimaging/imagingsuite/wiki/Release-testing))
+    * [Release testing](https://github.com/neutronimaging/imagingsuite/wiki/Release-testing)
 
 # User manuals
 * [User manuals](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals)
