@@ -6,5 +6,6 @@
 
 ## The importance of selecting scan direction
 
-![CCW](wikidata/figures/imageCCW.png)
-![CW](wikidata/figures/imageCW.png)
+![CCW](https://github.com/neutronimaging/imagingsuite/blob/master/wikidata/figures/imageCCW.png)
+![CW](https://github.com/neutronimaging/imagingsuite/blob/master/wikidata/figures/imageCW.png)
+
