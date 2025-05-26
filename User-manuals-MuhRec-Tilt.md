@@ -21,4 +21,17 @@ Possible acquisition axis tilts.
 
 [[figures/tilt_sample.png]]
 
+## How MuhRec corrects for tilts
+
+The tilt correction in Muhrec is only intended for small angles (<0.5deg) assuming the experiment setup is well aligned.
+It uses a simplified correction to speed up the processing. The correction moves the center of rotation from slice to slice to the position computed from the tilt angle. The correct method would be rotating the projection, but this requires more data and also longer processing times. 
+
+It is recommended to apply rotations greater than 0.5deg before loading the projections in MuhRec because the implemented correction will cause imprecise reconstruction above this limit. 
+
+The plot below shows how many lines away from the correct position the projection data is fetched. This should ideally be less than one line. Up to 2.5 lines is acceptable, but beyond that there will be considerable distortions of the reconstructed image. This is in particular visible with fine details in the perimeter of the object.
+
+![tilt_angles](https://github.com/user-attachments/assets/dc29e433-5198-4011-95e6-41329378d4ea)
+
+
+
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
