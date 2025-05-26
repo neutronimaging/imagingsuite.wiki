@@ -28,7 +28,7 @@ It uses a simplified correction to speed up the processing. The correction moves
 
 It is recommended to apply rotations greater than 0.5deg before loading the projections in MuhRec because the implemented correction will cause imprecise reconstruction above this limit. 
 
-The plot below shows how many lines away from the correct position the projection data is fetched. This should ideally be less than one line. Up to 2.5 lines is acceptable, but beyond that there will be considerable distortions of the reconstructed image. This is in particular visible with fine details in the perimeter of the object.
+The plot below shows how many lines away from the correct position the projection data is fetched. This should ideally be less than one line. Up to 2.5 lines is acceptable, but beyond that there will be considerable distortions of the reconstructed image. This is in particular visible with fine details in the perimeter of the object. The greatest correction angle of course depends on the object radius.  Compact objects near the center of rotation are less affected than wide objects or objects far from the center.
 
 ![tilt_angles](https://github.com/user-attachments/assets/dc29e433-5198-4011-95e6-41329378d4ea)
 
