@@ -23,7 +23,7 @@ Possible acquisition axis tilts.
 
 ## Tilt correction in MuhRec
 
-The tilt correction in MuhRec is designed for small angles (less than 0.5°) under the assumption that the experimental setup is well aligned. It uses a simplified algorithm to speed up processing by shifting the center of rotation from slice to slice based on the estimated tilt angle. This approach avoids rotating the projections, which would be more accurate but requires more data and significantly increases processing time.
+The tilt correction in MuhRec is designed for small angles (less than 0.5°) under the assumption that the experimental setup is well aligned. It uses a simplified algorithm to speed up processing by shifting the center of rotation from slice to slice based on the estimated tilt angle. This approach avoids rotating the projections which was the only way to correct the tilt when single sinograms were reconstructed. Rotation is more accurate but requires more data and significantly increases processing time.
 
 For tilts greater than 0.5°, it is recommended to rotate the projections prior to loading them into MuhRec. Otherwise, the simplified correction may introduce noticeable inaccuracies in the reconstruction.
 
