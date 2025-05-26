@@ -30,6 +30,4 @@ For tilts greater than 0.5°, it is recommended to rotate the projections prior 
 The plot below illustrates how far the projection data is fetched from its correct position, measured in image lines. Ideally, this offset should be less than one line. Offsets up to 2.5 lines are still acceptable, but larger deviations will cause significant distortions in the reconstructed image. At first, these inaccuracies appear as blurring. As the correction angle increases, the artifacts can become more severe and visibly distort the reconstructed image. These distortions are especially apparent in fine details near the object's perimeter. The maximum tolerable correction angle also depends on the object's radius: compact objects near the rotation center are less affected than larger or off-center ones.
 ![tilt_angles](https://github.com/user-attachments/assets/4e788eb1-e724-4022-8437-405b1bc91d05)
 
-![tilt_angles](https://github.com/user-attachments/assets/dc29e433-5198-4011-95e6-41329378d4ea)
-
 [Return to TOC](https://github.com/neutronimaging/imagingsuite/wiki/User-manual-MuhRec)
