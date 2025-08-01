@@ -27,25 +27,3 @@ The Linux installation requires you to install the development tools with the di
 ### Install Qt via command line (optional)
 * Run: ```sudo apt-get install -y python3-pip```
 
-Install aqt
-```bash
-pip3 install aqt
-```
-
-* With aqt installed, run:
-```
-aqt list-qt linux desktop
-``` 
-to list Qt versions for Linux
-
-* Example (installing Qt version 6.5.3 for x86-64 architecture):
-```
-cd ~
-aqt install-qt linux desktop 6.5.3 gcc_64 
-```
-
-This will install Qt in `~/Qt`
-
-
-## Windows
-Install Visual Studio 2022 for the c++ compiler version 17
