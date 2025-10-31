@@ -79,6 +79,13 @@ ctest --build-config Release
 ```
 Testing requires that you ran the deployment in the Applications/Release folder.
 
+### Fix code signing on MacOS
+The build scripts don't always sign the binaries on MacOS. This can be fixed with 
+```bash
+find . -type f -exec test -x {} \; -print -exec codesign --force --sign - {} \;
+find . \( -name '*.dylib' -o -name '*.framework' -o -name '*.so' \) -print -exec codesign --force --sign - {} \;
+```
+
 ## Bundle
 Finally you can bundle the built application into a distributable zip folder:
 Windows (in the root build directory, i.e. "build-imagingsuite")
