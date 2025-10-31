@@ -80,11 +80,12 @@ ctest --build-config Release
 Testing requires that you ran the deployment in the Applications/Release folder.
 
 ### Fix code signing on MacOS
-The build scripts don't always sign the binaries on MacOS. This can be fixed with 
+The build scripts don't always sign the binaries on MacOS. This can be fixed the following lines are called in the build folder.
 ```bash
 find . -type f -exec test -x {} \; -print -exec codesign --force --sign - {} \;
 find . \( -name '*.dylib' -o -name '*.framework' -o -name '*.so' \) -print -exec codesign --force --sign - {} \;
 ```
+> Note: This should not be done on the release build
 
 ## Bundle
 Finally you can bundle the built application into a distributable zip folder:
