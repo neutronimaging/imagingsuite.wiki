@@ -15,6 +15,7 @@
 * [Cone beam reconstruction](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-CBCT)
 * [Development and bugs](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-DevBugs)
 * [Parameter file format](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-ParFile)
+* [File converter](https://github.com/neutronimaging/imagingsuite/wiki/User-manuals-MuhRec-FileConverter)
 
 
 # Related publications
